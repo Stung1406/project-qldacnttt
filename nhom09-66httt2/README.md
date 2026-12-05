@@ -17,8 +17,8 @@
 | 1 | Nguyễn Sơn Tùng | 2451160848 | 66HTTT2 | Nhóm trưởng (PM) |
 | 2 | Nguyễn Thị Minh Anh | 2451160744 | 66HTTT2 | Thành viên (BA) |
 | 3 | Nguyễn Thanh Thúy | 2451160835 | 66HTTT2 | Thành viên (Dev/QA) |
-| 4 | Phạm Đức Anh | [Mã SV] | 66HTTT2 | Thành viên (Tech Lead/Dev) |
-| 5 | Nguyễn Trung Kiên | [Mã SV] | 66HTTT2 | Thành viên (Dev/QA) |
+| 4 | Phạm Đức Anh | 2451160746 | 66HTTT2 | Thành viên (Tech Lead/Dev) |
+| 5 | Nguyễn Trung Kiên | 2451160800 | 66HTTT2 | Thành viên (Dev/QA) |
 
 ---
 

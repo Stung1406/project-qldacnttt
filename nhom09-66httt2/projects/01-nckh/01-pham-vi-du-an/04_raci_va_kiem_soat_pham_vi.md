@@ -16,11 +16,11 @@
 - **I (Informed - Được thông báo):** Người được cập nhật kết quả và trạng thái sau khi hoàn thành.
 
 ### Danh sách nhân sự viết tắt trong bảng:
-- **ST:** Nguyễn Sơn Tùng — Nhóm trưởng (PM)
-- **MA:** Nguyễn Thị Minh Anh — Thành viên (BA)
-- **TT:** Nguyễn Thanh Thúy — Thành viên (Dev/QA)
-- **ĐA:** Phạm Đức Anh — Thành viên (Tech Lead/Dev)
-- **TK:** Nguyễn Trung Kiên — Thành viên (Dev/QA)
+- **ST:** Nguyễn Sơn Tùng (`2451160848`) — Nhóm trưởng (PM)
+- **MA:** Nguyễn Thị Minh Anh (`2451160744`) — Thành viên (BA)
+- **TT:** Nguyễn Thanh Thúy (`2451160835`) — Thành viên (Dev/QA)
+- **ĐA:** Phạm Đức Anh (`2451160746`) — Thành viên (Tech Lead/Dev)
+- **TK:** Nguyễn Trung Kiên (`2451160800`) — Thành viên (Dev/QA)
 
 ---
 
