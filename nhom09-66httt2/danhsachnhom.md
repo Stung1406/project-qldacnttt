@@ -3,9 +3,9 @@
 ## 1. Thông Tin Chung
 
 - **Tên nhóm:** `nhom09-66httt2`
-- **Tên lớp học phần:** [Điền mã hoặc tên lớp học phần Quản Lý Dự Án CNTT - 66HTTT2]
-- **Tên đề tài / dự án:** [Điền tên đề tài đồ án / dự án CNTT]
-- **Giảng viên hướng dẫn:** [Điền tên giảng viên]
+- **Tên lớp học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (66HTTT2)
+- **Tên đề tài / dự án:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh
+- **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 
 ---
 

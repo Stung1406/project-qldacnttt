@@ -1,7 +1,9 @@
 # 02. Tuyên Bố Phạm Vi Dự Án (Project Scope Statement)
 
 > **Dự án:** Dự án 01 - Đề tài Nghiên cứu khoa học (NCKH)  
+> **Tên đề tài:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
+> **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
 > **Người phụ trách tệp:** [Họ và tên thành viên - Mã SV]
 
 ---
@@ -10,47 +12,53 @@
 
 | Mã SP | Tên sản phẩm bàn giao | Mô tả chi tiết sản phẩm | Tiêu chí nghiệm thu (Acceptance Criteria) |
 | :-: | :--- | :--- | :--- |
-| D1 | [Hồ sơ khảo sát & tổng quan tài liệu] | [Tổng hợp tài liệu tham khảo, kết quả khảo sát hiện trạng] | [Tối thiểu ... tài liệu uy tín, có phân tích so sánh và trích dẫn chuẩn] |
-| D2 | [Tài liệu phân tích & thiết kế giải pháp] | [Đặc tả yêu cầu, kiến trúc hệ thống / thiết kế mô hình] | [Đầy đủ các sơ đồ/luồng nghiệp vụ chính, được GVHD/nhóm thống nhất] |
-| D3 | [Sản phẩm phần mềm / Mô hình thử nghiệm] | [Mã nguồn prototype hoặc mô hình thực nghiệm] | [Chạy ổn định trên môi trường chuẩn, vượt qua ...% kịch bản kiểm thử] |
-| D4 | [Báo cáo thực nghiệm & đánh giá kết quả] | [Số liệu đo lường, so sánh trước/sau hoặc giữa các phương pháp] | [Số liệu minh bạch, tái lập được, đáp ứng mục tiêu SMART] |
-| D5 | [Báo cáo tổng kết NCKH & Slide bảo vệ] | [Báo cáo hoàn chỉnh theo mẫu quy định và slide thuyết trình] | [Đúng định dạng quy định, không lỗi chính tả, đủ chữ ký/xác nhận] |
+| `D1` | **Báo cáo tổng quan nghiên cứu & Mô hình chỉ số đánh giá** | Tổng hợp các nghiên cứu về Learning Analytics, đánh giá dựa trên quá trình (process-based assessment) và đề xuất bộ chỉ số định lượng (tần suất chỉnh sửa, mức độ tiến triển bản nháp, tỷ lệ/cách thức sử dụng prompt AI) | Có tối thiểu 10–15 tài liệu tham khảo chuẩn học thuật; bộ chỉ số có công thức/định nghĩa rõ ràng và được GVHD thông qua |
+| `D2` | **Hồ sơ phân tích & thiết kế hệ thống** | Tài liệu đặc tả yêu cầu (SRS), danh sách ca sử dụng (Use Cases), sơ đồ kiến trúc hệ thống, thiết kế CSDL (ERD) và wireframe giao diện Dashboard | Đầy đủ đặc tả cho 2 vai trò chính (Sinh viên, Giảng viên), sơ đồ nhất quán, không xung đột luồng dữ liệu |
+| `D3` | **Hệ thống phần mềm prototype** | Ứng dụng web gồm: (1) Module ghi nhận lịch sử chỉnh sửa/bản nháp bài làm; (2) Module ghi nhận nhật ký tương tác AI; (3) Module tính toán chỉ số quá trình; (4) Dashboard giảng viên | Chạy ổn định trên môi trường cục bộ (localhost), thực hiện trơn tru luồng ghi nhận dấu vết -> phân tích -> hiển thị báo cáo; >= 85% test case chức năng đạt |
+| `D4` | **Bộ dữ liệu thử nghiệm & Báo cáo đánh giá thực nghiệm** | Tập dữ liệu dấu vết học tập mô phỏng/thực nghiệm theo nhiều kịch bản (tự làm hoàn toàn, dùng AI hỗ trợ phản biện, phụ thuộc AI) kèm kết quả phân tích đối chiếu | Tối thiểu 20–30 phiên bản/hồ sơ quá trình được phân tích; bảng so sánh chỉ số thể hiện rõ sự khác biệt giữa các mức độ năng lực |
+| `D5` | **Hồ sơ quản lý dự án & Báo cáo tổng kết NCKH** | Toàn bộ tài liệu quản lý dự án (Phạm vi, WBS, RACI, Tiến độ, Rủi ro), báo cáo tổng kết đề tài (`baocao_doan.pdf`) và slide thuyết trình | Đúng cấu trúc thư mục quy chuẩn trên GitHub, đủ thông tin thành viên, không lỗi định dạng, sẵn sàng bảo vệ |
 
 ---
 
 ## 2. Phân Định Phạm Vi Dự Án
 
 ### 2.1. Trong phạm vi (In-Scope)
-Những hạng mục công việc và chức năng **bắt buộc thực hiện** trong khuôn khổ đề tài:
-1. [Hạng mục 1: Ví dụ khảo sát dữ liệu tại ...]
-2. [Hạng mục 2: Ví dụ nghiên cứu và áp dụng phương pháp/công nghệ ...]
-3. [Hạng mục 3: Ví dụ xây dựng các chức năng cốt lõi A, B, C]
-4. [Hạng mục 4: Ví dụ đánh giá hiệu năng/độ chính xác trên tập dữ liệu ...]
-5. [Hạng mục 5: Hoàn thiện tài liệu quản lý dự án và báo cáo NCKH]
+Những hạng mục công việc và chức năng **bắt buộc thực hiện** trong phạm vi đề tài:
+1. **Nghiên cứu & đề xuất mô hình đánh giá:** Tổng quan tài liệu và xây dựng bộ tiêu chí/chỉ số đánh giá quá trình học tập dựa trên dấu vết (số lần chỉnh sửa, độ biến thiên nội dung giữa các bản nháp, thời gian/chuỗi thao tác, đặc trưng tương tác với AI).
+2. **Quản lý phiên làm việc & dấu vết bài làm của sinh viên:**
+   - Tạo bài tập/nhiệm vụ học tập và cho phép sinh viên thực hiện, lưu nhiều phiên bản bản nháp (snapshots/revisions).
+   - Lưu vết lịch sử chỉnh sửa (diff giữa các phiên bản theo dòng thời gian).
+3. **Ghi nhận & phân loại dấu vết tương tác AI:**
+   - Cung cấp khung ghi nhận/tích hợp lịch sử prompt và phản hồi từ AI tạo sinh gắn với từng bài tập.
+   - Phân loại sơ bộ mục đích tương tác AI (ví dụ: gợi ý ý tưởng, giải thích khái niệm, sửa lỗi, sinh nội dung trực tiếp).
+4. **Phân tích & trực quan hóa trên Dashboard giảng viên:**
+   - Tổng hợp dòng thời gian quá trình làm bài (Learning Process Timeline) của từng sinh viên.
+   - Hiển thị các chỉ số định lượng và biểu đồ hỗ trợ giảng viên tham khảo khi chấm điểm/đánh giá năng lực.
+5. **Thử nghiệm, kiểm thử & hoàn thiện hồ sơ NCKH:** Xây dựng dữ liệu mẫu, kiểm thử chức năng, đánh giá kết quả và viết báo cáo NCKH.
 
 ### 2.2. Ngoài phạm vi (Out-of-Scope)
-Những hạng mục **không thực hiện** trong giai đoạn này nhằm tránh trôi phạm vi (Scope Creep):
-1. [Hạng mục ngoài phạm vi 1: Ví dụ chưa triển khai hạ tầng Production quy mô lớn]
-2. [Hạng mục ngoài phạm vi 2: Ví dụ chưa tích hợp thanh toán thật / hệ thống bên thứ 3 ngoài đề cương]
-3. [Hạng mục ngoài phạm vi 3: Ví dụ không hỗ trợ đa ngôn ngữ hoặc ứng dụng di động native]
-4. [Hạng mục ngoài phạm vi 4: Các yêu cầu phát sinh ngoài phê duyệt của Change Request]
+Những hạng mục **không thực hiện** trong giai đoạn dự án này nhằm kiểm soát nguồn lực và tránh trôi phạm vi (Scope Creep):
+1. **Không xây dựng hệ thống quản lý đào tạo (LMS) hoàn chỉnh:** Không làm các chức năng hành chính như quản lý học phí, thời khóa biểu, điểm danh hay quản trị toàn trường.
+2. **Không tự động chấm điểm thay thế hoàn toàn giảng viên:** Hệ thống đóng vai trò *hỗ trợ ra quyết định* (Decision Support) dựa trên bằng chứng dữ liệu, không tự động kết luận kỷ luật hay ra điểm số cuối cùng không cần giảng viên xét duyệt.
+3. **Không tự huấn luyện mô hình ngôn ngữ lớn (LLM) riêng:** Sử dụng API AI tạo sinh sẵn có hoặc dữ liệu nhật ký tương tác mô phỏng/tích hợp, không train LLM từ đầu.
+4. **Không xây dựng ứng dụng di động (Mobile App Native) hoặc plugin IDE chuyên sâu cho mọi phần mềm:** Tập trung vào phiên bản Web App chuẩn đáp ứng minh họa đầy đủ luồng nghiệp vụ.
+5. **Không triển khai vận hành quy mô toàn trường (Production scale):** Dừng ở mức hệ thống prototype chạy thử nghiệm trên môi trường cục bộ/demo và tập dữ liệu kiểm thử.
 
 ---
 
 ## 3. Các Giả Định (Assumptions)
 
-Những yếu tố được coi là đúng/sẵn có để lập kế hoạch dự án:
-- **Về nhân lực:** Toàn bộ 5 thành viên trong nhóm tham gia đầy đủ suốt thời gian thực hiện và tuân thủ tiến độ cam kết.
-- **Về dữ liệu & khảo sát:** [Ví dụ: Tiếp cận được nguồn dữ liệu/đối tượng khảo sát đúng thời hạn].
-- **Về công cụ & môi trường:** [Ví dụ: Các công cụ, thư viện mã nguồn mở và máy tính cá nhân đáp ứng cấu hình thử nghiệm].
-- **Về hướng dẫn chuyên môn:** [Ví dụ: Giảng viên hướng dẫn phản hồi các mốc tài liệu theo lịch hẹn].
+- **Về nhân lực:** Cả 05 thành viên nhóm `nhom09-66httt2` duy trì tham gia đầy đủ, thực hiện đúng vai trò và cập nhật tiến độ đều đặn qua GitHub.
+- **Về dữ liệu thử nghiệm:** Nhóm có thể thu thập hoặc xây dựng được bộ dữ liệu mẫu mô phỏng sát thực tế quá trình làm bài tập có sử dụng AI của sinh viên.
+- **Về hạ tầng & API:** Các công cụ phát triển mã nguồn mở, cơ sở dữ liệu cục bộ và API AI (hoặc dữ liệu log AI mẫu) hoạt động ổn định trong thời gian thử nghiệm.
+- **Về hướng dẫn chuyên môn:** Giảng viên hướng dẫn (thầy Đỗ Oanh Cường) xem xét và phản hồi định hướng ở các mốc quan trọng để nhóm kịp thời hiệu chỉnh.
 
 ---
 
 ## 4. Các Ràng Buộc (Constraints)
 
-Những giới hạn bắt buộc dự án phải tuân thủ:
-- **Ràng buộc về thời gian:** [Thời hạn nộp từng mốc bài tập và thời hạn nghiệm thu đề tài NCKH].
-- **Ràng buộc về nhân lực:** Nhóm gồm 05 sinh viên (`nhom09-66httt2`), thực hiện song song với các học phần khác trên lớp.
-- **Ràng buộc về công nghệ:** [Ngôn ngữ lập trình, framework, công cụ quản lý Git/GitHub, chuẩn định dạng tài liệu Markdown/PDF].
-- **Ràng buộc về chi phí / tài nguyên:** [Ngân sách bằng 0 hoặc giới hạn trong tài nguyên miễn phí / phòng máy của khoa].
+- **Ràng buộc về thời gian:** Phải hoàn thành từng nhiệm vụ quản lý dự án theo đúng lịch trình học phần QLDACNTT và tiến độ chung của đề tài NCKH.
+- **Ràng buộc về nhân lực:** Quy mô nhóm cố định 05 sinh viên lớp `66HTTT2`, thời gian làm việc phân bổ song song với lịch học các môn khác.
+- **Ràng buộc về chi phí:** Chi phí triển khai bằng 0 VNĐ hoặc tối thiểu; ưu tiên công nghệ mã nguồn mở, lưu trữ cục bộ hoặc gói miễn phí (free-tier).
+- **Ràng buộc về đạo đức & bảo mật dữ liệu:** Dữ liệu dấu vết và prompt thử nghiệm phải được ẩn danh (anonymize) khi đưa vào báo cáo nghiên cứu, không chứa khóa bí mật (`.env`, API key) khi đẩy lên GitHub.
+- **Ràng buộc về quy chuẩn nộp bài:** Toàn bộ tài liệu và mã nguồn phải tuân thủ cấu trúc thư mục, nhánh `nhom09-66httt2` và quy tắc commit của học phần.
