@@ -17,9 +17,9 @@
 
 ### Danh sách nhân sự viết tắt trong bảng:
 - **ST:** Nguyễn Sơn Tùng (`2451160848`) — Nhóm trưởng (PM)
-- **MA:** Nguyễn Thị Minh Anh (`2451160744`) — Thành viên (BA)
+- **MA:** Nguyễn Thị Minh Anh (`2451160744`) — Thành viên (Tech Lead/Dev)
 - **TT:** Nguyễn Thanh Thúy (`2451160835`) — Thành viên (Dev/QA)
-- **ĐA:** Phạm Đức Anh (`2451160746`) — Thành viên (Tech Lead/Dev)
+- **ĐA:** Phạm Đức Anh (`2451160746`) — Thành viên (BA)
 - **TK:** Nguyễn Trung Kiên (`2451160800`) — Thành viên (Dev/QA)
 
 ---
@@ -28,20 +28,20 @@
 
 | Mã WBS | Tên gói công việc (khớp tệp `03_wbs_phan_ra_cong_viec.md`) | ST | MA | TT | ĐA | TK |
 | :-: | :--- | :-: | :-: | :-: | :-: | :-: |
-| `1.1.1` | Xác định mục tiêu, phạm vi & lập kế hoạch dự án | A | R | C | C | C |
-| `1.1.2` | Nghiên cứu tổng quan tài liệu | C | A/R | I | C | R |
+| `1.1.1` | Xác định mục tiêu, phạm vi & lập kế hoạch dự án | A | C | C | R | C |
+| `1.1.2` | Nghiên cứu tổng quan tài liệu | C | C | I | A/R | R |
 | `1.1.3` | Xây dựng bộ chỉ số đánh giá quá trình | A | R | C | R | I |
-| `1.2.1` | Khảo sát nhu cầu & đặc tả yêu cầu (SRS) | C | A/R | C | C | I |
-| `1.2.2` | Thiết kế kiến trúc & luồng dữ liệu dấu vết | C | C | I | A/R | C |
-| `1.2.3` | Thiết kế CSDL (ERD) & UI/UX Dashboard | I | C | R | A | C |
-| `1.3.1` | Thiết lập môi trường & khung dự án | I | I | C | A/R | R |
-| `1.3.2` | Phát triển module thu thập dấu vết bài làm & AI | I | I | R | A/R | R |
-| `1.3.3` | Phát triển module phân tích & tính toán chỉ số | C | C | I | A/R | R |
-| `1.3.4` | Phát triển Dashboard cho giảng viên | C | C | A/R | R | R |
+| `1.2.1` | Khảo sát nhu cầu & đặc tả yêu cầu (SRS) | C | C | C | A/R | I |
+| `1.2.2` | Thiết kế kiến trúc & luồng dữ liệu dấu vết | C | A/R | I | C | C |
+| `1.2.3` | Thiết kế CSDL (ERD) & UI/UX Dashboard | I | A | R | C | C |
+| `1.3.1` | Thiết lập môi trường & khung dự án | I | A/R | C | I | R |
+| `1.3.2` | Phát triển module thu thập dấu vết bài làm & AI | I | A/R | R | I | R |
+| `1.3.3` | Phát triển module phân tích & tính toán chỉ số | C | A/R | I | C | R |
+| `1.3.4` | Phát triển Dashboard cho giảng viên | C | R | A/R | C | R |
 | `1.4.1` | Xây dựng dữ liệu mẫu & kịch bản kiểm thử | C | C | A/R | C | R |
-| `1.4.2` | Kiểm thử, đo lường & hiệu chỉnh hệ thống | I | I | A/R | R | R |
-| `1.4.3` | Phân tích kết quả thực nghiệm | A | R | R | C | I |
-| `1.5.1` | Viết báo cáo tổng kết đề tài NCKH | A | R | C | C | R |
+| `1.4.2` | Kiểm thử, đo lường & hiệu chỉnh hệ thống | I | R | A/R | I | R |
+| `1.4.3` | Phân tích kết quả thực nghiệm | A | C | R | R | I |
+| `1.5.1` | Viết báo cáo tổng kết đề tài NCKH | A | C | C | R | R |
 | `1.5.2` | Chuẩn bị slide & kịch bản demo | A/R | R | C | R | C |
 | `1.5.3` | Nghiệm thu nội bộ & nộp bài đúng quy chuẩn | A/R | C | C | C | C |
 
@@ -57,7 +57,7 @@
 
 ### 3.2. Các bước xử lý Yêu cầu thay đổi (Change Request)
 1. **Bước 1 - Đề xuất thay đổi:** Thành viên nêu rõ hạng mục/mã WBS cần điều chỉnh, lý do phát sinh (ví dụ: góp ý từ GVHD Đỗ Oanh Cường, hạn chế API AI hoặc dữ liệu thu thập thực tế).
-2. **Bước 2 - Đánh giá tác động:** PM (Nguyễn Sơn Tùng), BA (Nguyễn Thị Minh Anh) và Tech Lead (Phạm Đức Anh) đánh giá mức độ ảnh hưởng đến phạm vi, tiến độ, nhân lực và rủi ro kỹ thuật.
+2. **Bước 2 - Đánh giá tác động:** PM (Nguyễn Sơn Tùng), BA (Phạm Đức Anh) và Tech Lead (Nguyễn Thị Minh Anh) đánh giá mức độ ảnh hưởng đến phạm vi, tiến độ, nhân lực và rủi ro kỹ thuật.
 3. **Bước 3 - Phê duyệt / Từ chối:**
    - Thay đổi nhỏ không ảnh hưởng mốc bàn giao: Nhóm họp và PM phê duyệt.
    - Thay đổi lớn làm thay đổi sản phẩm cốt lõi (`D1`–`D5`) hoặc tiến độ: Xin ý kiến Giảng viên hướng dẫn trước khi áp dụng.

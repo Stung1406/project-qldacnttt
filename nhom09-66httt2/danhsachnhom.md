@@ -14,10 +14,10 @@
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
 | 1 | Nguyễn Sơn Tùng | 2451160848 | 66HTTT2 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160848@e.tlu.edu.vn |
-| 2 | Nguyễn Thị Minh Anh | 2451160744 | 66HTTT2 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160744@e.tlu.edu.vn |
+| 2 | Nguyễn Thị Minh Anh | 2451160744 | 66HTTT2 | Thành viên (Tech Lead/Dev) | Thiết kế kiến trúc, phát triển mã nguồn và tích hợp hệ thống | 100% | 2451160744@e.tlu.edu.vn |
 | 3 | Nguyễn Thanh Thúy | 2451160835 | 66HTTT2 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 24511608435@e.tlu.edu.vn |
-| 4 | Phạm Đức Anh | 2451160746 | 66HTTT2 | Thành viên (Tech Lead/Dev) | Thiết kế kiến trúc, phát triển mã nguồn và tích hợp hệ thống | 100% | 2451160746@e.tlu.edu.vn |
-| 5 | Nguyễn Trung Kiên | 2451160800 | 66HTTT2 | Thành viên (Dev/QA) | Phát triển chức năng, lập kế hoạch kiểm thử và viết tài liệu | 100% | 2451160800 |
+| 4 | Phạm Đức Anh | 2451160746 | 66HTTT2 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160746@e.tlu.edu.vn |
+| 5 | Nguyễn Trung Kiên | 2451160800 | 66HTTT2 | Thành viên (Dev/QA) | Phát triển chức năng, lập kế hoạch kiểm thử và viết tài liệu | 100% | 2451160800@e.tlu.edu.vn |
 
 ---
 
