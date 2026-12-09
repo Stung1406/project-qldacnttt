@@ -4,7 +4,7 @@
 > **Tên đề tài:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** [Họ và tên thành viên thứ 5 - Mã SV]
+> **Người phụ trách tệp:** [Nguyen Trung Kien  - 2451160800]
 
 ---
 
