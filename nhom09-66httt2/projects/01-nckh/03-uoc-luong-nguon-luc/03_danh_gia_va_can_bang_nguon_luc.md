@@ -5,7 +5,7 @@
 > **Nhóm thực hiện:** `nhom09-66httt2`
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường
-> **Người phụ trách tệp:** Nguyễn Trung Kiên - 2451160800 (Dev/QA, viết tắt: `TK`)
+> **Người phụ trách tệp:** Nguyễn Trung Kiên - 2451160800 
 > **Trạng thái:** Phương án cân bằng lập từ số liệu kế hoạch; lịch học, kỹ năng và ngày trên GitHub Projects cần được thành viên/nhóm trưởng xác nhận trước khi chốt.
 
 ---
