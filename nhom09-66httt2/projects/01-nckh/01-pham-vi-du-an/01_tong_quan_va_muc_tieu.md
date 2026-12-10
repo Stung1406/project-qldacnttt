@@ -3,7 +3,7 @@
 > **Dự án:** Dự án 01 - Đề tài Nghiên cứu khoa học (NCKH)  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** [Nguyễn Sơn Tùng- 2451160848]
+> **Người phụ trách tệp:** [Nguyễn Sơn Tùng- MSV : 2451160848]
 
 ---
 

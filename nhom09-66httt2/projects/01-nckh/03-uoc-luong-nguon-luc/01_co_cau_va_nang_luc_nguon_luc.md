@@ -5,7 +5,7 @@
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** Phạm Đức Anh - 2451160746  
+> **Người phụ trách tệp:** Phạm Đức Anh - MSV: 2451160746  
 > **Trạng thái số liệu:** Bản lập kế hoạch; lịch, cấu hình thiết bị, kỹ năng và hạn mức dịch vụ cần thành viên xác nhận trước khi chốt.
 
 ---
