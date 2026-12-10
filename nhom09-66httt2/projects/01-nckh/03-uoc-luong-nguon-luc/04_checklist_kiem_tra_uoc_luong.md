@@ -5,7 +5,7 @@
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** Nguyễn Sơn Tùng - 2451160848 (Nhóm trưởng / PM, viết tắt: `ST`)  
+> **Người phụ trách tệp:** Nguyễn Sơn Tùng - MSV : 2451160848 (Nhóm trưởng / PM, viết tắt: `ST`)  
 > **Tài liệu đối chiếu:** `danhsachnhom.md`, bộ hồ sơ Task 01 (`01_tong_quan_va_muc_tieu.md` – `05_kiem_soat_thay_doi_pham_vi.md`) và 4 tệp Task 03 (`01`, `02`, `03`, `05` trong `03-uoc-luong-nguon-luc/`).
 
 ---
