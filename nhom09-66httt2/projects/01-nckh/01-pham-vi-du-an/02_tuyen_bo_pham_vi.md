@@ -4,7 +4,7 @@
 > **Tên đề tài:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** [Nguyễn Thanh Thúy - 2451160835]
+> **Người phụ trách tệp:** [Nguyễn Thanh Thúy -MSV: 2451160835]
 
 ---
 
@@ -23,8 +23,8 @@
 ## 2. Phân Định Phạm Vi Dự Án
 
 ### 2.1. Trong phạm vi (In-Scope)
-Những hạng mục công việc và chức năng **bắt buộc thực hiện** trong phạm vi đề tài:
-1. **Nghiên cứu & đề xuất mô hình đánh giá:** Tổng quan tài liệu và xây dựng bộ tiêu chí/chỉ số đánh giá quá trình học tập dựa trên dấu vết (số lần chỉnh sửa, độ biến thiên nội dung giữa các bản nháp, thời gian/chuỗi thao tác, đặc trưng tương tác với AI).
+Những hạng mục công việc và chức năng **bắt buộc thực hiện** trong phạm vi đề tài nghiên cứu khoa học:
+1. **Nghiên cứu & đề xuất mô hình đánh giá:** Tổng quan tài liệu và xây dựng bộ tiêu chí/chỉ số đánh giá quá trình học tập dựa trên dấu vết (số lần chỉnh sửa, độ biến thiên nội dung giữa các bản nháp, thời gian/chuỗi thao tác, đặc trưng tương tác với AI, ).
 2. **Quản lý phiên làm việc & dấu vết bài làm của sinh viên:**
    - Tạo bài tập/nhiệm vụ học tập và cho phép sinh viên thực hiện, lưu nhiều phiên bản bản nháp (snapshots/revisions).
    - Lưu vết lịch sử chỉnh sửa (diff giữa các phiên bản theo dòng thời gian).
@@ -32,9 +32,9 @@ Những hạng mục công việc và chức năng **bắt buộc thực hiện*
    - Cung cấp khung ghi nhận/tích hợp lịch sử prompt và phản hồi từ AI tạo sinh gắn với từng bài tập.
    - Phân loại sơ bộ mục đích tương tác AI (ví dụ: gợi ý ý tưởng, giải thích khái niệm, sửa lỗi, sinh nội dung trực tiếp).
 4. **Phân tích & trực quan hóa trên Dashboard giảng viên:**
-   - Tổng hợp dòng thời gian quá trình làm bài (Learning Process Timeline) của từng sinh viên.
+   - Tổng hợp dòng thời gian quá trình làm bài (Learning Process Timeline) của từng sinh viên trong nhóm  .
    - Hiển thị các chỉ số định lượng và biểu đồ hỗ trợ giảng viên tham khảo khi chấm điểm/đánh giá năng lực.
-5. **Thử nghiệm, kiểm thử & hoàn thiện hồ sơ NCKH:** Xây dựng dữ liệu mẫu, kiểm thử chức năng, đánh giá kết quả và viết báo cáo NCKH.
+5. **Thử nghiệm, kiểm thử & hoàn thiện hồ sơ NCKH:** Xây dựng dữ liệu mẫu, kiểm thử chức năng, đánh giá kết quả và viết báo cáo NCKH của nhóm.
 
 ### 2.2. Ngoài phạm vi (Out-of-Scope)
 Những hạng mục **không thực hiện** trong giai đoạn dự án này nhằm kiểm soát nguồn lực và tránh trôi phạm vi (Scope Creep):
