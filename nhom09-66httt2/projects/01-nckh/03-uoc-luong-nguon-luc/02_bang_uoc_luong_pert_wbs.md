@@ -5,7 +5,7 @@
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** Nguyễn Thị Minh Anh - 2451160744 (Tech Lead/Dev, viết tắt: `MA`)  
+> **Người phụ trách tệp:** Nguyễn Thị Minh Anh - 2451160744
 > **Tài liệu đối chiếu:** `danhsachnhom.md`, bộ hồ sơ phạm vi (`01_tong_quan_va_muc_tieu.md` – `04_raci_va_kiem_soat_pham_vi.md`) và `01_co_cau_va_nang_luc_nguon_luc.md`.
 
 ---
