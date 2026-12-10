@@ -5,7 +5,7 @@
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** Nguyễn Thanh Thúy - 2451160835 (Dev/QA, viết tắt: `TT`)  
+> **Người phụ trách tệp:** Nguyễn Thanh Thúy - MSV : 2451160835 (Dev/QA, viết tắt: `TT`)  
 > **Tài liệu đối chiếu:** `danhsachnhom.md`, `01_tong_quan_va_muc_tieu.md`, `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, `01_co_cau_va_nang_luc_nguon_luc.md`, `02_bang_uoc_luong_pert_wbs.md`.
 
 ---
@@ -23,11 +23,11 @@ Theo `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.1), thông số phần cứng
 
 | Mã TV | Thành viên & Vai trò | Cấu hình thực tế (`01_co_cau...`) | Ngưỡng tối thiểu lập kế hoạch (CPU / RAM / SSD / GPU) | Giờ máy WBS `1.3.1`–`1.4.2` (giờ) | Giờ máy WBS tài liệu & khác (giờ) | Tổng giờ máy cơ sở $E$ (giờ) | Tổng giờ máy gồm dự phòng 15% (giờ) | Nhu cầu RAM khuyến nghị |
 | :-: | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :---: |
-| `ST` | Nguyễn Sơn Tùng (`2451160848` — PM) | Chưa xác nhận | CPU $\ge$ 4 nhân; RAM $\ge$ 8 GB; SSD trống $\ge$ 20 GB; GPU tích hợp | 10,00 | 45,50 | **55,50** | 63,83 | 8 GB RAM |
-| `MA` | Nguyễn Thị Minh Anh (`2451160744` — Tech Lead) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 16 GB *(tối thiểu 8 GB)*; SSD trống $\ge$ 40 GB; GPU tích hợp | 61,00 | 54,50 | **115,50** | 132,83 | 8–16 GB RAM |
-| `TT` | Nguyễn Thanh Thúy (`2451160835` — Dev/QA) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 8–16 GB; SSD trống $\ge$ 30 GB; GPU tích hợp | 61,50 | 35,50 | **97,00** | 111,55 | 8–16 GB RAM |
-| `ĐA` | Phạm Đức Anh (`2451160746` — BA) | Chưa xác nhận | CPU $\ge$ 4 nhân; RAM $\ge$ 8 GB; SSD trống $\ge$ 20 GB; GPU tích hợp | 12,00 | 74,50 | **86,50** | 99,48 | 8 GB RAM |
-| `TK` | Nguyễn Trung Kiên (`2451160800` — Dev/QA) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 8–16 GB; SSD trống $\ge$ 30 GB; GPU tích hợp | 67,50 | 38,00 | **105,50** | 121,33 | 8–16 GB RAM |
+| `ST` | Nguyễn Sơn Tùng (`MSV : 2451160848` — PM) | Chưa xác nhận | CPU $\ge$ 4 nhân; RAM $\ge$ 8 GB; SSD trống $\ge$ 20 GB; GPU tích hợp | 10,00 | 45,50 | **55,50** | 63,83 | 8 GB RAM |
+| `MA` | Nguyễn Thị Minh Anh (`MSV : 2451160744` — Tech Lead) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 16 GB *(tối thiểu 8 GB)*; SSD trống $\ge$ 40 GB; GPU tích hợp | 61,00 | 54,50 | **115,50** | 132,83 | 8–16 GB RAM |
+| `TT` | Nguyễn Thanh Thúy (`MSV : 2451160835` — Dev/QA) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 8–16 GB; SSD trống $\ge$ 30 GB; GPU tích hợp | 61,50 | 35,50 | **97,00** | 111,55 | 8–16 GB RAM |
+| `ĐA` | Phạm Đức Anh (`MSV : 2451160746` — BA) | Chưa xác nhận | CPU $\ge$ 4 nhân; RAM $\ge$ 8 GB; SSD trống $\ge$ 20 GB; GPU tích hợp | 12,00 | 74,50 | **86,50** | 99,48 | 8 GB RAM |
+| `TK` | Nguyễn Trung Kiên (`MSV : 2451160800` — Dev/QA) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 8–16 GB; SSD trống $\ge$ 30 GB; GPU tích hợp | 67,50 | 38,00 | **105,50** | 121,33 | 8–16 GB RAM |
 | **Tổng** | **05 máy cá nhân** | **Chờ 5 thành viên điền** | **Tận dụng 100% thiết bị sẵn có (`0 VNĐ` mua sắm)** | **212,00** | **248,00** | **460,00** | **529,00** | **8–16 GB/máy** |
 
 *(Lưu ý làm tròn: Các ô giờ gồm dự phòng 15% của từng thành viên hiển thị 2 chữ số thập phân; tổng chính xác là $460{,}00 \times 1{,}15 = 529{,}00$ giờ máy, khớp tuyệt đối `02_bang_uoc_luong_pert_wbs.md`.)*
@@ -154,11 +154,11 @@ Cơ sở tham khảo: Mức lương thực tập sinh / bán thời gian (*IT In
 
 | Mã TV | Họ và tên | Vai trò | Tổng giờ công $E$ (giờ) | Đơn giá (VNĐ/giờ) | Chi phí nhân công cơ sở (VNĐ) | Tỷ trọng chi phí (%) |
 | :-: | :--- | :--- | ---: | ---: | ---: | ---: |
-| `ST` | Nguyễn Sơn Tùng (`2451160848`) | PM | 55,50 | 55.000 | 3.052.500 | 13,03% |
-| `MA` | Nguyễn Thị Minh Anh (`2451160744`) | Tech Lead/Dev | 115,50 | 60.000 | 6.930.000 | 29,59% |
-| `TT` | Nguyễn Thanh Thúy (`2451160835`) | Dev/QA | 97,00 | 45.000 | 4.365.000 | 18,64% |
-| `ĐA` | Phạm Đức Anh (`2451160746`) | BA | 86,50 | 50.000 | 4.325.000 | 18,47% |
-| `TK` | Nguyễn Trung Kiên (`2451160800`) | Dev/QA | 105,50 | 45.000 | 4.747.500 | 20,27% |
+| `ST` | Nguyễn Sơn Tùng (`MSV : 2451160848`) | PM | 55,50 | 55.000 | 3.052.500 | 13,03% |
+| `MA` | Nguyễn Thị Minh Anh (`MSV : 2451160744`) | Tech Lead/Dev | 115,50 | 60.000 | 6.930.000 | 29,59% |
+| `TT` | Nguyễn Thanh Thúy (`MSV : 2451160835`) | Dev/QA | 97,00 | 45.000 | 4.365.000 | 18,64% |
+| `ĐA` | Phạm Đức Anh (`MSV : 2451160746`) | BA | 86,50 | 50.000 | 4.325.000 | 18,47% |
+| `TK` | Nguyễn Trung Kiên (`MSV : 2451160800`) | Dev/QA | 105,50 | 45.000 | 4.747.500 | 20,27% |
 | **Tổng B** | **Toàn nhóm (05 thành viên)** | **5 vai trò** | **460,00** | *(TB ~50.913)* | **23.420.000** | **100,00%** |
 
 #### 3.2.3. Bảng phân bổ chi phí nhân công quy đổi theo 05 Giai đoạn / Milestone (`M1`–`M5`)
