@@ -10,6 +10,9 @@
 | 1.3.1 | Thiết lập môi trường phát triển, khung Backend/Frontend & CSDL | [#16](https://github.com/Stung1406/project-qldacnttt/issues/16) | GĐ3 - 1.3 Xây dựng Prototype | MA (minhanh137), TK (kienbest) | 20 | 2026-10-19 | 2026-10-25 | #15, [WBS-1.2.3] | Todo |
 | 1.3.2 | Phát triển module ghi nhận lịch sử chỉnh sửa, bản nháp & tương tác AI | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) | GĐ3 - 1.3 Xây dựng Prototype | MA (minhanh137), TT (thuyst45-pixel), TK (kienbest) | 42 | 2026-10-23 | 2026-11-05 | #16 | Todo |
 | 1.3.3 | Phát triển module tính toán chỉ số quá trình & phân loại tương tác AI | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) | GĐ3 - 1.3 Xây dựng Prototype | MA (minhanh137), TK (kienbest) | 35 | 2026-10-29 | 2026-11-10 | #12, #16, #17 | Todo |
-| — | — | — | — | TT | — | — | — | — | — |
+| 1.2.3 | Thiết kế cơ sở dữ liệu (ERD) & nguyên mẫu giao diện (UI/UX Dashboard) | [#19](https://github.com/Stung1406/project-qldacnttt/issues/19) | GĐ2 - 1.2 Phân tích & Thiết kế | TT (thuyst45-pixel) | 27 | 2026-10-09 | 2026-10-18 | #13, #15 | Todo |
+| 1.3.4 | Phát triển Dashboard trực quan hóa dấu vết quá trình cho giảng viên | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) | GĐ3 - 1.3 Xây dựng Prototype | TT (thuyst45-pixel), MA (minhanh137), TK (kienbest) | 58 | 2026-11-02 | 2026-11-15 | #19, #17, #18 | Todo |
+| 1.4.2 | Kiểm thử chức năng, đo lường chỉ số & hiệu chỉnh thuật toán/giao diện | [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) | GĐ4 - 1.4 Kiểm thử & Đánh giá | TT (thuyst45-pixel), MA (minhanh137), TK (kienbest) | 27 | 2026-11-20 | 2026-11-27 | #20, [WBS-1.4.1] | Todo |
+| 1.4.3 | Phân tích kết quả thực nghiệm & đánh giá hiệu quả hỗ trợ chấm điểm | [#22](https://github.com/Stung1406/project-qldacnttt/issues/22) | GĐ4 - 1.4 Kiểm thử & Đánh giá | TT (thuyst45-pixel), ĐA (Wayto1303) | 18 | 2026-11-24 | 2026-11-29 | [WBS-1.4.1], #21 | Todo |
 | — | — | — | — | TK | — | — | — | — | — |
 | — | — | — | — | ST | — | — | — | — | — |
