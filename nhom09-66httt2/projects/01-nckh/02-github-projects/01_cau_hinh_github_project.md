@@ -1,65 +1,76 @@
 # Cấu hình GitHub Project #13 — Nhiệm vụ 02
 
-## Liên kết
+> **Nhóm:** `nhom09-66httt2` · **Repository:** `Stung1406/project-qldacnttt` · **Nhánh:** `nhom09-66httt2`
+> **Quản lý Project:** Nguyễn Sơn Tùng (`Stung1406`, PM)
 
-- Project công khai: [QLDACNTT — nhom09-66httt2](https://github.com/users/Stung1406/projects/13)
-- Issues của repository: [Stung1406/project-qldacnttt/issues](https://github.com/Stung1406/project-qldacnttt/issues)
-- Repository: [Stung1406/project-qldacnttt](https://github.com/Stung1406/project-qldacnttt)
-- Nhánh làm việc: `nhom09-66httt2`
+## 1. Liên kết và quyền truy cập
 
-## Milestones
+- **GitHub Project #13:** [QLDACNTT — nhom09-66httt2](https://github.com/users/Stung1406/projects/13)
+- **Danh sách Issues của repository:** [Stung1406/project-qldacnttt/issues](https://github.com/Stung1406/project-qldacnttt/issues)
+- **Repository:** [Stung1406/project-qldacnttt](https://github.com/Stung1406/project-qldacnttt)
+- Project được cấu hình công khai để xem. Issues thuộc repository công khai; quyền chỉnh sửa Project được quản lý riêng trong **Project → Settings → Manage access**.
 
-| Giai đoạn | Tên Milestone | Hạn hoàn thành |
-|---|---|---|
-| GĐ1 | 1.1 Khởi tạo & Nghiên cứu | 2026-09-27 |
-| GĐ2 | 1.2 Phân tích & Thiết kế | 2026-10-18 |
-| GĐ3 | 1.3 Xây dựng Prototype | 2026-11-15 |
-| GĐ4 | 1.4 Kiểm thử & Đánh giá | 2026-11-29 |
-| GĐ5 | 1.5 Tổng kết & Bàn giao | 2026-12-13 |
+## 2. Milestones
 
-## Labels chuẩn
+| Milestone | Phạm vi | Hạn hoàn thành |
+|---|---|---:|
+| GĐ1 - 1.1 Khởi tạo & Nghiên cứu | Khởi tạo, nghiên cứu và chỉ số | 2026-09-27 |
+| GĐ2 - 1.2 Phân tích & Thiết kế | SRS, kiến trúc, CSDL và UI/UX | 2026-10-18 |
+| GĐ3 - 1.3 Xây dựng Prototype | Nền tảng, các module và Dashboard | 2026-11-15 |
+| GĐ4 - 1.4 Kiểm thử & Đánh giá | Dữ liệu mẫu, kiểm thử và phân tích | 2026-11-29 |
+| GĐ5 - 1.5 Tổng kết & Bàn giao | Báo cáo, demo, nghiệm thu và nộp bài | 2026-12-13 |
+
+## 3. Labels
 
 | Nhóm | Labels |
 |---|---|
-| Loại việc | `type:research`, `type:docs`, `type:design`, `type:dev`, `type:test`, `type:change-request` |
-| Ưu tiên | `priority:high`, `priority:medium`, `priority:low` |
+| Loại công việc | `type:research`, `type:docs`, `type:design`, `type:dev`, `type:test`, `type:change-request` |
+| Mức ưu tiên | `priority:high`, `priority:medium`, `priority:low` |
 | Kiểm soát | `blocked`, `out-of-scope` |
 
-## Custom fields trên Project
+## 4. Project fields
 
-| Field | Kiểu | Giá trị |
+| Field | Kiểu | Các giá trị / cách dùng |
 |---|---|---|
 | Status | Single select | Todo, In Progress, In Review, Done |
 | Priority | Single select | High, Medium, Low |
-| Start Date | Date | Ngày bắt đầu dự kiến |
-| Target Date | Date | Hạn hoàn thành dự kiến |
-| Estimate | Number | Ước lượng điểm công |
+| Start Date | Date | Ngày dự kiến bắt đầu |
+| Target Date | Date | Ngày dự kiến hoàn tất |
+| Estimate | Number | Ước lượng công việc, đơn vị giờ-người theo PERT |
 | Phase | Single select | GĐ1 - 1.1, GĐ2 - 1.2, GĐ3 - 1.3, GĐ4 - 1.4, GĐ5 - 1.5 |
 
-## Issue template — 5 mục bắt buộc
+## 5. Issue template và quy ước làm việc
 
-1. **Mã WBS:** mã gói công việc, ví dụ `1.5.2`.
-2. **Mô tả công việc:** phạm vi và hoạt động phải thực hiện.
-3. **Sản phẩm đầu ra:** tài liệu, mã nguồn hoặc minh chứng bàn giao.
-4. **Phụ thuộc (Depends on):** liên kết issue tiền nhiệm theo số issue.
-5. **Tiêu chí nghiệm thu (Acceptance Criteria):** danh sách checkbox `- [ ] ...`; PM đánh dấu hoàn thành sau khi rà soát minh chứng.
+Mỗi Issue công việc cần có đủ năm phần:
 
-## Các chế độ xem
+1. **Mã WBS** — ví dụ `1.5.2`.
+2. **Mô tả công việc** — phạm vi, hoạt động và trách nhiệm thực hiện.
+3. **Sản phẩm đầu ra** — tệp, mã nguồn hoặc minh chứng cần bàn giao.
+4. **Phụ thuộc (Depends on)** — số Issue tiền nhiệm, ghi rõ quan hệ phụ thuộc.
+5. **Tiêu chí nghiệm thu (Acceptance Criteria)** — các checkbox `- [ ] ...`; chỉ chuyển sang hoàn tất sau khi PM kiểm tra minh chứng.
+
+Quy ước trạng thái: thành viên cập nhật Issue và Project khi bắt đầu hoặc bàn giao để review; người nghiệm thu kiểm tra tiêu chí và minh chứng, sau đó cập nhật trạng thái hoàn tất. Yêu cầu thay đổi phạm vi phải được ghi nhận và xem xét riêng trước khi thực hiện.
+
+## 6. Views đã thiết lập
 
 - **Table:** các cột Title, Assignees, Status, Milestone, Labels, Priority, Estimate, Start Date, Target Date; nhóm theo Milestone.
-- **Board:** nhóm thẻ theo Status với các cột Todo, In Progress, In Review, Done.
-- **Roadmap:** trục thời gian dùng Start Date và Target Date.
+- **Board:** nhóm theo Status với Todo, In Progress, In Review và Done.
+- **Roadmap:** hiển thị tiến độ theo hai trường ngày Start Date và Target Date.
 
-## Ảnh minh họa
+Ảnh chụp trong thư mục `images/` là minh chứng trực tiếp từ Project. Ảnh Table hiển thị các cột đầu tiên do chiều rộng màn hình; các field còn lại nằm tiếp về bên phải.
 
-### Table
+## 7. Ảnh minh họa
+
+### Table — nhóm theo Milestone
 ![Table view](images/table_view.png)
 
-### Board
+### Board — nhóm theo Status
 ![Board view](images/board_view.png)
 
-### Roadmap
+### Roadmap — Start Date và Target Date
 ![Roadmap view](images/roadmap_view.png)
 
-### Issue review
+### Issue mẫu — quyết định xử lý CR-01
 ![Issue review sample](images/issue_review_sample.png)
+
+Issue mẫu #25 ghi nhận quyết định **Not planned** cho đề xuất ngoài phạm vi hiện tại. Issue #24 vẫn ở In Review để bổ sung phần tổng quan và tài liệu tham khảo còn thiếu; việc chuyển sang Done phụ thuộc hoàn tất tiêu chí nghiệm thu.

@@ -1,0 +1,120 @@
+# Phân công và cân bằng tải nguồn lực
+
+> **Dự án:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh
+> **Nhóm:** `nhom09-66httt2` · **Học phần:** QLDACNTT (66HTTT2)
+> **Project:** [GitHub Project #13](https://github.com/users/Stung1406/projects/13) · **Repository:** [Stung1406/project-qldacnttt](https://github.com/Stung1406/project-qldacnttt)
+> **Cơ sở:** WBS, RACI Task 01, PERT và phương án leveling/smoothing trong thư mục `03-uoc-luong-nguon-luc/`.
+
+## 1. Mục tiêu và quy ước
+
+Tài liệu này nối phân công WBS với Issue thật trên GitHub, đối chiếu ước lượng công việc với khả năng dự kiến của từng thành viên, và nêu cách san tải mà không đổi tổng effort.
+
+- **R (Responsible):** trực tiếp thực hiện.
+- **A (Accountable):** chịu trách nhiệm và nghiệm thu đầu ra. Mỗi gói chỉ có một A.
+- **C (Consulted):** tham vấn hoặc review.
+- **I (Informed):** được cập nhật, không tính giờ thực hiện trong bảng PERT.
+- Estimate là **giờ-người (person-hours)**. Khi có nhiều người cùng thực hiện, đây là tổng giờ của cả gói, không phải giờ cho từng người.
+- GitHub Assignees là người đang được gán Issue; bảng không thay thế RACI chi tiết. Các phương án hỗ trợ/backup được nêu riêng để tránh nhầm với phân công đã lưu trên Project.
+
+## 2. Thành viên và năng lực theo vai trò
+
+| Mã | Thành viên | Vai trò | Trọng tâm phân công |
+|---|---|---|---|
+| ST | Nguyễn Sơn Tùng (`Stung1406`, 2451160848) | Nhóm trưởng / PM | Điều phối, tiến độ, nghiệm thu, kiểm soát thay đổi, demo và bàn giao |
+| MA | Nguyễn Thị Minh Anh (`minhanh137`, 2451160744) | Tech Lead / Dev | Kiến trúc, phát triển lõi, tích hợp kỹ thuật |
+| TT | Nguyễn Thanh Thúy (`thuyst45-pixel`, 2451160835) | Dev / QA | UI, kiểm thử, dữ liệu thử nghiệm, demo |
+| ĐA | Phạm Đức Anh (`Wayto1303`, 2451160746) | BA | Yêu cầu, phạm vi, nghiên cứu, tài liệu và báo cáo |
+| TK | Nguyễn Trung Kiên (`kienbest`, 2451160800) | Dev / QA | Phát triển chức năng, kiểm thử, kiểm tra dữ liệu và tài liệu |
+
+Skill Matrix trong hồ sơ nguồn lực là đánh giá sơ bộ theo vai trò, chưa phải tự đánh giá đã được từng thành viên xác nhận. Quỹ giờ khả dụng cũng dựa trên lịch học/thi/bận mẫu; cần cập nhật khi có lịch thực tế.
+
+## 3. Phân công WBS, GitHub Issues và Estimate
+
+Mã Issue, người được gán, mốc ngày và trạng thái dưới đây lấy từ bảng ánh xạ WBS–Issues. Vai trò RACI lấy từ `01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md`; giờ lấy từ bảng PERT. Ngày thể hiện lịch hiện tại trên GitHub Project.
+
+| WBS | Issue | Gói công việc | Estimate (giờ) | Assignees trên GitHub | RACI chính |
+|---|---:|---|---:|---|---|
+| 1.1.1 | [#11](https://github.com/Stung1406/project-qldacnttt/issues/11) | Mục tiêu, phạm vi và kế hoạch dự án | 30 | ĐA | ST: A; ĐA: R |
+| 1.1.2 | [#24](https://github.com/Stung1406/project-qldacnttt/issues/24) | Tổng quan Learning Analytics và đánh giá quá trình | 33 | ĐA, TK | ĐA: A/R; TK: R |
+| 1.1.3 | [#12](https://github.com/Stung1406/project-qldacnttt/issues/12) | Bộ chỉ số đánh giá quá trình | 23 | MA, ĐA | ST: A; MA, ĐA: R |
+| 1.2.1 | [#13](https://github.com/Stung1406/project-qldacnttt/issues/13) | Khảo sát nhu cầu và đặc tả SRS | 31 | ĐA | ĐA: A/R |
+| 1.2.2 | [#15](https://github.com/Stung1406/project-qldacnttt/issues/15) | Kiến trúc và luồng thu thập dấu vết | 24 | MA | MA: A/R |
+| 1.2.3 | [#19](https://github.com/Stung1406/project-qldacnttt/issues/19) | ERD và nguyên mẫu UI/UX Dashboard | 27 | TT | MA: A; TT: R |
+| 1.3.1 | [#16](https://github.com/Stung1406/project-qldacnttt/issues/16) | Môi trường phát triển, khung BE/FE và CSDL | 20 | MA, TK | MA: A/R; TK: R |
+| 1.3.2 | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) | Logger lịch sử chỉnh sửa, bản nháp và tương tác AI | 42 | MA, TT, TK | MA: A/R; TT, TK: R |
+| 1.3.3 | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) | Tính chỉ số quá trình và phân loại tương tác AI | 35 | MA, TK | MA: A/R; TK: R |
+| 1.3.4 | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) | Dashboard trực quan hóa dấu vết học tập | 58 | MA, TT, TK | TT: A/R; MA, TK: R |
+| 1.4.1 | [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) | Dataset 25 phiên mẫu và kịch bản kiểm thử | 30 | TT, TK | TT: A/R; TK: R |
+| 1.4.2 | [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) | Kiểm thử, đo lường và hiệu chỉnh | 27 | MA, TT, TK | TT: A/R; MA, TK: R |
+| 1.4.3 | [#22](https://github.com/Stung1406/project-qldacnttt/issues/22) | Phân tích kết quả thực nghiệm | 18 | TT, ĐA | ST: A; TT, ĐA: R |
+| 1.5.1 | [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) | Báo cáo tổng kết đề tài NCKH | 28 | ĐA, TK | ST: A; ĐA, TK: R |
+| 1.5.2 | [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) | Slide thuyết trình và kịch bản demo | 18 | ST, MA, ĐA | ST: A/R; MA, ĐA: R |
+| 1.5.3 | [#10](https://github.com/Stung1406/project-qldacnttt/issues/10) | Rà soát nghiệm thu, chuẩn GitHub và nộp bài | 16 | ST | ST: A/R |
+
+**Tổng Estimate:** 460 giờ cho 16 gói WBS. Trạng thái thực tế, phụ thuộc và ngày cụ thể được theo dõi tại [bảng ánh xạ WBS–Issues](02_bang_anh_xa_wbs_issues.md). Issue #11 đã Done; #24 vẫn In Review vì chưa đủ minh chứng cho tiêu chí tổng quan và tài liệu tham khảo.
+
+## 4. Capacity và tải sau cân bằng
+
+Available Hours dưới đây là số kế hoạch từ hồ sơ nguồn lực với Focus Factor 0,75. Đây chưa phải cam kết giờ rảnh đã xác nhận với từng thành viên.
+
+| Thành viên | M1 khả dụng | M2 khả dụng | M3 khả dụng | M4 khả dụng | M5 khả dụng | Tổng khả dụng |
+|---|---:|---:|---:|---:|---:|---:|
+| ST | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | 147,00 |
+| MA | 33,75 | 33,75 | 45,00 | 12,00 | 12,00 | 136,50 |
+| TT | 33,75 | 33,75 | 45,00 | 12,00 | 12,00 | 136,50 |
+| ĐA | 31,50 | 31,50 | 42,00 | 10,50 | 10,50 | 126,00 |
+| TK | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | 147,00 |
+| **Toàn nhóm** | **171,00** | **171,00** | **228,00** | **61,50** | **61,50** | **693,00** |
+
+| Thành viên | Demand M1 | Demand M2 | Demand M3 | Demand M4 | Demand M5 | Tổng Demand | Utilization toàn kỳ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ST | 20 | 14 | 42 | 8 | 9 | 93 | 63,27% |
+| MA | 15 | 18 | 44 | 8 | 9 | 94 | 68,86% |
+| TT | 12 | 18 | 45 | 10 | 9 | 94 | 68,86% |
+| ĐA | 23 | 18 | 27 | 9 | 9 | 86 | 68,25% |
+| TK | 16 | 14 | 44 | 10 | 9 | 93 | 63,27% |
+| **Toàn nhóm** | **86** | **82** | **202** | **45** | **45** | **460** | **66,38%** |
+
+Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Các số được tính từ lịch C/E/P mẫu trong hồ sơ nguồn lực, vì vậy cần tính lại nếu lịch thực tế thay đổi.
+
+## 5. Phương án san tải (Leveling / Smoothing)
+
+Tổng giờ của các gói không đổi; chỉ đưa phần chuẩn bị độc lập lên sớm hơn để giảm đỉnh ở giai đoạn kiểm thử và tổng kết.
+
+| WBS / Issue | Estimate giữ nguyên | Điều chỉnh thời điểm | Phân công hỗ trợ / kiểm soát |
+|---|---:|---|---|
+| 1.4.1 / #23 | 30 giờ | Chuyển 25 giờ chuẩn bị cấu trúc dataset, generator, kịch bản và nhãn sơ bộ sang tuần 9–10 (M3); giữ 5 giờ rà soát và chốt ở tuần 11–12 (M4). | TT chịu trách nhiệm QA; TK kiểm tra dữ liệu; ST/ĐA góp kịch bản và tiêu chí; MA tham vấn. |
+| 1.4.2 / #21 | 27 giờ | Chuyển 5 giờ soạn test case, checklist và chuẩn bị môi trường sang tuần 10 (M3); giữ 22 giờ chạy test, sửa lỗi và xác nhận trong M4. | TT dẫn kiểm thử; TK chạy/đối chiếu; MA xử lý lỗi kỹ thuật. |
+| 1.5.1 / #14 | 28 giờ | Chuyển 17 giờ lập dàn ý, phương pháp và khung bảng biểu sang tuần 9–10 (M3); giữ 11 giờ hoàn thiện số liệu, biên tập và kết xuất trong M5. | ĐA biên tập; ST viết/rà phần quản lý; TK cung cấp minh chứng kỹ thuật; MA/TT review. |
+
+| Milestone | Demand trước | Thay đổi | Demand sau | Khả dụng nhóm | Utilization sau |
+|---|---:|---:|---:|---:|---:|
+| M1 | 86 | 0 | 86 | 171 | 50,29% |
+| M2 | 82 | 0 | 82 | 171 | 47,95% |
+| M3 | 155 | +47 | 202 | 228 | 88,60% |
+| M4 | 75 | -30 | 45 | 61,50 | 73,17% |
+| M5 | 62 | -17 | 45 | 61,50 | 73,17% |
+| **Tổng** | **460** | **0** | **460** | **693** | **66,38%** |
+
+Đây là kế hoạch san tải, không tự động cập nhật các giờ theo người trên GitHub. Trước khi áp dụng, PM và các R cần xác nhận điều chuyển không vi phạm phụ thuộc kỹ thuật hoặc đưa kết quả chưa có vào báo cáo.
+
+## 6. Kiểm soát kỹ năng và người dự phòng
+
+| Điểm phụ thuộc / WBS | Rủi ro | Người hỗ trợ / cách giảm phụ thuộc |
+|---|---|---|
+| 1.2.2 — kiến trúc và luồng dữ liệu | Kiến thức kiến trúc tập trung ở MA | Pair MA–TK; lưu sơ đồ luồng, hợp đồng API và quyết định kiến trúc; ĐA rà yêu cầu và quy tắc dữ liệu. |
+| 1.3.2 — logger/diff | MA chịu trách nhiệm thiết kế kỹ thuật lõi | Pair MA–TK cho logger; TT nhận phần UI/QA/autosave; lưu mẫu log và hướng dẫn chạy để tiếp quản được. |
+| 1.3.3 — chỉ số / phân loại | Công thức cần vừa đúng kỹ thuật vừa đúng nghiệp vụ | ST/ĐA duyệt công thức; MA–TK triển khai; tạo bộ test chuẩn trước tích hợp; TT chạy hồi quy. |
+| 1.3.4 — Dashboard | TT dẫn UI; tích hợp phụ thuộc MA/TK | MA dự phòng frontend; TK phụ trách tích hợp/test; thống nhất wireframe và tiêu chí từ 1.2.3. |
+| 1.4.1–1.4.2 — dataset và QA | Tải QA có thể tập trung vào TT/TK | Chia checklist kiểm tra giữa hai người; dùng dữ liệu tổng hợp/ẩn danh và lưu quy tắc sinh dữ liệu. |
+| 1.5.1–1.5.3 — báo cáo, demo, bàn giao | Hạn cuối có nhiều đầu ra đồng thời | ĐA dẫn biên tập; ST điều phối/duyệt; MA phụ trách demo kỹ thuật; rehearsal và checklist bàn giao dùng chung. |
+
+Dành hoạt động pair/knowledge transfer trong các giờ Estimate hiện có của 1.3.2/1.3.3; không cộng thêm vào baseline 460 giờ.
+
+## 7. Theo dõi và cập nhật
+
+1. Mỗi R cập nhật tiến độ, minh chứng, phụ thuộc và blocker trong Issue; PM kiểm tra tình trạng trên Project.
+2. Khi lịch học/thi hoặc khả năng tham gia thay đổi, thành viên báo PM; cập nhật Available Hours rồi tính lại Utilization trước khi đổi lịch.
+3. Không giảm Estimate của gói chỉ để làm đẹp tỷ lệ. Thay đổi phạm vi, đầu ra, estimate hoặc milestone phải được ghi nhận và phê duyệt theo quy trình Change Request.
+4. Ghi giờ thực tế và ghi chú chênh lệch sau mỗi milestone để cập nhật cơ sở ước lượng.
+5. Xem [bảng ánh xạ WBS–Issues](02_bang_anh_xa_wbs_issues.md), [PERT WBS](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md) và [đánh giá/cân bằng nguồn lực](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md) cùng nhau. Bảng PERT và tải cân bằng là baseline kế hoạch; ngày/assignees GitHub thể hiện cấu hình hiện tại.
