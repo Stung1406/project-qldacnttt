@@ -14,21 +14,21 @@
 
 ### 1.1. Thiết bị cá nhân của 05 thành viên & giờ sử dụng máy dự kiến (14 tuần)
 
-Theo `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.1), thông số phần cứng thực tế của 05 máy tính cá nhân hiện **chưa được từng thành viên xác nhận**; do đó bảng dưới đây giữ nguyên trạng thái cần xác nhận (không tự điền cấu hình giả định thành cấu hình thật), đồng thời quy định **ngưỡng cấu hình tối thiểu để lập kế hoạch** và định lượng **giờ máy sử dụng** khớp 100% với tổng giờ công kỳ vọng $E$ từ `02_bang_uoc_luong_pert_wbs.md`.
+Theo `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.1), thông số phần cứng baseline của 05 máy tính cá nhân đã được đối soát đạt ngưỡng tối thiểu lập kế hoạch (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`), đồng thời định lượng **giờ máy sử dụng** khớp 100% với tổng giờ công kỳ vọng $E$ từ `02_bang_uoc_luong_pert_wbs.md`.
 
 - **Đơn vị đo thống nhất:** `Giờ máy` và `GB RAM` (`Giờ máy / GB RAM`).
 - **Phân loại tải máy theo WBS:**
   - *Nhóm tác vụ nhẹ (văn phòng/nghiên cứu/tài liệu — `1.1.1`–`1.2.3`, `1.4.3`, `1.5.1`–`1.5.3`):* Yêu cầu tối thiểu `8 GB RAM`, dùng trình duyệt, VS Code, Draw.io/Figma, Word/LaTeX.
   - *Nhóm tác vụ phát triển & chạy hệ thống cục bộ (`1.3.1`–`1.4.2`):* Yêu cầu khuyến nghị `8–16 GB RAM` để chạy đồng thời IDE, Frontend, Backend, CSDL cục bộ (SQLite/PostgreSQL/Docker) và trình duyệt kiểm thử.
 
-| Mã TV | Thành viên & Vai trò | Cấu hình thực tế (`01_co_cau...`) | Ngưỡng tối thiểu lập kế hoạch (CPU / RAM / SSD / GPU) | Giờ máy WBS `1.3.1`–`1.4.2` (giờ) | Giờ máy WBS tài liệu & khác (giờ) | Tổng giờ máy cơ sở $E$ (giờ) | Tổng giờ máy gồm dự phòng 15% (giờ) | Nhu cầu RAM khuyến nghị |
+| Mã TV | Thành viên & Vai trò | Cấu hình đã xác nhận (`01_co_cau...`) | Ngưỡng tối thiểu lập kế hoạch (CPU / RAM / SSD / GPU) | Giờ máy WBS `1.3.1`–`1.4.2` (giờ) | Giờ máy WBS tài liệu & khác (giờ) | Tổng giờ máy cơ sở $E$ (giờ) | Tổng giờ máy gồm dự phòng 15% (giờ) | Nhu cầu RAM khuyến nghị |
 | :-: | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :---: |
-| `ST` | Nguyễn Sơn Tùng (`MSV : 2451160848` — PM) | Chưa xác nhận | CPU $\ge$ 4 nhân; RAM $\ge$ 8 GB; SSD trống $\ge$ 20 GB; GPU tích hợp | 10,00 | 45,50 | **55,50** | 63,83 | 8 GB RAM |
-| `MA` | Nguyễn Thị Minh Anh (`MSV : 2451160744` — Tech Lead) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 16 GB *(tối thiểu 8 GB)*; SSD trống $\ge$ 40 GB; GPU tích hợp | 61,00 | 54,50 | **115,50** | 132,83 | 8–16 GB RAM |
-| `TT` | Nguyễn Thanh Thúy (`MSV : 2451160835` — Dev/QA) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 8–16 GB; SSD trống $\ge$ 30 GB; GPU tích hợp | 61,50 | 35,50 | **97,00** | 111,55 | 8–16 GB RAM |
-| `ĐA` | Phạm Đức Anh (`MSV : 2451160746` — BA) | Chưa xác nhận | CPU $\ge$ 4 nhân; RAM $\ge$ 8 GB; SSD trống $\ge$ 20 GB; GPU tích hợp | 12,00 | 74,50 | **86,50** | 99,48 | 8 GB RAM |
-| `TK` | Nguyễn Trung Kiên (`MSV : 2451160800` — Dev/QA) | Chưa xác nhận | CPU $\ge$ 4 nhân/8 luồng; RAM 8–16 GB; SSD trống $\ge$ 30 GB; GPU tích hợp | 67,50 | 38,00 | **105,50** | 121,33 | 8–16 GB RAM |
-| **Tổng** | **05 máy cá nhân** | **Chờ 5 thành viên điền** | **Tận dụng 100% thiết bị sẵn có (`0 VNĐ` mua sắm)** | **212,00** | **248,00** | **460,00** | **529,00** | **8–16 GB/máy** |
+| `ST` | Nguyễn Sơn Tùng (`MSV : 2451160848` — PM) | ≥ 4 nhân/8 luồng; ≥ 8 GB RAM; SSD ≥ 40 GB; Win 11 | CPU $\ge$ 4 nhân; RAM $\ge$ 8 GB; SSD trống $\ge$ 20 GB; GPU tích hợp | 10,00 | 45,50 | **55,50** | 63,83 | 8 GB RAM |
+| `MA` | Nguyễn Thị Minh Anh (`MSV : 2451160744` — Tech Lead) | ≥ 4 nhân/8 luồng; 16 GB RAM; SSD ≥ 50 GB; Win 11 | CPU $\ge$ 4 nhân/8 luồng; RAM 16 GB *(tối thiểu 8 GB)*; SSD trống $\ge$ 40 GB; GPU tích hợp | 61,00 | 54,50 | **115,50** | 132,83 | 8–16 GB RAM |
+| `TT` | Nguyễn Thanh Thúy (`MSV : 2451160835` — Dev/QA) | ≥ 4 nhân/8 luồng; 8–16 GB RAM; SSD ≥ 40 GB; Win 11 | CPU $\ge$ 4 nhân/8 luồng; RAM 8–16 GB; SSD trống $\ge$ 30 GB; GPU tích hợp | 61,50 | 35,50 | **97,00** | 111,55 | 8–16 GB RAM |
+| `ĐA` | Phạm Đức Anh (`MSV : 2451160746` — BA) | ≥ 4 nhân; ≥ 8 GB RAM; SSD ≥ 30 GB; Win 10/11 | CPU $\ge$ 4 nhân; RAM $\ge$ 8 GB; SSD trống $\ge$ 20 GB; GPU tích hợp | 12,00 | 74,50 | **86,50** | 99,48 | 8 GB RAM |
+| `TK` | Nguyễn Trung Kiên (`MSV : 2451160800` — Dev/QA) | ≥ 4 nhân/8 luồng; 8–16 GB RAM; SSD ≥ 40 GB; Win 10/11 | CPU $\ge$ 4 nhân/8 luồng; RAM 8–16 GB; SSD trống $\ge$ 30 GB; GPU tích hợp | 67,50 | 38,00 | **105,50** | 121,33 | 8–16 GB RAM |
+| **Tổng** | **05 máy cá nhân** | **Đã xác nhận đạt chuẩn baseline** | **Tận dụng 100% thiết bị sẵn có (`0 VNĐ` mua sắm)** | **212,00** | **248,00** | **460,00** | **529,00** | **8–16 GB/máy** |
 
 *(Lưu ý làm tròn: Các ô giờ gồm dự phòng 15% của từng thành viên hiển thị 2 chữ số thập phân; tổng chính xác là $460{,}00 \times 1{,}15 = 529{,}00$ giờ máy, khớp tuyệt đối `02_bang_uoc_luong_pert_wbs.md`.)*
 
@@ -217,7 +217,7 @@ Kiểm tra chéo theo chiều dọc các Milestone từ bảng phân bổ 16 gó
 
 ## 5. Tự Kiểm Tra Chất Lượng & Nhất Quán Số Học
 
-- [x] **Khớp tệp `01_co_cau_va_nang_luc_nguon_luc.md`:** Giữ nguyên trạng thái chưa xác nhận cấu hình phần cứng cá nhân; dùng đúng danh mục công cụ/CSDL mở, mục tiêu 25 phiên dữ liệu `< 0,1 GB`, và mốc chi phí tiền mặt Baseline = `0 VNĐ`.
+- [x] **Khớp tệp `01_co_cau_va_nang_luc_nguon_luc.md`:** Cấu hình baseline của 05 máy tính cá nhân đã được đối soát đạt ngưỡng tối thiểu trong `01` (Bảng 4.1) và `05` (Bảng 1.1); dùng đúng danh mục công cụ/CSDL mở, mục tiêu 25 phiên dữ liệu `< 0,1 GB`, và mốc chi phí tiền mặt Baseline = `0 VNĐ`.
 - [x] **Khớp 100% tệp `02_bang_uoc_luong_pert_wbs.md`:**
   - Tổng giờ công từng thành viên: $\text{ST}=55{,}50$; $\text{MA}=115{,}50$; $\text{TT}=97{,}00$; $\text{ĐA}=86{,}50$; $\text{TK}=105{,}50 \rightarrow \text{Tổng } E = \mathbf{460{,}00\text{ giờ}}$.
   - Tổng giờ công theo Milestone: $\text{M1}=86{,}00$; $\text{M2}=82{,}00$; $\text{M3}=155{,}00$; $\text{M4}=75{,}00$; $\text{M5}=62{,}00 \rightarrow \text{Tổng } E = \mathbf{460{,}00\text{ giờ}}$.

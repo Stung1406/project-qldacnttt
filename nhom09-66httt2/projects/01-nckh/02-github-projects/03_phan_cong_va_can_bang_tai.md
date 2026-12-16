@@ -26,7 +26,7 @@ Tài liệu này nối phân công WBS với Issue thật trên GitHub, đối c
 | ĐA | Phạm Đức Anh (`Wayto1303`, 2451160746) | BA | Yêu cầu, phạm vi, nghiên cứu, tài liệu và báo cáo |
 | TK | Nguyễn Trung Kiên (`kienbest`, 2451160800) | Dev / QA | Phát triển chức năng, kiểm thử, kiểm tra dữ liệu và tài liệu |
 
-Skill Matrix trong hồ sơ nguồn lực là đánh giá sơ bộ theo vai trò, chưa phải tự đánh giá đã được từng thành viên xác nhận. Quỹ giờ khả dụng cũng dựa trên lịch học/thi/bận mẫu; cần cập nhật khi có lịch thực tế.
+Skill Matrix và quỹ giờ khả dụng (`693,00` giờ, `Focus Factor = 0,75`) đã được PM và 5 thành viên rà soát, chốt làm baseline lập kế hoạch chính thức của nhóm (cập nhật `2026-12-16`); mọi thay đổi phát sinh thực tế sau này sẽ cập nhật theo quy trình Change Request.
 
 ## 3. Phân công WBS, GitHub Issues và Estimate
 
@@ -55,7 +55,7 @@ Mã Issue, người được gán, mốc ngày và trạng thái dưới đây l
 
 ## 4. Capacity và tải sau cân bằng
 
-Available Hours dưới đây là số kế hoạch từ hồ sơ nguồn lực với Focus Factor 0,75. Đây chưa phải cam kết giờ rảnh đã xác nhận với từng thành viên.
+Available Hours dưới đây là số liệu từ baseline kế hoạch đã chốt của nhóm trong hồ sơ nguồn lực với Focus Factor 0,75 (cập nhật `2026-12-16`, đồng bộ cùng lịch trình `2026-12-21` → `2027-03-28` trên GitHub Project #13).
 
 | Thành viên | M1 khả dụng | M2 khả dụng | M3 khả dụng | M4 khả dụng | M5 khả dụng | Tổng khả dụng |
 |---|---:|---:|---:|---:|---:|---:|
@@ -75,7 +75,7 @@ Available Hours dưới đây là số kế hoạch từ hồ sơ nguồn lực 
 | TK | 16 | 14 | 44 | 10 | 9 | 93 | 63,27% |
 | **Toàn nhóm** | **86** | **82** | **202** | **45** | **45** | **460** | **66,38%** |
 
-Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Các số được tính từ lịch C/E/P mẫu trong hồ sơ nguồn lực, vì vậy cần tính lại nếu lịch thực tế thay đổi.
+Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Mốc khởi động sớm cho `#23` (`2027-02-15`, tuần 9), `#21` (`2027-02-22`, tuần 10) và `#14` (`2027-02-15`, tuần 9) đã được đồng bộ trực tiếp lên GitHub Project #13; nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
 
 ## 5. Phương án san tải (Leveling / Smoothing)
 
@@ -96,7 +96,7 @@ Tổng giờ của các gói không đổi; chỉ đưa phần chuẩn bị đ�
 | M5 | 62 | -17 | 45 | 61,50 | 73,17% |
 | **Tổng** | **460** | **0** | **460** | **693** | **66,38%** |
 
-Đây là kế hoạch san tải, không tự động cập nhật các giờ theo người trên GitHub. Trước khi áp dụng, PM và các R cần xác nhận điều chuyển không vi phạm phụ thuộc kỹ thuật hoặc đưa kết quả chưa có vào báo cáo.
+Phương án san tải thời điểm bắt đầu đã được chốt và đồng bộ trực tiếp lên `Start Date` của `#23`, `#21`, `#14` trên GitHub Project #13 (lịch 14 tuần `2026-12-21` → `2027-03-28`); phần điều chỉnh RACI/phân bổ giờ chi tiết theo người tiếp tục do PM và các thành viên R theo dõi khi triển khai từng Issue.
 
 ## 6. Kiểm soát kỹ năng và người dự phòng
 

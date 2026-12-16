@@ -15,7 +15,7 @@
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
 | 1 | Nguyễn Sơn Tùng | 2451160848 | 66HTTT2 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160848@e.tlu.edu.vn |
 | 2 | Nguyễn Thị Minh Anh | 2451160744 | 66HTTT2 | Thành viên (Tech Lead/Dev) | Thiết kế kiến trúc, phát triển mã nguồn và tích hợp hệ thống | 100% | 2451160744@e.tlu.edu.vn |
-| 3 | Nguyễn Thanh Thúy | 2451160835 | 66HTTT2 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 24511608435@e.tlu.edu.vn |
+| 3 | Nguyễn Thanh Thúy | 2451160835 | 66HTTT2 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451160835@e.tlu.edu.vn |
 | 4 | Phạm Đức Anh | 2451160746 | 66HTTT2 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160746@e.tlu.edu.vn |
 | 5 | Nguyễn Trung Kiên | 2451160800 | 66HTTT2 | Thành viên (Dev/QA) | Phát triển chức năng, lập kế hoạch kiểm thử và viết tài liệu | 100% | 2451160800@e.tlu.edu.vn |
 
@@ -45,12 +45,12 @@ nhom09-66httt2/
 ## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn (Nếu Có)
 
 ### 4.1. Công cụ và môi trường yêu cầu
-- Công cụ quản lý dự án: [Ví dụ: Microsoft Project, Excel, Jira, Trello, Draw.io]
-- Hệ điều hành (nếu có mã nguồn): [Ví dụ: Windows 10/11, Ubuntu 22.04]
-- Nền tảng thực thi (nếu có mã nguồn): [Ví dụ: Node.js >= 18.x, Python >= 3.10, JDK >= 17]
-- Cơ sở dữ liệu (nếu có mã nguồn): [Ví dụ: PostgreSQL 15, MySQL 8.0, MongoDB 6.0]
+- Công cụ quản lý dự án & thiết kế: Git, GitHub, GitHub Projects ([QLDACNTT — nhom09-66httt2](https://github.com/users/Stung1406/projects/13)), Visual Studio Code, Draw.io (diagrams.net), Figma (Free Tier).
+- Hệ điều hành (phát triển prototype): Windows 10/11 (hỗ trợ chạy tương đương trên Linux/macOS).
+- Nền tảng thực thi (phát triển prototype): Node.js >= 18.x (Frontend React/Next.js + Chart.js), Python >= 3.10 (Backend FastAPI/phân tích dữ liệu) hoặc Node.js/Express.
+- Cơ sở dữ liệu (chạy cục bộ): SQLite (mặc định tối ưu tài nguyên) hoặc PostgreSQL >= 15 cục bộ.
 
-### 4.2. Các bước cài đặt và khởi chạy
-1. Bước 1: Thiết lập cấu hình môi trường (sao chép tệp cấu hình mẫu và điền tham số).
-2. Bước 2: Cài đặt các gói phụ thuộc.
-3. Bước 3: Khởi chạy ứng dụng hoặc mở tệp kế hoạch dự án tương ứng.
+### 4.2. Các bước mở tài liệu và chuẩn bị khởi chạy
+1. Bước 1: Clone kho lưu trữ `https://github.com/Stung1406/project-qldacnttt` và chuyển sang nhánh nhóm `nhom09-66httt2`.
+2. Bước 2: Mở bộ hồ sơ quản lý dự án tại `nhom09-66httt2/projects/01-nckh/` (`01-pham-vi-du-an/`, `02-github-projects/`, `03-uoc-luong-nguon-luc/`) bằng Visual Studio Code hoặc xem trực tiếp trên GitHub, đồng thời theo dõi tiến độ trực tuyến tại GitHub Project #13.
+3. Bước 3: Đối với giai đoạn triển khai prototype (từ `WBS 1.3.1` trong `nhom09-66httt2/src/`): sao chép `.env.example` thành `.env` (mặc định `AI_MODE=replay` không cần API trả phí), cài đặt gói phụ thuộc (`npm install` cho `src/frontend`, `pip install -r requirements.txt` cho `src/backend`), khởi tạo CSDL cục bộ tại `src/database/` và khởi chạy dịch vụ trên `localhost`.

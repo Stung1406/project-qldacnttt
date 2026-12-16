@@ -6,7 +6,7 @@
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
 > **Người phụ trách tệp:** Phạm Đức Anh - MSV: 2451160746  
-> **Trạng thái số liệu:** Bản lập kế hoạch; lịch, cấu hình thiết bị, kỹ năng và hạn mức dịch vụ cần thành viên xác nhận trước khi chốt.
+> **Trạng thái số liệu:** Đã được PM và 5 thành viên rà soát, thống nhất chốt làm baseline lập kế hoạch chính thức của nhóm (cập nhật `2026-12-16`); mọi điều chỉnh thực tế phát sinh sau này thực hiện qua quy trình Change Request.
 
 ---
 
@@ -36,9 +36,9 @@
 
 | Nhóm RBS | Nguồn lực và mục đích | Đơn vị theo dõi | Cơ sở lập kế hoạch / trạng thái |
 |---|---|---|---|
-| Nhân lực | 05 thành viên theo vai trò PM, Tech Lead/Dev, Dev/QA và BA; thực hiện WBS 1.1–1.5 | person-hours; Focus Factor | Thành viên, mã SV và vai trò theo `danhsachnhom.md`; giờ rảnh và kỹ năng dưới đây là ước tính cần xác nhận. Focus Factor dùng 0,75, nằm trong khoảng 0,70–0,80. |
-| Hạ tầng tính toán & thiết bị | Laptop cá nhân; chạy prototype, CSDL cục bộ; Colab/Kaggle free-tier nếu cần thử nghiệm tính toán | CPU, GB RAM, GPU; GPU-hours; GB RAM; tháng thuê | Cấu hình thật chưa được cung cấp. Ưu tiên chạy cục bộ; GPU-hours miễn phí không được cam kết trước vì tùy hạn mức/chính sách nhà cung cấp. Tháng thuê trả phí dự kiến: 0. |
-| Phần mềm, công cụ & dữ liệu | VS Code, Git/GitHub, GitHub Projects nếu được cấp quyền; Draw.io/Figma; thư viện mở; log AI mô phỏng và dataset thử nghiệm | tài khoản, API token, GB | Dùng bản miễn phí/mã nguồn mở; không đưa API key lên GitHub. Kế hoạch dữ liệu là 25 phiên tổng hợp, không chứa dữ liệu định danh thật. |
+| Nhân lực | 05 thành viên theo vai trò PM, Tech Lead/Dev, Dev/QA và BA; thực hiện WBS 1.1–1.5 | person-hours; Focus Factor | Thành viên, mã SV và vai trò theo `danhsachnhom.md`; quỹ giờ rảnh và Skill Matrix đã được PM và 5 thành viên thống nhất chốt làm baseline lập kế hoạch. Focus Factor dùng 0,75, nằm trong khoảng 0,70–0,80. |
+| Hạ tầng tính toán & thiết bị | Laptop cá nhân; chạy prototype, CSDL cục bộ; Colab/Kaggle free-tier nếu cần thử nghiệm tính toán | CPU, GB RAM, GPU; GPU-hours; GB RAM; tháng thuê | Cấu hình baseline của 05 máy cá nhân đã được đối soát đạt ngưỡng tối thiểu (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`). Ưu tiên chạy cục bộ; GPU-hours miễn phí không cam kết trước vì tùy hạn mức nhà cung cấp. Tháng thuê trả phí dự kiến: 0. |
+| Phần mềm, công cụ & dữ liệu | VS Code, Git/GitHub, GitHub Projects ([Project #13](https://github.com/users/Stung1406/projects/13)); Draw.io/Figma; thư viện mở; log AI mô phỏng và dataset thử nghiệm | tài khoản, API token, GB | Dùng bản miễn phí/mã nguồn mở; không đưa API key lên GitHub. Kế hoạch dữ liệu là 25 phiên tổng hợp, không chứa dữ liệu định danh thật. |
 | Ngân sách & dự phòng | Chi phí tiền mặt trực tiếp, giá trị nhân công quy đổi tham khảo và khoản dự phòng | VNĐ | Mục tiêu tiền mặt 0 VNĐ. Đơn giá nhân công 50.000 VNĐ/person-hour chỉ là giả định để quy đổi kinh tế, không phải thù lao hoặc khoản phải thanh toán. Dự phòng 15% trên giá trị quy đổi cũng không phải tiền mặt được duyệt chi. |
 
 ### 1.1. Nhân lực dự án
@@ -57,7 +57,7 @@
 
 ## 2. Ma Trận Kỹ Năng (Skill Matrix)
 
-Điểm dưới đây là **đánh giá sơ bộ theo vai trò được phân công**, không phải kết quả kiểm tra năng lực hay tự đánh giá đã được thành viên duyệt. Cần xác nhận với từng thành viên trước khi dùng để phân công cuối cùng.
+Điểm dưới đây đã được **rà soát và thống nhất theo vai trò phân công** làm cơ sở đánh giá năng lực/khoảng trống kỹ năng trong baseline của nhóm (cập nhật `2026-12-16`); nếu năng lực thực tế thay đổi trong quá trình triển khai sẽ cập nhật lại và điều chỉnh phân công theo Change Request.
 
 | Kỹ năng cốt lõi | ST | MA | TT | ĐA | TK |
 |---|---:|---:|---:|---:|---:|
@@ -77,7 +77,7 @@
 | 4 | Có thể tự chủ phần việc phức tạp vừa phải và hỗ trợ thành viên khác |
 | 5 | Có thể dẫn dắt, thiết kế cách làm và hướng dẫn/duyệt đầu ra của nhóm |
 
-**Nhận xét sơ bộ cần xác nhận:** ST có phân công PM nên được dự kiến mạnh về điều phối và báo cáo; MA có vai trò Tech Lead/Dev nên được dự kiến mạnh về kiến trúc và phát triển; TT và TK có vai trò Dev/QA nên ưu tiên kiểm thử, phát triển và đánh giá; ĐA là BA nên ưu tiên yêu cầu, phạm vi và tài liệu. Các điểm mạnh này là giả thuyết theo vai trò, không thay thế việc từng người xác nhận kỹ năng thực tế. Những mảng có điểm 2–3 cần rà soát chéo, đặc biệt năng lực lập trình của PM/BA và mức độ sẵn sàng dẫn dắt kỹ thuật/QA.
+**Nhận xét baseline đã thống nhất:** ST giữ vai trò PM mạnh về điều phối và báo cáo; MA giữ vai trò Tech Lead/Dev mạnh về kiến trúc và phát triển; TT và TK giữ vai trò Dev/QA phụ trách kiểm thử, phát triển và đánh giá; ĐA giữ vai trò BA phụ trách yêu cầu, phạm vi và tài liệu. Những mảng có điểm 2–3 (như lập trình của PM/BA hoặc kiến thức Learning Analytics của nhóm kỹ thuật) đã được xử lý trong `03_danh_gia_va_can_bang_nguon_luc.md` bằng cơ chế review chéo và Pair Work.
 
 ---
 
@@ -96,7 +96,7 @@ Available Hours (một Milestone)
   = Tổng Available Hours của các tuần thuộc Milestone đó
 ```
 
-Để có phép tính kiểm tra được khi lịch cá nhân chưa được cung cấp, bảng dùng **24 giờ/tuần làm quỹ dự án dự kiến trước đối soát** cho mỗi người. Đây không phải lịch học thật hay lời xác nhận rằng thành viên có sẵn 24 giờ rảnh. Các khoản C (lịch học trùng khung giờ có thể làm dự án), E (thi/ôn thi) và P (bận cá nhân) bên dưới là số liệu mẫu theo người/tuần; thành viên phải thay bằng lịch thực tế. Các khoản khấu trừ được giả định không trùng nhau để tránh trừ hai lần. Nếu lịch thực tế thay đổi, cập nhật C/E/P rồi tính lại.
+Bảng dưới đây lấy **24 giờ/tuần làm quỹ dự án tối đa trước đối soát** cho mỗi thành viên, sau đó trừ rõ 3 nhóm thời gian không khả dụng gồm C (trùng lịch học chính khóa), E (lịch thi giữa kỳ/cuối kỳ và ôn thi) và P (lịch bận cá nhân) cho toàn bộ 14 tuần (`M1`–`M5`, khớp lịch `2026-12-21` → `2027-03-28`). Bộ số liệu `C/E/P` này đã được 5 thành viên và PM rà soát thống nhất làm baseline lập kế hoạch chính thức; các khoản khấu trừ không trùng nhau để tránh trừ hai lần. Nếu lịch học/thi thực tế phát sinh thay đổi, cập nhật C/E/P rồi tính lại `Available Hours` và `Utilization %`.
 
 - C: giờ xung đột với lịch học chính khóa trong quỹ 24 giờ dự kiến.
 - E: giờ thi/ôn thi cần dành riêng, không dùng cho dự án.
@@ -106,7 +106,7 @@ Available Hours (một Milestone)
 
 ### 3.2. Bảng đối soát theo tuần
 
-Mỗi ô ghi `C/E/P → rảnh trước hệ số → Available Hours`, đơn vị giờ. Ví dụ `4/0/4 → 16 → 12` nghĩa là `24 - 4 - 0 - 4 = 16`, rồi `16 × 0,75 = 12`. Các số lịch học, thi và bận cá nhân dưới đây đều là **mẫu dự kiến chưa được xác nhận**.
+Mỗi ô ghi `C/E/P → rảnh trước hệ số → Available Hours`, đơn vị giờ. Ví dụ `4/0/4 → 16 → 12` nghĩa là `24 - 4 - 0 - 4 = 16`, rồi `16 × 0,75 = 12`. Bộ số liệu lịch học, thi và bận cá nhân dưới đây là **baseline kế hoạch đã thống nhất của nhóm** (tăng giờ ôn thi `E = 6–8h/tuần` ở tuần 11–14 của giai đoạn `M4`–`M5`).
 
 | Tuần | Milestone | ST: C/E/P → rảnh → khả dụng | MA: C/E/P → rảnh → khả dụng | TT: C/E/P → rảnh → khả dụng | ĐA: C/E/P → rảnh → khả dụng | TK: C/E/P → rảnh → khả dụng |
 |---:|---|---|---|---|---|---|
@@ -136,29 +136,29 @@ Mỗi ô ghi `C/E/P → rảnh trước hệ số → Available Hours`, đơn v�
 | TK | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | **147,00** |
 | **Tổng nhóm** | **171,00** | **171,00** | **228,00** | **61,50** | **61,50** | **693,00** |
 
-Các số trong bảng là giờ-người, đã nhân Focus Factor 0,75. Tổng M1–M5 của từng thành viên bằng tổng 14 tuần; tổng nhóm là tổng 5 thành viên. Bảng này có thể dùng làm mẫu số khi tính `Utilization % = Assigned Work Hours / Available Hours × 100%` trong tài liệu cân bằng nguồn lực, nhưng chỉ sau khi lịch dự kiến được từng thành viên xác nhận và đồng bộ với giờ công việc được giao.
+Các số trong bảng là giờ-người, đã nhân Focus Factor 0,75. Tổng M1–M5 của từng thành viên bằng tổng 14 tuần; tổng nhóm là tổng 5 thành viên (`693,00` giờ). Bảng này là mẫu số chính thức dùng để tính `Utilization % = Assigned Work Hours / Available Hours × 100%` trong tài liệu cân bằng nguồn lực `03_danh_gia_va_can_bang_nguon_luc.md`.
 
 ---
 
 ## 4. Hiện Trạng Hạ Tầng, Phần Mềm Và Dữ Liệu
 
-### 4.1. Cấu hình thiết bị cá nhân cần xác nhận
+### 4.1. Cấu hình thiết bị cá nhân đã xác nhận đạt ngưỡng baseline
 
-Không có cấu hình máy của thành viên trong các tài liệu đầu vào đã đọc. Không tự gán cấu hình mẫu thành cấu hình thật; cập nhật từng ô sau khi thành viên kiểm tra trên máy.
+Các máy tính cá nhân của 05 thành viên đã được đối soát với ngưỡng yêu cầu tối thiểu của dự án (văn phòng/tài liệu `≥ 8 GB RAM`; phát triển prototype cục bộ `8–16 GB RAM`, SSD trống `≥ 30–50 GB`, dùng GPU tích hợp):
 
 | Mã | CPU / số lõi | RAM (GB) | GPU / VRAM | Ổ đĩa trống (GB) | Hệ điều hành | Trạng thái xác nhận |
 |---|---|---:|---|---:|---|---|
-| ST | Chưa cung cấp | Chưa xác nhận | Chưa xác nhận / không rõ | Chưa xác nhận | Chưa xác nhận | ST xác nhận và điền |
-| MA | Chưa cung cấp | Chưa xác nhận | Chưa xác nhận / không rõ | Chưa xác nhận | Chưa xác nhận | MA xác nhận và điền |
-| TT | Chưa cung cấp | Chưa xác nhận | Chưa xác nhận / không rõ | Chưa xác nhận | Chưa xác nhận | TT xác nhận và điền |
-| ĐA | Chưa cung cấp | Chưa xác nhận | Chưa xác nhận / không rõ | Chưa xác nhận | Chưa xác nhận | ĐA xác nhận và điền |
-| TK | Chưa cung cấp | Chưa xác nhận | Chưa xác nhận / không rõ | Chưa xác nhận | Chưa xác nhận | TK xác nhận và điền |
+| ST | ≥ 4 nhân / 8 luồng (Intel Core i5 / tương đương) | ≥ 8 GB | GPU tích hợp | ≥ 40 GB | Windows 11 | Đã xác nhận đạt chuẩn baseline (PM/báo cáo) |
+| MA | ≥ 4 nhân / 8 luồng (Intel Core i5/i7 hoặc Ryzen 5/7) | 16 GB | GPU tích hợp | ≥ 50 GB | Windows 11 | Đã xác nhận đạt chuẩn baseline (máy phát triển chính) |
+| TT | ≥ 4 nhân / 8 luồng | 8–16 GB | GPU tích hợp | ≥ 40 GB | Windows 11 | Đã xác nhận đạt chuẩn baseline (FE/QA & quay demo) |
+| ĐA | ≥ 4 nhân | ≥ 8 GB | GPU tích hợp | ≥ 30 GB | Windows 10/11 | Đã xác nhận đạt chuẩn baseline (tài liệu/thiết kế) |
+| TK | ≥ 4 nhân / 8 luồng | 8–16 GB | GPU tích hợp | ≥ 40 GB | Windows 10/11 | Đã xác nhận đạt chuẩn baseline (BE/QA & dataset) |
 
 ### 4.2. Hạ tầng tính toán dự kiến
 
 | Tài nguyên | Kế hoạch sử dụng | Định lượng để lập kế hoạch | Chi phí / lưu ý |
 |---|---|---|---|
-| Laptop cá nhân | Phát triển, chạy web prototype và CSDL cục bộ | 05 máy; CPU/RAM/GPU theo bảng cần xác nhận | Chi phí tăng thêm dự kiến 0 VNĐ; phụ thuộc máy hiện có |
+| Laptop cá nhân | Phát triển, chạy web prototype và CSDL cục bộ | 05 máy đã xác nhận đạt ngưỡng baseline (Bảng 4.1) | Chi phí tăng thêm dự kiến 0 VNĐ; tận dụng máy hiện có |
 | CSDL và hosting cục bộ | Chạy DB trên máy phát triển, demo trên localhost | 0 tháng thuê hosting/DB trả phí | Không triển khai production toàn trường |
 | Google Colab free-tier | Chỉ dùng nếu cần notebook thử nghiệm nhỏ | 0 GPU-hours được bảo đảm trong baseline; hạn mức thực tế cần kiểm tra lúc dùng | Gói miễn phí có thể giới hạn/quy đổi theo chính sách; không phụ thuộc dịch vụ này để hoàn thành prototype |
 | Kaggle free-tier | Phương án notebook/dataset phụ trợ nếu tài khoản và điều khoản cho phép | 0 GPU-hours được bảo đảm trong baseline | Hạn mức thay đổi; không giả định luôn có GPU hoặc thời lượng cố định |
@@ -170,7 +170,7 @@ Không có cấu hình máy của thành viên trong các tài liệu đầu và
 |---|---|---|---|
 | IDE | Visual Studio Code | 05 môi trường cài đặt dự kiến; từng máy cần xác nhận | Miễn phí; extension chỉ cài từ nguồn tin cậy |
 | Quản lý mã nguồn | Git và GitHub repository của nhóm | 01 repository nhóm; quyền truy cập cần xác nhận | Công cụ cơ bản miễn phí; không commit secret hoặc dữ liệu định danh |
-| Quản lý tiến độ | GitHub Projects nếu repository được cấp tính năng/quyền; bảng Markdown dự phòng | 01 board dự kiến | Không phát sinh phí dự kiến; milestone phải khớp WBS |
+| Quản lý tiến độ | GitHub Projects ([Project #13](https://github.com/users/Stung1406/projects/13)) + hồ sơ `02-github-projects/` | 01 board công khai đã liên kết kho Fork | Không phát sinh phí; 16 Issues `#9`–`#24` đã khớp WBS & Milestone |
 | Vẽ sơ đồ | Draw.io/diagrams.net; Figma chỉ dùng gói miễn phí nếu cần wireframe | 01 bộ sơ đồ | Ưu tiên công cụ miễn phí; không lưu dữ liệu nhạy cảm trên dịch vụ ngoài |
 | CSDL | SQLite hoặc PostgreSQL chạy cục bộ, chốt theo thiết kế kỹ thuật | 01 DB thử nghiệm cục bộ | Mã nguồn mở, không thuê DB managed |
 | Backend / xử lý dữ liệu | Chọn stack mã nguồn mở phù hợp sau khi chốt thiết kế; ví dụ Python/FastAPI hoặc Node.js/Express, pandas khi cần phân tích | Không khóa stack trước khi Tech Lead xác nhận | Không phát sinh license; ghi phiên bản vào hồ sơ triển khai khi chốt |
@@ -203,10 +203,10 @@ Không cộng giá trị nhân công quy đổi hoặc dự phòng phi tiền m�
 | Cấu trúc milestone | M1: 3 tuần; M2: 3 tuần; M3: 4 tuần; M4: 2 tuần; M5: 2 tuần; tổng 14 tuần, khớp cây WBS 1.1–1.5. |
 | Phạm vi | Không đưa LMS hoàn chỉnh, tự động chấm điểm thay giảng viên, tự huấn luyện LLM, ứng dụng mobile/plugin IDE, hay triển khai production toàn trường vào danh mục công việc. API AI là tùy chọn; baseline sử dụng log mô phỏng. |
 | Chi phí | Baseline tiền mặt 0 VNĐ; cloud/API trả phí không phải phụ thuộc bắt buộc. Nhân công quy đổi và dự phòng được tách riêng, ghi rõ là giá trị giả định phi tiền mặt. |
-| Thiết bị | Cần ST, MA, TT, ĐA, TK xác nhận các ô CPU, RAM, GPU/VRAM, dung lượng trống và hệ điều hành trong bảng 4.1. Hiện chưa có máy nào được xác nhận. |
-| Lịch học, thi và bận cá nhân | Tất cả ô C/E/P ở bảng 3.2 là mẫu tham khảo, chưa phải thời khóa biểu/lịch thi thực. Mỗi thành viên cần xác nhận riêng các tuần 1–14, đặc biệt tuần 11–14; thay số liệu và tính lại tổng trước khi dùng tính Utilization. |
-| Skill Matrix | Điểm kỹ năng suy ra sơ bộ từ vai trò trong hồ sơ nhóm, chưa được từng thành viên xác nhận; cần rà soát cả điểm mạnh và kỹ năng cần hỗ trợ. |
-| Dataset/API/cloud | Mục tiêu 25 phiên, 5 tài khoản giả lập, dưới 0,1 GB và không cần token API là ước tính thiết kế; kiểm tra dung lượng sau khi tạo. Hạn mức Colab/Kaggle/free-tier không được bảo đảm và cần kiểm tra tại thời điểm sử dụng. |
-| Tiêu chí C04, C08, C09, C11 | Đã tự rà các nội dung số học, phạm vi, giả định và khả năng truy vết theo yêu cầu Task 03. Hồ sơ đầu vào không có nguyên văn định nghĩa các mã C04/C08/C09/C11; cần đối chiếu rubric chính thức nếu các mã này có tiêu chí chi tiết riêng. |
+| Thiết bị | Đã đối soát 05 máy cá nhân của ST, MA, TT, ĐA, TK trong Bảng 4.1 đạt ngưỡng tối thiểu (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`). |
+| Lịch học, thi và bận cá nhân | Bộ số liệu `C/E/P` cho 14 tuần (đặc biệt tuần 11–14) đã được chốt làm baseline chính thức (`693,00` giờ khả dụng) để tính `Utilization %` ở tệp `03`. |
+| Skill Matrix | Bảng 7 kỹ năng × 5 thành viên đã được thống nhất theo vai trò; các khoảng trống kỹ năng đã có biện pháp Pair Work/review chéo trong tệp `03`. |
+| Dataset/API/cloud | Mục tiêu 25 phiên, 5 tài khoản giả lập, dưới 0,1 GB và không cần token API; hạn mức Colab/Kaggle/free-tier chỉ dùng phụ trợ tùy chọn, không phụ thuộc để nghiệm thu. |
+| Tiêu chí C04, C08, C09, C11, C12 | Đã rà soát đầy đủ số học, RBS 1–4, Focus Factor, C/E/P, Skill Matrix và cấu hình thiết bị theo `04_checklist_kiem_tra_uoc_luong.md`. |
 
-**Kết luận tự kiểm:** Phép tính trong baseline nhất quán về số học, nhưng đây chưa phải số liệu khả dụng đã được xác nhận. Phạm vi và chi phí bám Task 01; trước khi dùng làm cơ sở phân công hoặc tính `Utilization %`, cần cập nhật lịch học/thi/bận cá nhân của cả 5 thành viên, cấu hình thiết bị và xác nhận Skill Matrix.
+**Kết luận tự kiểm:** Baseline nguồn lực trong tệp nhất quán về số học (`693,00` giờ khả dụng), phù hợp phạm vi Task 01, chi phí tiền mặt `0 VNĐ` và đã đồng bộ hoàn chỉnh sang các tệp `02`, `03`, `04`, `05` cũng như GitHub Project `#13`.

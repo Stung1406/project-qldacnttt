@@ -14,11 +14,13 @@
 
 | Milestone | Phạm vi | Hạn hoàn thành |
 |---|---|---:|
-| GĐ1 - 1.1 Khởi tạo & Nghiên cứu | Khởi tạo, nghiên cứu và chỉ số | 2026-09-27 |
-| GĐ2 - 1.2 Phân tích & Thiết kế | SRS, kiến trúc, CSDL và UI/UX | 2026-10-18 |
-| GĐ3 - 1.3 Xây dựng Prototype | Nền tảng, các module và Dashboard | 2026-11-15 |
-| GĐ4 - 1.4 Kiểm thử & Đánh giá | Dữ liệu mẫu, kiểm thử và phân tích | 2026-11-29 |
-| GĐ5 - 1.5 Tổng kết & Bàn giao | Báo cáo, demo, nghiệm thu và nộp bài | 2026-12-13 |
+| GĐ1 - 1.1 Khởi tạo & Nghiên cứu | Khởi tạo, nghiên cứu và chỉ số | 2027-01-10 |
+| GĐ2 - 1.2 Phân tích & Thiết kế | SRS, kiến trúc, CSDL và UI/UX | 2027-01-31 |
+| GĐ3 - 1.3 Xây dựng Prototype | Nền tảng, các module và Dashboard | 2027-02-28 |
+| GĐ4 - 1.4 Kiểm thử & Đánh giá | Dữ liệu mẫu, kiểm thử và phân tích | 2027-03-14 |
+| GĐ5 - 1.5 Tổng kết & Bàn giao | Báo cáo, demo, nghiệm thu và nộp bài | 2027-03-28 |
+
+*(Cập nhật ngày `2026-12-16`: Lịch 14 tuần của các Milestone mở được điều chỉnh sang khung `2026-12-21` → `2027-03-28` — với `WBS 1.1.1` đã hoàn tất sớm — nhằm loại bỏ trạng thái quá hạn và đồng bộ với phương án Resource Leveling của Task 03.)*
 
 ## 3. Labels
 
@@ -73,4 +75,4 @@ Quy ước trạng thái: thành viên cập nhật Issue và Project khi bắt 
 ### Issue mẫu — quyết định xử lý CR-01
 ![Issue review sample](images/issue_review_sample.png)
 
-Issue mẫu #25 ghi nhận quyết định **Not planned** cho đề xuất ngoài phạm vi hiện tại. Issue #24 vẫn ở In Review để bổ sung phần tổng quan và tài liệu tham khảo còn thiếu; việc chuyển sang Done phụ thuộc hoàn tất tiêu chí nghiệm thu.
+Issue mẫu #25 ghi nhận quyết định **Not planned** cho đề xuất ngoài phạm vi hiện tại. Issue #24 vẫn ở In Review để bổ sung phần tổng quan và tài liệu tham khảo còn thiếu; việc chuyển sang Done phụ thuộc hoàn tất tiêu chí nghiệm thu. Các ảnh chụp trong `images/` ghi nhận cấu hình khung nhìn ban đầu của Project #13; mốc thời gian thực tế trên GitHub Project #13 và các Milestone đã được cập nhật đồng bộ theo bảng mục 2 ngày `2026-12-16`.
