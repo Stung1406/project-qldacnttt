@@ -18,12 +18,13 @@ Tệp tài liệu này quy định chi tiết quy trình tiếp nhận, đánh g
 
 1. **Khởi tạo yêu cầu (Submit CR):** Thành viên phát hiện nhu cầu thay đổi (từ thực tế lập trình, dữ liệu mẫu hoặc góp ý của GVHD) điền thông tin theo Biểu mẫu CR ở Mục 4.
 2. **Sàng lọc sơ bộ (Screen):** Kiểm tra yêu cầu có trùng lặp hoặc vi phạm ranh giới **Out-of-Scope** hay không.
+   - **Quy tắc bắt buộc với Tech Stack đã chốt:** Mọi thay đổi liên quan đến **React 18 + TypeScript + Vite + Chart.js**, **Python 3.11 + FastAPI + pandas**, **SQLite 3**, hoặc **Google Gemini API Free Tier + Replay Log JSON** đều phải được lập thành Change Request (CR) trước khi thực hiện. Việc thay đổi framework, thư viện, ngôn ngữ, cơ sở dữ liệu, API bên thứ ba, cơ chế replay log hoặc cấu hình tương đương đều thuộc phạm vi quy tắc này.
 3. **Đánh giá tác động (Impact Analysis):** Phân tích ảnh hưởng theo 4 khía cạnh:
    - *Phạm vi (Scope):* Các gói công việc WBS (`1.x.x`) và sản phẩm bàn giao (`D1`–`D5`) bị ảnh hưởng.
    - *Tiến độ (Schedule):* Nguy cơ chậm mốc nộp bài hoặc mốc thử nghiệm.
    - *Nhân lực / Nỗ lực (Effort):* Khối lượng công việc tăng/giảm cho từng vai trò (BA, Tech Lead, Dev, QA).
    - *Chất lượng & Rủi ro (Quality & Risk):* Rủi ro tương thích kỹ thuật, bảo mật dữ liệu dấu vết hoặc độ tin cậy chỉ số.
-4. **Phê duyệt (Approve / Reject / Defer):** Ra quyết định theo thẩm quyền tại Mục 3.
+4. **Phê duyệt (Approve / Reject / Defer):** Ra quyết định theo thẩm quyền tại Mục 3. Đối với mọi thay đổi liên quan đến Tech Stack đã chốt nêu tại Mục 2, CR chỉ được chấp thuận sau khi có chữ ký phê duyệt của cả **Tech Lead** và **PM**; không được tự ý triển khai trước hoặc coi là thay đổi kỹ thuật nhỏ.
 5. **Cập nhật tài liệu chuẩn cơ sở (Baseline Update):** Khi CR được chấp thuận, cập nhật lại `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md` và ghi vào Nhật ký thay đổi (Mục 5).
 
 ---
@@ -35,6 +36,7 @@ Tệp tài liệu này quy định chi tiết quy trình tiếp nhận, đánh g
 | **Thấp** | Điều chỉnh định dạng biểu đồ trên Dashboard hoặc bổ sung 1 trường dữ liệu phụ trong log bản nháp | Không làm đổi mốc (Milestone) | Nhóm trưởng (PM - Nguyễn Sơn Tùng) |
 | **Trung bình** | Thay đổi công thức tính một chỉ số quá trình hoặc thay đổi cách thu thập log tương tác AI từ API sang form nhập chuẩn hóa | Cần điều chỉnh lịch làm việc trong tuần | Họp cả 5 thành viên thống nhất & PM chốt |
 | **Cao** | Bổ sung/loại bỏ một sản phẩm bàn giao (`D1`–`D5`) hoặc thay đổi đối tượng thử nghiệm chính của đề tài | Có nguy cơ ảnh hưởng mốc nghiệm thu | Nhóm thống nhất + xin phê duyệt của GVHD (Đỗ Oanh Cường) |
+| **Bắt buộc theo quy tắc Tech Stack** | Mọi thay đổi liên quan đến **React 18 + TypeScript + Vite + Chart.js**, **Python 3.11 + FastAPI + pandas**, **SQLite 3**, hoặc **Google Gemini API Free Tier + Replay Log JSON** | Xác định riêng theo đánh giá tác động của CR | Phải lập CR và phải được **Tech Lead** **và** **PM** phê duyệt trước khi đổi; PM không được duyệt thay mà chưa có phê duyệt của Tech Lead |
 
 ---
 
