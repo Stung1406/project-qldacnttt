@@ -54,13 +54,15 @@
 ### 3.1. Nguyên tắc kiểm soát phạm vi
 - Mọi thay đổi liên quan đến bộ chỉ số đánh giá, tính năng thu thập dấu vết/tương tác AI, Dashboard giảng viên hoặc các gói WBS đã chốt phải đi qua quy trình Yêu cầu thay đổi (**Change Request - CR**).
 - Ngăn chặn hiện tượng thêm tính năng tùy tiện (Scope Creep), ví dụ tự ý mở rộng sang xây dựng LMS hoàn chỉnh hay huấn luyện LLM riêng ngoài phạm vi đã duyệt.
+- Bộ Tech Stack thống nhất làm đường cơ sở kỹ thuật của dự án gồm: giao diện **React 18 + TypeScript + Vite + Chart.js**; backend và xử lý dữ liệu **Python 3.11 + FastAPI + pandas**; cơ sở dữ liệu **SQLite 3**; tích hợp AI **Google Gemini API Free Tier**, kèm **Replay Log JSON** để phát lại/kiểm thử khi API không khả dụng hoặc bị giới hạn.
+- Việc thay thế, bổ sung hoặc thay đổi thành phần trong bộ Tech Stack trên phải được đề xuất và đánh giá theo quy trình CR trước khi triển khai; không tự ý chuyển sang nền tảng, dịch vụ trả phí hoặc mô hình AI tự huấn luyện ngoài phạm vi đã duyệt.
 
 ### 3.2. Các bước xử lý Yêu cầu thay đổi (Change Request)
-1. **Bước 1 - Đề xuất thay đổi:** Thành viên nêu rõ hạng mục/mã WBS cần điều chỉnh, lý do phát sinh (ví dụ: góp ý từ GVHD Đỗ Oanh Cường, hạn chế API AI hoặc dữ liệu thu thập thực tế).
-2. **Bước 2 - Đánh giá tác động:** PM (Nguyễn Sơn Tùng), BA (Phạm Đức Anh) và Tech Lead (Nguyễn Thị Minh Anh) đánh giá mức độ ảnh hưởng đến phạm vi, tiến độ, nhân lực và rủi ro kỹ thuật.
+1. **Bước 1 - Đề xuất thay đổi:** Thành viên nêu rõ hạng mục/mã WBS hoặc thành phần Tech Stack cần điều chỉnh, lý do phát sinh (ví dụ: góp ý từ GVHD Đỗ Oanh Cường, hạn chế API AI hoặc dữ liệu thu thập thực tế).
+2. **Bước 2 - Đánh giá tác động:** PM (Nguyễn Sơn Tùng), BA (Phạm Đức Anh) và Tech Lead (Nguyễn Thị Minh Anh) đánh giá mức độ ảnh hưởng đến phạm vi, tiến độ, nhân lực, rủi ro kỹ thuật và khả năng tương thích/tích hợp với Tech Stack đã chốt.
 3. **Bước 3 - Phê duyệt / Từ chối:**
    - Thay đổi nhỏ không ảnh hưởng mốc bàn giao: Nhóm họp và PM phê duyệt.
    - Thay đổi lớn làm thay đổi sản phẩm cốt lõi (`D1`–`D5`) hoặc tiến độ: Xin ý kiến Giảng viên hướng dẫn trước khi áp dụng.
-4. **Bước 4 - Cập nhật chuẩn cơ sở & thông báo:** Điều chỉnh đồng bộ `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, bảng RACI và ghi nhận vào nhật ký thay đổi.
+4. **Bước 4 - Cập nhật chuẩn cơ sở & thông báo:** Sau khi được duyệt, điều chỉnh đồng bộ `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, bảng RACI và các mô tả Tech Stack liên quan; ghi nhận quyết định và nội dung thay đổi vào nhật ký thay đổi.
 
 *(Chi tiết biểu mẫu Change Request và Nhật ký thay đổi được tách riêng tại [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md) dành cho thành viên thứ 5 nếu nhóm phân công 5 tệp độc lập.)*
