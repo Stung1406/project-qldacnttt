@@ -76,3 +76,13 @@ Quy ước trạng thái: thành viên cập nhật Issue và Project khi bắt 
 ![Issue review sample](images/issue_review_sample.png)
 
 Issue mẫu #25 ghi nhận quyết định **Not planned** cho đề xuất ngoài phạm vi hiện tại. Issue #24 vẫn ở In Review để bổ sung phần tổng quan và tài liệu tham khảo còn thiếu; việc chuyển sang Done phụ thuộc hoàn tất tiêu chí nghiệm thu. Các ảnh chụp trong `images/` ghi nhận cấu hình khung nhìn ban đầu của Project #13; mốc thời gian thực tế trên GitHub Project #13 và các Milestone đã được cập nhật đồng bộ theo bảng mục 2 ngày `2026-12-16`.
+
+## 8. Tech Stack chuẩn đã chốt đồng bộ
+
+Bộ công nghệ duy nhất đã được nhóm chốt từ Task 01 (`03_wbs_phan_ra_cong_viec.md`) và đồng bộ xuyên suốt các Issues `#9`–`#24` trên GitHub Project #13:
+
+- **Frontend & Biểu đồ:** `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued` (trên `Node.js 20.x LTS`)
+- **Backend & Phân tích dữ liệu:** `Python 3.11 + FastAPI + pydantic + pandas + difflib`
+- **Cơ sở dữ liệu:** `SQLite 3` (`src/database/app.db`)
+- **Tích hợp AI tạo sinh:** `Google Gemini API (gemini-2.5-flash, Free Tier)` kèm `Replay Log JSON` (`AI_MODE=replay` mặc định)
+- **Công cụ thiết kế, kiểm thử & tài liệu:** `Visual Studio Code`, `Draw.io`, `Figma Free`, `Git/GitHub`, `Pytest`, `Vitest`, `Postman`, `OBS Studio`, `PowerPoint`, `Markdown-to-PDF`
