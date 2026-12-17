@@ -40,12 +40,12 @@ Mã Issue, người được gán, mốc ngày và trạng thái dưới đây l
 | 1.2.1 | [#13](https://github.com/Stung1406/project-qldacnttt/issues/13) | Khảo sát nhu cầu và đặc tả SRS | 31 | ĐA | ĐA: A/R |
 | 1.2.2 | [#15](https://github.com/Stung1406/project-qldacnttt/issues/15) | Kiến trúc và luồng thu thập dấu vết | 24 | MA | MA: A/R |
 | 1.2.3 | [#19](https://github.com/Stung1406/project-qldacnttt/issues/19) | ERD và nguyên mẫu UI/UX Dashboard | 27 | TT | MA: A; TT: R |
-| 1.3.1 | [#16](https://github.com/Stung1406/project-qldacnttt/issues/16) | Môi trường phát triển, khung BE/FE và CSDL | 20 | MA, TK | MA: A/R; TK: R |
-| 1.3.2 | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) | Logger lịch sử chỉnh sửa, bản nháp và tương tác AI | 42 | MA, TT, TK | MA: A/R; TT, TK: R |
-| 1.3.3 | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) | Tính chỉ số quá trình và phân loại tương tác AI | 35 | MA, TK | MA: A/R; TK: R |
-| 1.3.4 | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) | Dashboard trực quan hóa dấu vết học tập | 58 | MA, TT, TK | TT: A/R; MA, TK: R |
-| 1.4.1 | [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) | Dataset 25 phiên mẫu và kịch bản kiểm thử | 30 | TT, TK | TT: A/R; TK: R |
-| 1.4.2 | [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) | Kiểm thử, đo lường và hiệu chỉnh | 27 | MA, TT, TK | TT: A/R; MA, TK: R |
+| 1.3.1 | [#16](https://github.com/Stung1406/project-qldacnttt/issues/16) | Thiết lập môi trường React 18 + TypeScript + Vite + Chart.js, FastAPI + pandas, SQLite 3 và chỗ tích hợp Gemini API / Replay Log | 20 | MA, TK | MA: A/R; TK: R |
+| 1.3.2 | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) | Logger React/FastAPI lưu lịch sử chỉnh sửa, bản nháp và tương tác AI bằng SQLite 3 + JSON, hỗ trợ Gemini API và Replay Log | 42 | MA, TT, TK | MA: A/R; TT, TK: R |
+| 1.3.3 | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) | Tính chỉ số quá trình bằng Python 3.11 + FastAPI + pandas, lưu kết quả SQLite 3 và phân loại tương tác Gemini API / Replay Log | 35 | MA, TK | MA: A/R; TK: R |
+| 1.3.4 | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) | Dashboard React 18 + TypeScript + Vite + Chart.js, gọi dữ liệu FastAPI từ SQLite 3 và hiển thị kết quả Gemini API / Replay Log | 58 | MA, TT, TK | TT: A/R; MA, TK: R |
+| 1.4.1 | [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) | Dataset 25 phiên mẫu SQLite 3 + JSON và kịch bản kiểm thử Gemini API / Replay Log bằng Pytest + Vitest | 30 | TT, TK | TT: A/R; TK: R |
+| 1.4.2 | [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) | Kiểm thử tích hợp React/FastAPI/SQLite 3, Gemini API / Replay Log; đo lường và hiệu chỉnh bằng Pytest + Vitest | 27 | MA, TT, TK | TT: A/R; MA, TK: R |
 | 1.4.3 | [#22](https://github.com/Stung1406/project-qldacnttt/issues/22) | Phân tích kết quả thực nghiệm | 18 | TT, ĐA | ST: A; TT, ĐA: R |
 | 1.5.1 | [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) | Báo cáo tổng kết đề tài NCKH | 28 | ĐA, TK | ST: A; ĐA, TK: R |
 | 1.5.2 | [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) | Slide thuyết trình và kịch bản demo | 18 | ST, MA, ĐA | ST: A/R; MA, ĐA: R |
