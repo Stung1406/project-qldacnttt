@@ -45,12 +45,15 @@ nhom09-66httt2/
 ## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn (Nếu Có)
 
 ### 4.1. Công cụ và môi trường yêu cầu
-- Công cụ quản lý dự án & thiết kế: Git, GitHub, GitHub Projects ([QLDACNTT — nhom09-66httt2](https://github.com/users/Stung1406/projects/13)), Visual Studio Code, Draw.io (diagrams.net), Figma (Free Tier).
-- Hệ điều hành (phát triển prototype): Windows 10/11 (hỗ trợ chạy tương đương trên Linux/macOS).
-- Nền tảng thực thi (phát triển prototype): Node.js >= 18.x (Frontend React/Next.js + Chart.js), Python >= 3.10 (Backend FastAPI/phân tích dữ liệu) hoặc Node.js/Express.
-- Cơ sở dữ liệu (chạy cục bộ): SQLite (mặc định tối ưu tài nguyên) hoặc PostgreSQL >= 15 cục bộ.
+- Công cụ quản lý dự án & thiết kế: `Visual Studio Code`, `Draw.io` (sơ đồ kiến trúc/ERD), `Figma Free` (wireframe UI/UX), `Git + GitHub + GitHub Projects #13` ([QLDACNTT — nhom09-66httt2](https://github.com/users/Stung1406/projects/13)).
+- Hệ điều hành (phát triển prototype): `Windows 10/11`.
+- Frontend & Biểu đồ: `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued` (trên `Node.js 20.x LTS`).
+- Backend & Phân tích dữ liệu: `Python 3.11 + FastAPI + pydantic + pandas + difflib`.
+- Cơ sở dữ liệu: `SQLite 3` (`src/database/app.db`).
+- Tích hợp AI tạo sinh: `Google Gemini API (gemini-2.5-flash, Free Tier)` kèm `Replay Log JSON` cục bộ (`AI_MODE=replay` mặc định).
+- Kiểm thử & Tài liệu/Demo: `Pytest`, `Vitest`, `Postman`, `OBS Studio`, `PowerPoint`, `Markdown-to-PDF`.
 
 ### 4.2. Các bước mở tài liệu và chuẩn bị khởi chạy
 1. Bước 1: Clone kho lưu trữ `https://github.com/Stung1406/project-qldacnttt` và chuyển sang nhánh nhóm `nhom09-66httt2`.
-2. Bước 2: Mở bộ hồ sơ quản lý dự án tại `nhom09-66httt2/projects/01-nckh/` (`01-pham-vi-du-an/`, `02-github-projects/`, `03-uoc-luong-nguon-luc/`) bằng Visual Studio Code hoặc xem trực tiếp trên GitHub, đồng thời theo dõi tiến độ trực tuyến tại GitHub Project #13.
-3. Bước 3: Đối với giai đoạn triển khai prototype (từ `WBS 1.3.1` trong `nhom09-66httt2/src/`): sao chép `.env.example` thành `.env` (mặc định `AI_MODE=replay` không cần API trả phí), cài đặt gói phụ thuộc (`npm install` cho `src/frontend`, `pip install -r requirements.txt` cho `src/backend`), khởi tạo CSDL cục bộ tại `src/database/` và khởi chạy dịch vụ trên `localhost`.
+2. Bước 2: Mở bộ hồ sơ quản lý dự án tại `nhom09-66httt2/projects/01-nckh/` (`01-pham-vi-du-an/`, `02-github-projects/`, `03-uoc-luong-nguon-luc/`) bằng `Visual Studio Code` và theo dõi tiến độ trực tuyến tại GitHub Project #13.
+3. Bước 3: Đối với giai đoạn triển khai prototype (từ `WBS 1.3.1` trong `nhom09-66httt2/src/`): sao chép `.env.example` thành `.env` (`AI_MODE=replay` mặc định không cần API trả phí), cài đặt gói phụ thuộc (`npm install` cho `src/frontend`, `pip install -r requirements.txt` cho `src/backend`), khởi tạo CSDL `SQLite 3` tại `src/database/app.db` và khởi chạy dịch vụ trên `localhost`.
