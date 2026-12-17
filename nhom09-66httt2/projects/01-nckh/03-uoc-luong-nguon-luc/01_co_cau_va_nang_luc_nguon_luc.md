@@ -21,13 +21,14 @@
 │   └── 1.4 Dev / QA / dữ liệu / kiểm thử
 ├── 2.0 Hạ tầng tính toán & thiết bị (Hardware / Compute)
 │   ├── 2.1 Laptop cá nhân
-│   ├── 2.2 Máy phát triển và CSDL cục bộ
-│   └── 2.3 Cloud free-tier tùy hạn mức nhà cung cấp
+│   ├── 2.2 SQLite 3 cục bộ và ứng dụng chạy trên localhost
+│   └── 2.3 Không thuê Cloud/VPS (0 tháng)
 ├── 3.0 Phần mềm, công cụ & dữ liệu (Software, APIs & Data)
-│   ├── 3.1 IDE, quản lý mã nguồn và thiết kế
-│   ├── 3.2 Thư viện mã nguồn mở
-│   ├── 3.3 API AI miễn phí nếu có hạn mức; ưu tiên log mô phỏng
-│   └── 3.4 Bộ dữ liệu dấu vết tổng hợp/ẩn danh
+│   ├── 3.1 Visual Studio Code, Git/GitHub, GitHub Projects #13
+│   ├── 3.2 Draw.io, Figma Free, SQLite 3, Python 3.11, Node.js 20.x LTS
+│   ├── 3.3 React 18, TypeScript, Vite, Tailwind CSS, Chart.js, FastAPI, pydantic, pandas, difflib, react-diff-viewer-continued
+│   ├── 3.4 Google Gemini API (gemini-2.5-flash, Free Tier) và Replay Log JSON (AI_MODE=replay mặc định)
+│   └── 3.5 Bộ dữ liệu dấu vết tổng hợp/ẩn danh
 └── 4.0 Ngân sách & dự phòng (Budget & Contingency)
     ├── 4.1 Chi phí tiền mặt trực tiếp: mục tiêu 0 VNĐ
     ├── 4.2 Nhân công quy đổi giả định, không phải khoản chi tiền mặt
@@ -37,9 +38,9 @@
 | Nhóm RBS | Nguồn lực và mục đích | Đơn vị theo dõi | Cơ sở lập kế hoạch / trạng thái |
 |---|---|---|---|
 | Nhân lực | 05 thành viên theo vai trò PM, Tech Lead/Dev, Dev/QA và BA; thực hiện WBS 1.1–1.5 | person-hours; Focus Factor | Thành viên, mã SV và vai trò theo `danhsachnhom.md`; quỹ giờ rảnh và Skill Matrix đã được PM và 5 thành viên thống nhất chốt làm baseline lập kế hoạch. Focus Factor dùng 0,75, nằm trong khoảng 0,70–0,80. |
-| Hạ tầng tính toán & thiết bị | Laptop cá nhân; chạy prototype, CSDL cục bộ; Colab/Kaggle free-tier nếu cần thử nghiệm tính toán | CPU, GB RAM, GPU; GPU-hours; GB RAM; tháng thuê | Cấu hình baseline của 05 máy cá nhân đã được đối soát đạt ngưỡng tối thiểu (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`). Ưu tiên chạy cục bộ; GPU-hours miễn phí không cam kết trước vì tùy hạn mức nhà cung cấp. Tháng thuê trả phí dự kiến: 0. |
-| Phần mềm, công cụ & dữ liệu | VS Code, Git/GitHub, GitHub Projects ([Project #13](https://github.com/users/Stung1406/projects/13)); Draw.io/Figma; thư viện mở; log AI mô phỏng và dataset thử nghiệm | tài khoản, API token, GB | Dùng bản miễn phí/mã nguồn mở; không đưa API key lên GitHub. Kế hoạch dữ liệu là 25 phiên tổng hợp, không chứa dữ liệu định danh thật. |
-| Ngân sách & dự phòng | Chi phí tiền mặt trực tiếp, giá trị nhân công quy đổi tham khảo và khoản dự phòng | VNĐ | Mục tiêu tiền mặt 0 VNĐ. Đơn giá nhân công 50.000 VNĐ/person-hour chỉ là giả định để quy đổi kinh tế, không phải thù lao hoặc khoản phải thanh toán. Dự phòng 15% trên giá trị quy đổi cũng không phải tiền mặt được duyệt chi. |
+| Hạ tầng tính toán & thiết bị | 05 laptop cá nhân; SQLite 3 cục bộ; ứng dụng chạy trên localhost; không sử dụng Cloud/VPS | CPU, GB RAM, GPU; GB RAM; tháng thuê | Cấu hình baseline của 05 máy cá nhân đã được đối soát đạt ngưỡng tối thiểu (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`). Prototype, cơ sở dữ liệu và demo chạy cục bộ. Cloud/VPS thuê: 0 tháng. Không sử dụng Google Colab/Kaggle trong stack chính. |
+| Phần mềm, công cụ & dữ liệu | Visual Studio Code, Git/GitHub, GitHub Projects ([Project #13](https://github.com/users/Stung1406/projects/13)), Draw.io, Figma Free, SQLite 3; Python 3.11 + FastAPI + pydantic + pandas + difflib; Node.js 20.x LTS + React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued; Google Gemini API (gemini-2.5-flash, Free Tier) + Replay Log JSON | tài khoản, API token, GB | `AI_MODE=replay` là mặc định; không đưa API key lên GitHub. Kế hoạch dữ liệu là 25 phiên tổng hợp, không chứa dữ liệu định danh thật. |
+| Ngân sách & dự phòng | Chi phí tiền mặt trực tiếp, giá trị nhân công quy đổi tham khảo và khoản dự phòng | VNĐ | Mục tiêu tiền mặt 0 VNĐ. Đơn giá nhân công 50.000 VNĐ/person-hour chỉ là giả định để quy đổi kinh tế, không phải thù lao và không phải khoản phải thanh toán. Dự phòng 15% trên giá trị quy đổi cũng không phải tiền mặt được duyệt chi. |
 
 ### 1.1. Nhân lực dự án
 
@@ -77,7 +78,7 @@
 | 4 | Có thể tự chủ phần việc phức tạp vừa phải và hỗ trợ thành viên khác |
 | 5 | Có thể dẫn dắt, thiết kế cách làm và hướng dẫn/duyệt đầu ra của nhóm |
 
-**Nhận xét baseline đã thống nhất:** ST giữ vai trò PM mạnh về điều phối và báo cáo; MA giữ vai trò Tech Lead/Dev mạnh về kiến trúc và phát triển; TT và TK giữ vai trò Dev/QA phụ trách kiểm thử, phát triển và đánh giá; ĐA giữ vai trò BA phụ trách yêu cầu, phạm vi và tài liệu. Những mảng có điểm 2–3 (như lập trình của PM/BA hoặc kiến thức Learning Analytics của nhóm kỹ thuật) đã được xử lý trong `03_danh_gia_va_can_bang_nguon_luc.md` bằng cơ chế review chéo và Pair Work.
+**Nhận xét baseline đã thống nhất:** ST giữ vai trò PM mạnh về điều phối và báo cáo; MA giữ vai trò Tech Lead/Dev mạnh về kiến trúc và phát triển; TT và TK giữ vai trò Dev/QA phụ trách kiểm thử, phát triển và đánh giá; ĐA giữ vai trò BA phụ trách yêu cầu, phạm vi và tài liệu. Những mảng có điểm 2–3 (lập trình của PM/BA, kiến thức Learning Analytics của nhóm kỹ thuật) đã được xử lý trong `03_danh_gia_va_can_bang_nguon_luc.md` bằng cơ chế review chéo và Pair Work.
 
 ---
 
@@ -106,7 +107,7 @@ Bảng dưới đây lấy **24 giờ/tuần làm quỹ dự án tối đa trư�
 
 ### 3.2. Bảng đối soát theo tuần
 
-Mỗi ô ghi `C/E/P → rảnh trước hệ số → Available Hours`, đơn vị giờ. Ví dụ `4/0/4 → 16 → 12` nghĩa là `24 - 4 - 0 - 4 = 16`, rồi `16 × 0,75 = 12`. Bộ số liệu lịch học, thi và bận cá nhân dưới đây là **baseline kế hoạch đã thống nhất của nhóm** (tăng giờ ôn thi `E = 6–8h/tuần` ở tuần 11–14 của giai đoạn `M4`–`M5`).
+Mỗi ô ghi `C/E/P → rảnh trước hệ số → Available Hours`, đơn vị giờ. Minh họa phép tính `4/0/4 → 16 → 12`: `24 - 4 - 0 - 4 = 16`, rồi `16 × 0,75 = 12`. Bộ số liệu lịch học, thi và bận cá nhân dưới đây là **baseline kế hoạch đã thống nhất của nhóm** (tăng giờ ôn thi `E = 6–8h/tuần` ở tuần 11–14 của giai đoạn `M4`–`M5`).
 
 | Tuần | Milestone | ST: C/E/P → rảnh → khả dụng | MA: C/E/P → rảnh → khả dụng | TT: C/E/P → rảnh → khả dụng | ĐA: C/E/P → rảnh → khả dụng | TK: C/E/P → rảnh → khả dụng |
 |---:|---|---|---|---|---|---|
@@ -149,36 +150,35 @@ Các máy tính cá nhân của 05 thành viên đã được đối soát với
 | Mã | CPU / số lõi | RAM (GB) | GPU / VRAM | Ổ đĩa trống (GB) | Hệ điều hành | Trạng thái xác nhận |
 |---|---|---:|---|---:|---|---|
 | ST | ≥ 4 nhân / 8 luồng (Intel Core i5 / tương đương) | ≥ 8 GB | GPU tích hợp | ≥ 40 GB | Windows 11 | Đã xác nhận đạt chuẩn baseline (PM/báo cáo) |
-| MA | ≥ 4 nhân / 8 luồng (Intel Core i5/i7 hoặc Ryzen 5/7) | 16 GB | GPU tích hợp | ≥ 50 GB | Windows 11 | Đã xác nhận đạt chuẩn baseline (máy phát triển chính) |
+| MA | ≥ 4 nhân / 8 luồng (Intel Core i5/i7 / Ryzen 5/7) | 16 GB | GPU tích hợp | ≥ 50 GB | Windows 11 | Đã xác nhận đạt chuẩn baseline (máy phát triển chính) |
 | TT | ≥ 4 nhân / 8 luồng | 8–16 GB | GPU tích hợp | ≥ 40 GB | Windows 11 | Đã xác nhận đạt chuẩn baseline (FE/QA & quay demo) |
 | ĐA | ≥ 4 nhân | ≥ 8 GB | GPU tích hợp | ≥ 30 GB | Windows 10/11 | Đã xác nhận đạt chuẩn baseline (tài liệu/thiết kế) |
 | TK | ≥ 4 nhân / 8 luồng | 8–16 GB | GPU tích hợp | ≥ 40 GB | Windows 10/11 | Đã xác nhận đạt chuẩn baseline (BE/QA & dataset) |
 
-### 4.2. Hạ tầng tính toán dự kiến
+### 4.2. Hạ tầng tính toán đã chốt
 
 | Tài nguyên | Kế hoạch sử dụng | Định lượng để lập kế hoạch | Chi phí / lưu ý |
 |---|---|---|---|
-| Laptop cá nhân | Phát triển, chạy web prototype và CSDL cục bộ | 05 máy đã xác nhận đạt ngưỡng baseline (Bảng 4.1) | Chi phí tăng thêm dự kiến 0 VNĐ; tận dụng máy hiện có |
-| CSDL và hosting cục bộ | Chạy DB trên máy phát triển, demo trên localhost | 0 tháng thuê hosting/DB trả phí | Không triển khai production toàn trường |
-| Google Colab free-tier | Chỉ dùng nếu cần notebook thử nghiệm nhỏ | 0 GPU-hours được bảo đảm trong baseline; hạn mức thực tế cần kiểm tra lúc dùng | Gói miễn phí có thể giới hạn/quy đổi theo chính sách; không phụ thuộc dịch vụ này để hoàn thành prototype |
-| Kaggle free-tier | Phương án notebook/dataset phụ trợ nếu tài khoản và điều khoản cho phép | 0 GPU-hours được bảo đảm trong baseline | Hạn mức thay đổi; không giả định luôn có GPU hoặc thời lượng cố định |
-| Tổng tài nguyên thuê trả phí | Không dự kiến thuê cloud, GPU hoặc database | 0 tháng thuê; 0 GB RAM cloud cam kết; 0 GPU-hours cam kết | Nếu gói miễn phí không đáp ứng, ưu tiên giảm quy mô và chạy cục bộ, không tự phát sinh chi phí |
+| Laptop cá nhân | Phát triển, chạy prototype và dịch vụ trên localhost | 05 máy đã xác nhận đạt ngưỡng baseline (Bảng 4.1) | Chi phí tăng thêm 0 VNĐ; tận dụng máy hiện có |
+| CSDL cục bộ | SQLite 3 trên máy phát triển; prototype và demo chạy trên localhost | 01 CSDL cục bộ; 0 tháng thuê hosting/DB | Không triển khai production toàn trường |
+| Cloud/VPS | Không sử dụng trong stack chính | 0 tháng thuê Cloud/VPS; 0 GB RAM cloud; 0 GPU-hours | Không sử dụng Google Colab/Kaggle; không thuê máy chủ, GPU hay database managed |
+| Tổng tài nguyên thuê trả phí | Không thuê Cloud/VPS, GPU, hosting hay database managed | 0 tháng thuê; 0 GB RAM cloud; 0 GPU-hours | Hạ tầng thực thi cố định là 05 laptop cá nhân, SQLite 3 cục bộ và localhost |
 
 ### 4.3. Phần mềm, công cụ và dữ liệu
 
-| Hạng mục | Lựa chọn dự kiến | Định lượng / trạng thái | Nguyên tắc chi phí và bảo mật |
+| Hạng mục | Lựa chọn đã chốt | Định lượng / trạng thái | Nguyên tắc chi phí và bảo mật |
 |---|---|---|---|
-| IDE | Visual Studio Code | 05 môi trường cài đặt dự kiến; từng máy cần xác nhận | Miễn phí; extension chỉ cài từ nguồn tin cậy |
-| Quản lý mã nguồn | Git và GitHub repository của nhóm | 01 repository nhóm; quyền truy cập cần xác nhận | Công cụ cơ bản miễn phí; không commit secret hoặc dữ liệu định danh |
-| Quản lý tiến độ | GitHub Projects ([Project #13](https://github.com/users/Stung1406/projects/13)) + hồ sơ `02-github-projects/` | 01 board công khai đã liên kết kho Fork | Không phát sinh phí; 16 Issues `#9`–`#24` đã khớp WBS & Milestone |
-| Vẽ sơ đồ | Draw.io/diagrams.net; Figma chỉ dùng gói miễn phí nếu cần wireframe | 01 bộ sơ đồ | Ưu tiên công cụ miễn phí; không lưu dữ liệu nhạy cảm trên dịch vụ ngoài |
-| CSDL | SQLite hoặc PostgreSQL chạy cục bộ, chốt theo thiết kế kỹ thuật | 01 DB thử nghiệm cục bộ | Mã nguồn mở, không thuê DB managed |
-| Backend / xử lý dữ liệu | Chọn stack mã nguồn mở phù hợp sau khi chốt thiết kế; ví dụ Python/FastAPI hoặc Node.js/Express, pandas khi cần phân tích | Không khóa stack trước khi Tech Lead xác nhận | Không phát sinh license; ghi phiên bản vào hồ sơ triển khai khi chốt |
-| Frontend / biểu đồ | Framework web mã nguồn mở và thư viện biểu đồ phù hợp thiết kế; ví dụ React và Chart.js | Chưa khóa phiên bản | Không dùng tính năng trả phí làm phụ thuộc bắt buộc |
-| AI tạo sinh | Ưu tiên dữ liệu log/prompt mô phỏng; API Gemini/OpenAI chỉ thử nghiệm nếu có free-tier còn hiệu lực và được nhóm duyệt | Baseline: 0 API token bắt buộc; nếu không có hạn mức miễn phí thì dùng log mô phỏng | Không tự train LLM; không lưu khóa API trong repository; không đưa dữ liệu cá nhân lên API |
+| IDE | Visual Studio Code | 05 môi trường phát triển | Miễn phí; extension chỉ cài từ nguồn tin cậy |
+| Quản lý mã nguồn | Git/GitHub | 01 repository nhóm | Công cụ cơ bản miễn phí; không commit secret và dữ liệu định danh |
+| Quản lý tiến độ | GitHub Projects [#13](https://github.com/users/Stung1406/projects/13) và hồ sơ `02-github-projects/` | 01 board công khai đã liên kết kho Fork | Không phát sinh phí; 16 Issues `#9`–`#24` đã khớp WBS và Milestone |
+| Kiến trúc, ERD và wireframe | Draw.io cho kiến trúc/ERD; Figma Free cho wireframe | 01 bộ sơ đồ và wireframe | Công cụ miễn phí; không lưu dữ liệu nhạy cảm trên dịch vụ ngoài |
+| CSDL | SQLite 3 cục bộ | 01 CSDL thử nghiệm cục bộ | Mã nguồn mở; không thuê DB managed |
+| Backend / xử lý dữ liệu | Python 3.11 + FastAPI + pydantic + pandas + difflib | Runtime và thư viện cố định | Không phát sinh license; chạy trên localhost |
+| Frontend / biểu đồ | Node.js 20.x LTS + React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued | Runtime và thư viện cố định | Không phát sinh license; chạy trên localhost |
+| AI tạo sinh | Google Gemini API (gemini-2.5-flash, Free Tier) và Replay Log JSON | `AI_MODE=replay` mặc định; Gemini API dùng Free Tier | Không tự train LLM; không lưu khóa API trong repository; không đưa dữ liệu cá nhân lên API |
 | Dataset nghiên cứu | 25 phiên học tập mô phỏng/tổng hợp, tối thiểu nằm trong yêu cầu 20–30 phiên; dự kiến 5 tài khoản giả lập × 5 phiên | 5 tài khoản giả lập; 0 API token bắt buộc; dung lượng ước tính dưới 0,1 GB (JSON/CSV) | Tạo dữ liệu tổng hợp/ẩn danh, không dùng hồ sơ sinh viên nhận diện được; dung lượng là ước tính, kiểm tra lại sau khi sinh dữ liệu |
 
-Tên thư viện và dịch vụ nêu trên là phương án tham khảo, chưa xác nhận đã cài đặt hoặc đã được cấp quyền. Nhóm chốt stack trước khi phát triển; nếu phiên bản gói miễn phí hoặc API thay đổi, dùng dữ liệu mô phỏng và công cụ cục bộ để giữ chi phí tiền mặt bằng 0.
+Các công cụ, runtime và phiên bản trong bảng là Tech Stack chuẩn của nhóm. Hệ thống phát triển và demo chạy cục bộ; Replay Log JSON với `AI_MODE=replay` là chế độ mặc định. Tích hợp Gemini sử dụng `gemini-2.5-flash` trên Free Tier; không phát sinh phí API bắt buộc để hoàn thành prototype.
 
 ### 4.4. Ngân sách và dự phòng
 
@@ -190,7 +190,7 @@ Tên thư viện và dịch vụ nêu trên là phương án tham khảo, chưa 
 | Tổng giá trị kinh tế tham khảo | Nhân công quy đổi + dự phòng; không gồm khoản chi tiền mặt | 39.847.500 VNĐ |
 | Ngân sách tiền mặt được đề xuất | Chi trực tiếp 0 VNĐ; nếu phát sinh dịch vụ trả phí phải xin duyệt và cập nhật kế hoạch | **0 VNĐ** |
 
-Không cộng giá trị nhân công quy đổi hoặc dự phòng phi tiền mặt vào chi phí tiền mặt của đề tài. Mọi dịch vụ trả phí, kể cả API/hosting, cần được nhóm thống nhất trước; phương án mặc định là không phát sinh chi phí.
+Không cộng giá trị nhân công quy đổi và dự phòng phi tiền mặt vào chi phí tiền mặt của đề tài. Mọi dịch vụ trả phí (API/hosting) cần được nhóm thống nhất trước; phương án mặc định là không phát sinh chi phí.
 
 ---
 
@@ -201,12 +201,12 @@ Không cộng giá trị nhân công quy đổi hoặc dự phòng phi tiền m�
 | Phép tính Available Hours | Đã kiểm tra theo công thức `24 - C - E - P`, sau đó nhân `0,75`; bảng tổng từng milestone và toàn dự án cộng khớp 14 tuần. Tổng nhóm 693,00 person-hours. |
 | Focus Factor | Mọi thành viên dùng 0,75, nằm trong dải bắt buộc 0,70–0,80; không dùng 1,00. |
 | Cấu trúc milestone | M1: 3 tuần; M2: 3 tuần; M3: 4 tuần; M4: 2 tuần; M5: 2 tuần; tổng 14 tuần, khớp cây WBS 1.1–1.5. |
-| Phạm vi | Không đưa LMS hoàn chỉnh, tự động chấm điểm thay giảng viên, tự huấn luyện LLM, ứng dụng mobile/plugin IDE, hay triển khai production toàn trường vào danh mục công việc. API AI là tùy chọn; baseline sử dụng log mô phỏng. |
-| Chi phí | Baseline tiền mặt 0 VNĐ; cloud/API trả phí không phải phụ thuộc bắt buộc. Nhân công quy đổi và dự phòng được tách riêng, ghi rõ là giá trị giả định phi tiền mặt. |
+| Phạm vi | Không đưa LMS hoàn chỉnh, tự động chấm điểm thay giảng viên, tự huấn luyện LLM, ứng dụng mobile/plugin IDE, hay triển khai production toàn trường vào danh mục công việc. Tích hợp Google Gemini API (`gemini-2.5-flash`, Free Tier); Replay Log JSON với `AI_MODE=replay` là mặc định. |
+| Chi phí | Baseline tiền mặt 0 VNĐ; không sử dụng dịch vụ Cloud/VPS hay API trả phí. Nhân công quy đổi và dự phòng được tách riêng, ghi rõ là giá trị giả định phi tiền mặt. |
 | Thiết bị | Đã đối soát 05 máy cá nhân của ST, MA, TT, ĐA, TK trong Bảng 4.1 đạt ngưỡng tối thiểu (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`). |
 | Lịch học, thi và bận cá nhân | Bộ số liệu `C/E/P` cho 14 tuần (đặc biệt tuần 11–14) đã được chốt làm baseline chính thức (`693,00` giờ khả dụng) để tính `Utilization %` ở tệp `03`. |
 | Skill Matrix | Bảng 7 kỹ năng × 5 thành viên đã được thống nhất theo vai trò; các khoảng trống kỹ năng đã có biện pháp Pair Work/review chéo trong tệp `03`. |
-| Dataset/API/cloud | Mục tiêu 25 phiên, 5 tài khoản giả lập, dưới 0,1 GB và không cần token API; hạn mức Colab/Kaggle/free-tier chỉ dùng phụ trợ tùy chọn, không phụ thuộc để nghiệm thu. |
+| Dataset/API/cloud | Mục tiêu 25 phiên tổng hợp, 5 tài khoản giả lập, dưới 0,1 GB; Replay Log JSON và `AI_MODE=replay` là mặc định, không cần token API để nghiệm thu. Gemini API `gemini-2.5-flash` dùng Free Tier; không sử dụng Colab/Kaggle và không thuê Cloud/VPS. |
 | Tiêu chí C04, C08, C09, C11, C12 | Đã rà soát đầy đủ số học, RBS 1–4, Focus Factor, C/E/P, Skill Matrix và cấu hình thiết bị theo `04_checklist_kiem_tra_uoc_luong.md`. |
 
 **Kết luận tự kiểm:** Baseline nguồn lực trong tệp nhất quán về số học (`693,00` giờ khả dụng), phù hợp phạm vi Task 01, chi phí tiền mặt `0 VNĐ` và đã đồng bộ hoàn chỉnh sang các tệp `02`, `03`, `04`, `05` cũng như GitHub Project `#13`.
