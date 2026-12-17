@@ -31,6 +31,9 @@
    - Đã sửa email thành viên số 3 (`TT` — Nguyễn Thanh Thúy) trong `danhsachnhom.md` dòng 18 thành `2451160835@e.tlu.edu.vn` và hoàn thiện Mục 4 (loại bỏ toàn bộ placeholder `[Ví dụ: ...]`).
    - Tệp `02` (Mục 4.1) và `05` (Bảng 3.2.2) giữ nguyên phân bổ RACI gốc Task 01 (`23.420.000 VNĐ` cơ sở + `3.513.000 VNĐ` dự phòng = `26.933.000 VNĐ`), đồng thời ghi nhận rõ mức tham chiếu nếu quy đổi theo giờ sau Smoothing của tệp `03` là `23.470.000 VNĐ` cơ sở (`+50.000 VNĐ`, gồm dự phòng 15% thành `26.990.500 VNĐ`).
    - Cả 5/5 thành viên đã có commit thuộc Task 03 từ tài khoản cá nhân trên `origin/nhom09-66httt2` (lịch sử cũ được giữ nguyên theo quy định không dùng `git push --force` tại mục 4.2 tài liệu Task 03).
+4. **Chốt dứt điểm Tech Stack duy nhất xuyên suốt Task 01 → Task 02 → Task 03 (cập nhật 2026-12-17):**
+   - Toàn nhóm đã hoàn tất đồng bộ 01 bộ Tech Stack duy nhất (loại bỏ hoàn toàn các cách viết `"hoặc"`, `"sẽ chọn sau"`, `"chưa khóa"`): **Frontend** `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued` (`Node.js 20.x LTS`); **Backend & Phân tích** `Python 3.11 + FastAPI + pydantic + pandas + difflib`; **CSDL** `SQLite 3` (`src/database/app.db`); **AI** `Google Gemini API (gemini-2.5-flash, Free Tier)` kèm `Replay Log JSON` (`AI_MODE=replay`); **Công cụ** `Visual Studio Code`, `Draw.io`, `Figma Free`, `Git/GitHub`, `GitHub Projects #13`, `Pytest`, `Vitest`, `Postman`, `OBS Studio`, `PowerPoint`, `Markdown-to-PDF`.
+   - Kiểm tra chéo bằng `Select-String` trên toàn bộ `nhom09-66httt2/` xác nhận **0 trường hợp lửng lơ về stack còn sót** từ Task 01 (`03_wbs_phan_ra_cong_viec.md`), Task 02 (`02-github-projects/` & Issues `#9`–`#24`) đến Task 03 (`01`–`05`).
 
 ---
 
@@ -46,7 +49,7 @@
 - [x] **C03.** Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope** (Task 01) vào bảng ước lượng.
   - *Minh chứng / Vị trí đối chiếu:* `02_tuyen_bo_pham_vi.md` (Mục 2.2) quy định 5 hạng mục Out-of-Scope; được kiểm tra loại trừ rõ với `0,00` giờ tại `02_bang_uoc_luong_pert_wbs.md` (Mục 3.2) và `0 VNĐ` tại `05_du_toan_chi_phi_va_ha_tang.md` (Mục 4.2).
 - [x] **C04.** Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (Human) lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách); sử dụng đơn vị đo thống nhất toàn bảng.
-  - *Minh chứng / Vị trí đối chiếu:* `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 1) phân rã đủ 4 nhóm RBS; `02` ước lượng nhân lực theo `person-hours`; `05_du_toan_chi_phi_va_ha_tang.md` (Mục 1–3) ước lượng RBS 2 (`Giờ máy / GB RAM`), RBS 3 (`Tài khoản / Giấy phép`, `Request / Token`, `MB/GB`), RBS 4 (`VNĐ`).
+  - *Minh chứng / Vị trí đối chiếu:* `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 1 & 4.3) phân rã đủ 4 nhóm RBS và chốt dứt điểm 01 Tech Stack duy nhất (`React 18 + TypeScript + Vite + Chart.js`, `Python 3.11 + FastAPI + pandas`, `SQLite 3`, `Google Gemini API Free Tier + Replay Log JSON`); `02` ước lượng nhân lực theo `person-hours` và đồng bộ stack ở Mục 6; `05_du_toan_chi_phi_va_ha_tang.md` (Mục 1–3) ước lượng RBS 2 (`Giờ máy / GB RAM`), RBS 3 (`Tài khoản / Giấy phép`, `Request / Token`, `MB/GB`), RBS 4 (`VNĐ`).
 
 ### Nhóm B — Kiểm tra phương pháp và độ tin cậy số liệu
 - [x] **C05.** Mọi gói công việc WBS Cấp 3 đều áp dụng ước lượng 3 điểm PERT thỏa mãn `O <= M <= P` và tính chính xác `E = (O + 4M + P) / 6`, `sigma = (P - O) / 6`.
@@ -66,13 +69,13 @@
 - [x] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
   - *Minh chứng / Vị trí đối chiếu:* `01` (Mục 2) có Skill Matrix 7 kỹ năng × 5 thành viên (thang 1–5) đã chốt theo vai trò; `03` (Mục 3.1 & 3.2) phân tích rõ Skill Gap cho 16 gói WBS, chỉ ra 4 SPOF (`1.2.2`, `1.3.2`, `1.3.3`, `1.3.4`), bố trí Pair Work/Backup và trích `10` giờ tự học/chuyển giao kiến thức trong tuần 7–8.
 - [x] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
-  - *Minh chứng / Vị trí đối chiếu:* `01` (Bảng 4.1), `03` (Mục 4) và `05` (Bảng 1.1 & Mục 1–4) đã xác nhận 05 laptop cá nhân đạt ngưỡng tối thiểu (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`, GPU tích hợp), đánh giá dataset 25 phiên ẩn danh (`<0,1 GB`), Colab/Kaggle free-tier, `localhost` (`2–4 GB RAM`), chi phí trực tiếp `0 VNĐ` và phương án dự phòng (`Replay Log`, `SQLite`, `Ollama`).
+  - *Minh chứng / Vị trí đối chiếu:* `01` (Bảng 4.1 & 4.3), `03` (Mục 4) và `05` (Bảng 1.1 & Mục 1–4) đã xác nhận 05 laptop cá nhân đạt ngưỡng tối thiểu (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`, GPU tích hợp), chốt chạy native `Python 3.11 (FastAPI) + Node.js 20.x (React 18 + Vite) + SQLite 3` (`< 2 GB RAM`), đánh giá dataset 25 phiên ẩn danh (`<0,1 GB`), chi phí trực tiếp `0 VNĐ` và phương án dự phòng `Replay Log JSON` (`AI_MODE=replay`) khi hết hạn mức `Gemini API Free Tier`.
 
 ### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 - [x] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
   - *Minh chứng / Vị trí đối chiếu:* Trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) (`Stung1406/project-qldacnttt`) và `02-github-projects/02_bang_anh_xa_wbs_issues.md`, đủ 16/16 Issues WBS (`#9`–`#24`) đều có `Estimate` khớp PERT (`Tổng = 460h`) và `Start Date`/`Target Date` đồng bộ theo lịch 14 tuần `2026-12-21` → `2027-03-28`, phản ánh các mốc khởi động sớm sau Resource Leveling (`#23`: `2027-02-15`, `#21`: `2027-02-22`, `#14`: `2027-02-15`) và 5 Milestone `#1`–`#5` không quá hạn.
 - [x] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
-  - *Minh chứng / Vị trí đối chiếu:* Kiểm tra `git log refs/heads/nhom09-66httt2` xác nhận **5/5 thành viên (100%)** đã trực tiếp tham gia hoàn thiện và push commit Task 03 từ tài khoản cá nhân: `ST`/`Stung1406` (`92e6e51`, `5cf0b26`, kèm commit đồng bộ cuối), `ĐA`/`Wayto1303` (`f5648ac`, `985ebee`), `MA`/`minhanh137` (`4b5a668`, `eae21f3`), `TT`/`thuyst45-pixel` (`618601e`, `03440e2`), `TK`/`kienbest` (`f7bfcb0`, `2bbcc9f`). *(Lưu ý: `ĐA`/`TT` gắn tag `[task3]` và `MA` gắn tag `[Task03]`; nhóm giữ nguyên lịch sử commit đã push thay vì `git push --force` để tuân thủ mục 4.2 tài liệu Task 03.)*
+  - *Minh chứng / Vị trí đối chiếu:* Kiểm tra `git log refs/heads/nhom09-66httt2` xác nhận **5/5 thành viên (100%)** đã trực tiếp tham gia hoàn thiện và push đầy đủ các commit chuẩn `[task03]` (bao gồm đợt chốt Tech Stack `2026-12-17`) từ tài khoản cá nhân: `ST`/`Stung1406` (`e80848c`, `92e6e51`, `5cf0b26` và commit nghiệm thu cuối), `ĐA`/`Wayto1303` (`6e689f9`, `985ebee`, `f5648ac`), `MA`/`minhanh137` (`e30821c`, `eae21f3`, `4b5a668`), `TT`/`thuyst45-pixel` (`14d8d4e`, `03440e2`, `618601e`), `TK`/`kienbest` (`0a125d4`, `f7bfcb0`, `2bbcc9f`). *(Ngoài ra cả 5/5 thành viên đều đã đồng bộ commit `[task01]` và `[task02]` cho đợt chốt stack.)*
 - [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
   - *Minh chứng / Vị trí đối chiếu:* Kiểm tra lịch sử nhánh `nhom09-66httt2` và `git diff --name-only c295a41..HEAD` xác nhận 100% thay đổi nằm trong thư mục `nhom09-66httt2/`, không commit vào `main`, không chỉnh sửa 3 tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không có tệp rác hay bí mật/API key.
 
@@ -107,8 +110,8 @@
 
 | STT | Thành viên (`Mã` — MSV) | GitHub Login | Tệp Task 03 phụ trách | Các commit thực tế | Tag ghi nhận | Trạng thái (`C14`) |
 | :-: | :--- | :--- | :--- | :---: | :---: | :---: |
-| 1 | **Nguyễn Sơn Tùng** (`ST` — `2451160848`) | `Stung1406` | `04_checklist_kiem_tra_uoc_luong.md` | `92e6e51`, `5cf0b26` | `[task03]` / `[task3]` | **Đạt** |
-| 2 | **Phạm Đức Anh** (`ĐA` — `2451160746`) | `Wayto1303` | `01_co_cau_va_nang_luc_nguon_luc.md` | `f5648ac`, `985ebee` | `[task3]` | **Đạt** |
-| 3 | **Nguyễn Thị Minh Anh** (`MA` — `2451160744`) | `minhanh137` | `02_bang_uoc_luong_pert_wbs.md` | `4b5a668`, `eae21f3` | `[Task03]` | **Đạt** |
-| 4 | **Nguyễn Thanh Thúy** (`TT` — `2451160835`) | `thuyst45-pixel` | `05_du_toan_chi_phi_va_ha_tang.md` | `618601e`, `03440e2` | `[task3]` | **Đạt** |
-| 5 | **Nguyễn Trung Kiên** (`TK` — `2451160800`) | `kienbest` | `03_danh_gia_va_can_bang_nguon_luc.md` | `f7bfcb0`, `2bbcc9f` | `[task03]` / `[task3]` | **Đạt** |
+| 1 | **Nguyễn Sơn Tùng** (`ST` — `2451160848`) | `Stung1406` | `04_checklist_kiem_tra_uoc_luong.md` | `e80848c`, `92e6e51`, `5cf0b26` *(+ commit chốt stack)* | `[task03]` | **Đạt** |
+| 2 | **Phạm Đức Anh** (`ĐA` — `2451160746`) | `Wayto1303` | `01_co_cau_va_nang_luc_nguon_luc.md` | `6e689f9`, `985ebee`, `f5648ac` | `[task03]` | **Đạt** |
+| 3 | **Nguyễn Thị Minh Anh** (`MA` — `2451160744`) | `minhanh137` | `02_bang_uoc_luong_pert_wbs.md` | `e30821c`, `eae21f3`, `4b5a668` | `[task03]` | **Đạt** |
+| 4 | **Nguyễn Thanh Thúy** (`TT` — `2451160835`) | `thuyst45-pixel` | `05_du_toan_chi_phi_va_ha_tang.md` | `14d8d4e`, `03440e2`, `618601e` | `[task03]` | **Đạt** |
+| 5 | **Nguyễn Trung Kiên** (`TK` — `2451160800`) | `kienbest` | `03_danh_gia_va_can_bang_nguon_luc.md` | `0a125d4`, `f7bfcb0`, `2bbcc9f` | `[task03]` | **Đạt** |
