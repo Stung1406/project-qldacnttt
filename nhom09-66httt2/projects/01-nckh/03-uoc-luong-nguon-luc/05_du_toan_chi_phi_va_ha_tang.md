@@ -98,6 +98,18 @@ Theo `02_tuyen_bo_pham_vi.md`, hệ thống **không tự huấn luyện LLM** v
 | **Tổng cộng dải `20–30` phiên (Kế hoạch thử nghiệm Live API — `Google Gemini API`)** | **`250–400` requests** *(mốc `325`)* | **`1.500` tokens/req** | **`260.000`** | **`227.500`** | **`487.500` tokens** | **$< 0{,}5\text{–}1{,}0$ triệu tokens** toàn dự án; nằm trong hạn mức `Google Gemini API (gemini-2.5-flash, Free Tier)`. |
 | **Tổng cộng chế độ Baseline (`Replay Log JSON`, `AI_MODE=replay`)** | **`0` live requests** | **0** | **0** | **0** | **`0` paid tokens** | Đảm bảo **0 VNĐ** tuyệt đối theo `01_co_cau_va_nang_luc_nguon_luc.md`. |
 
+#### Giới hạn tốc độ gọi (RPM / TPM / RPD) của `Google Gemini API (gemini-2.5-flash, Free Tier)` & Đối chiếu nhu cầu
+
+- **Nguồn & thời điểm tham chiếu:** Tài liệu chính thức về giới hạn tốc độ của Google AI (`ai.google.dev/gemini-api/docs/rate-limits`) cùng bảng quota trực tiếp trên Google AI Studio (`aistudio.google.com/rate-limit`), tham chiếu tại thời điểm lập hồ sơ **12/2026**. Google áp dụng giới hạn **theo từng Project** (không tính riêng từng API key), reset RPD vào nửa đêm theo giờ Thái Bình Dương (PT), và trả về mã lỗi `429 RESOURCE_EXHAUSTED` ngay khi vượt bất kỳ ngưỡng nào trong 3 thông số dưới đây *(nhóm cần kiểm tra lại chỉ số hiển thị thực tế trên `aistudio.google.com/rate-limit` trước khi chạy test live)*:
+
+| Thông số giới hạn | Ngưỡng tham chiếu `gemini-2.5-flash` (Free Tier) | Nhu cầu thử nghiệm của dự án (`325` requests / `487.500` tokens) | Đánh giá khả năng đáp ứng & Biện pháp kiểm soát |
+| :--- | :--- | :--- | :--- |
+| **RPM** *(Requests Per Minute)* | **`10` RPM** *(tham chiếu dải `10–15` RPM tùy đợt cập nhật của Google AI Studio)* | Giãn nhịp gọi khoảng `6–10` giây/request (`6–10` requests/phút) khi chạy xác minh và sinh mẫu `25` phiên (`125` requests $\approx 13\text{–}25$ phút giãn nhịp). | **Không bị nghẽn** khi cài độ trễ tối thiểu `6` giây giữa các request live; tránh gửi song song hàng loạt. |
+| **TPM** *(Tokens Per Minute)* | **`250.000` TPM** | Trung bình `1.500` tokens/request (`800` Input + `700` Output). Ngay tại trần `10` RPM chỉ tiêu thụ `15.000` tokens/phút. | **Rất dư dả:** chỉ chiếm **`6,00%`** ngưỡng `250.000` TPM (`15.000 / 250.000`); tổng `487.500` tokens không gây quá tải theo phút. |
+| **RPD** *(Requests Per Day)* | **`250–500` RPD** *(mốc tham chiếu `500` RPD, có thể siết về `250` RPD theo cập nhật chính sách Free Tier)* | Tổng `325` requests chia đều qua `10–14` ngày phát triển & kiểm thử ở `M3`–`M4` $\rightarrow$ trung bình **`23–33` requests/ngày**. | **Đáp ứng an toàn:** chỉ chiếm **`4,6%–13,2%`** hạn mức ngày (`250–500` RPD); kể cả dồn `125` requests cho `25` phiên vào 01 ngày vẫn dưới `50%` ngưỡng `250` RPD. |
+
+- **Phương án thay thế ngay lập tức khi chạm giới hạn RPM/RPD hay hết quota (`0 VNĐ`):** Ngay khi hệ thống gặp lỗi `429 RESOURCE_EXHAUSTED` tại bất kỳ ngưỡng RPM/TPM/RPD nào, thành viên lập tức chuyển biến môi trường `.env` sang **`AI_MODE=replay`** để dùng **`Replay Log JSON`** cục bộ (`0` request ra ngoài, `0 VNĐ`), bảo đảm việc phát triển và kiểm thử `25` phiên không bị gián đoạn.
+
 ---
 
 ### 2.3. Dữ liệu nghiên cứu khoa học (Dataset)
