@@ -70,13 +70,13 @@
 | Kiểm thử phần mềm (QA/Test) & đánh giá thực nghiệm | 3 | 3 | 5 | 3 | 4 |
 | Viết báo cáo NCKH & thuyết trình / quản lý dự án (Git/GitHub) | 4 | 3 | 3 | 4 | 3 |
 
-| Điểm | Mô tả mức độ có thể thực hiện |
+| Điểm | Mô tả mức độ năng lực (Thang chuẩn Skill Matrix 1–5) |
 |---:|---|
-| 1 | Chưa có kinh nghiệm; cần hướng dẫn từng bước |
-| 2 | Biết kiến thức/công cụ cơ bản; cần hỗ trợ thường xuyên |
-| 3 | Có thể hoàn thành phần việc tiêu chuẩn với rà soát định kỳ |
-| 4 | Có thể tự chủ phần việc phức tạp vừa phải và hỗ trợ thành viên khác |
-| 5 | Có thể dẫn dắt, thiết kế cách làm và hướng dẫn/duyệt đầu ra của nhóm |
+| 1 | Chưa biết hoặc cần hướng dẫn nhiều |
+| 2 | Hiểu cơ bản, chưa tự làm trọn vẹn |
+| 3 | Làm được công việc cơ bản độc lập |
+| 4 | Thành thạo, xử lý được vấn đề phức tạp |
+| 5 | Chuyên gia, có thể hỗ trợ người khác |
 
 **Nhận xét baseline đã thống nhất:** ST giữ vai trò PM mạnh về điều phối và báo cáo; MA giữ vai trò Tech Lead/Dev mạnh về kiến trúc và phát triển; TT và TK giữ vai trò Dev/QA phụ trách kiểm thử, phát triển và đánh giá; ĐA giữ vai trò BA phụ trách yêu cầu, phạm vi và tài liệu. Những mảng có điểm 2–3 (lập trình của PM/BA, kiến thức Learning Analytics của nhóm kỹ thuật) đã được xử lý trong `03_danh_gia_va_can_bang_nguon_luc.md` bằng cơ chế review chéo và Pair Work.
 

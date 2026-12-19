@@ -74,6 +74,11 @@ Mỗi ô ghi `Demand / Available Hours = Utilization (phân loại)`.
 
 ## 3. Trục 2 — Skill Gap Analysis Và SPOF
 
+> [!NOTE]
+> **Phân biệt 2 rủi ro nhân sự dễ nhầm lẫn:**
+> - **Skill Gap:** Mức kỹ năng của người phụ trách **thấp hơn** mức WBS yêu cầu (ví dụ: gói yêu cầu mức 4–5 nhưng thành viên tham gia đang ở mức 2–3).
+> - **SPOF (Single Point of Failure):** Gói công việc quan trọng **chỉ có duy nhất 1 người làm được**, không có người dự phòng (`Backup`), khiến dự án bị tắc nghẽn nếu người đó bận hoặc gián đoạn.
+
 ### 3.1. Các khoảng trống kỹ năng theo WBS
 
 Skill Matrix trong tệp `01` là bộ chỉ số năng lực đã thống nhất theo vai trò làm baseline của nhóm. Mức yêu cầu 4–5 dưới đây là mục tiêu lập kế hoạch cho các gói có độ khó cao.
@@ -106,7 +111,17 @@ Skill Matrix trong tệp `01` là bộ chỉ số năng lực đã thống nhấ
 | `1.3.3` | MA là A/R duy nhất; TK là R, nhưng kiến thức Learning Analytics chỉ ở mức 3 | Người duyệt kỹ thuật và hiểu nghiệp vụ chỉ số tập trung; sai công thức có thể lan sang Dashboard | ST/ĐA đồng duyệt công thức và bộ test vàng; pair MA–TK phần service; TT dự phòng kiểm thử hồi quy. |
 | `1.3.4` | TT là A/R; MA và TK là R | Trễ Dashboard nếu TT không thể hoàn tất | MA backup frontend; TK nhận tích hợp/test; dùng wireframe và tiêu chí nghiệm thu cố định từ `1.2.3`. |
 
-**Quỹ tự học/nghiên cứu:** dành 2 giờ của mỗi thành viên trong các tuần 7–8 (tổng 10 person-hours) làm hoạt động Pair Work/knowledge transfer, lấy từ giờ đã nằm trong Estimate của `1.3.2`/`1.3.3` và trong ma trận Demand M3 mục 5.2; không cộng thêm vào baseline 460 giờ. Chuyển phần chuẩn bị dữ liệu và bộ kiểm thử sang tuần 9–10 tạo thời gian đệm trước M4.
+### 3.3. Áp dụng 5 biện pháp xử lý Skill Gap và SPOF trong dự án
+
+| STT | Biện pháp chuẩn | Cách nhóm `nhom09-66httt2` áp dụng thực tế | Gói WBS áp dụng |
+| :-: | :--- | :--- | :---: |
+| 1 | **Ghép cặp (`Pair Work`)** | Người mức 4–5 kèm người mức 2–3 trong các gói cốt lõi: `MA` (mức 5 kiến trúc/BE) ghép cặp cùng `TK` (mức 3 kiến trúc / 4 BE); `ST` & `ĐA` (mức 4 Learning Analytics) đồng hành cùng `MA`/`TK` (mức 3) khi chốt công thức chỉ số. | `1.2.2`, `1.3.2`, `1.3.3` |
+| 2 | **Đào tạo ngắn (`Upskilling`)** | Tổ chức các buổi hướng dẫn nội bộ ngắn đầu `M3` trước khi bước vào lập trình: chuẩn cấu trúc `FastAPI + difflib`, quy tắc phân loại 4 nhóm prompt AI, thư viện `Chart.js` + `react-diff-viewer-continued` và quy chuẩn test `Pytest`/`Vitest`. | `1.3.1`–`1.3.4`, `1.4.2` |
+| 3 | **Bố trí người dự phòng (`Backup`)** | Mỗi gói trọng yếu đều có tối thiểu 1 người nắm được luồng xử lý, lưu API contract và tài liệu quyết định kiến trúc để loại bỏ SPOF (`TK` backup `1.2.2`/`1.3.2`, `TT` backup hồi quy `1.3.3`, `MA` backup Frontend `1.3.4`, `TK` backup QA `1.4.2`). | `1.2.2`, `1.3.2`, `1.3.3`, `1.3.4`, `1.4.2` |
+| 4 | **Cộng giờ học vào PERT** | Tính sẵn **`10` person-hours** (`2h/người` ở tuần 7–8) thời gian tự học/nghiên cứu và chuyển giao kiến thức trực tiếp vào các kịch bản $M$ và $P$ của PERT (`1.3.2`, `1.3.3`), không bỏ qua và không cộng trùng ngoài baseline `460` giờ. | `1.3.2`, `1.3.3` |
+| 5 | **Điều chuyển phân công** | Không giao việc ngoài thế mạnh kỹ năng: giữ `ST`/`ĐA` (Frontend/Backend mức 2, tài liệu/nghiên cứu mức 4–5) tập trung vào đặc tả, chỉ số, kịch bản dữ liệu và báo cáo; giao code lõi và QA cho `MA`, `TT`, `TK` (kết hợp *Resource Smoothing* tại Mục 5.2). | Toàn bộ `1.1`–`1.5` |
+
+**Quỹ tự học/nghiên cứu:** dành 2 giờ của mỗi thành viên trong các tuần 7–8 (tổng 10 person-hours) làm hoạt động Pair Work/knowledge transfer, lấy từ giờ đã nằm trong Estimate ($M$ và $P$) của `1.3.2`/`1.3.3` và trong ma trận Demand M3 mục 5.2; không cộng thêm vào baseline 460 giờ. Chuyển phần chuẩn bị dữ liệu và bộ kiểm thử sang tuần 9–10 tạo thời gian đệm trước M4.
 
 ---
 
