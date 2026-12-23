@@ -146,7 +146,7 @@ Bảng dưới đây đối chiếu hai phương án để chứng minh dự án
 
 > [!NOTE]
 > **Ý nghĩa quản lý:** Đây là **giá trị quy đổi kinh tế giả định** để thực hành lập dự toán ngân sách dự án CNTT (tính giá thành nguồn lực theo công sức), **không phải khoản tiền mặt thực chi hay thù lao phải thanh toán** cho sinh viên.  
-> **Cập nhật liên kết từ tệp `01` sang tệp `02`:** Ở `01_co_cau_va_nang_luc_nguon_luc.md`, khi chưa có bảng PERT chi tiết, nhóm tạm quy đổi trên quỹ `Available Hours` (`693,00` giờ × `50.000 VNĐ/giờ` = `34.650.000 VNĐ`). Tại tệp `05` này, chi phí nhân công quy đổi được tính chính xác theo **giờ công kỳ vọng $E = 460{,}00$ giờ** từ `02_bang_uoc_luong_pert_wbs.md` và phân tầng đơn giá theo vai trò.
+> **Cập nhật liên kết từ tệp `01` sang tệp `02`:** Ở `01_co_cau_va_nang_luc_nguon_luc.md`, khi chưa có bảng PERT chi tiết, nhóm tạm quy đổi trên quỹ `Available Hours` (`577,50` giờ × `50.000 VNĐ/giờ` = `28.875.000 VNĐ`). Tại tệp `05` này, chi phí nhân công quy đổi được tính chính xác theo **giờ công kỳ vọng $E = 460{,}00$ giờ** từ `02_bang_uoc_luong_pert_wbs.md` và phân tầng đơn giá theo vai trò.
 
 #### 3.2.1. Bảng quy định đơn giá giờ công giả định theo vai trò
 

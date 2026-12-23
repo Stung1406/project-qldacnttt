@@ -133,17 +133,17 @@ Số liệu `Available Hours` đối chiếu từ Bảng 3.3 của `01_co_cau_va
 
 | Thành viên | M1: Demand / Avail | M2: Demand / Avail | M3: Demand / Avail | M4: Demand / Avail | M5: Demand / Avail | Tổng 14 tuần: Demand / Avail | Tỷ lệ sử dụng TB (%) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | ---: |
-| **ST** (PM) | 18,50 / 36,00 | 6,00 / 36,00 | 7,00 / 48,00 | 8,00 / 13,50 | **16,00** / 13,50 | 55,50 / 147,00 | 37,76% |
-| **MA** (Tech Lead) | 14,50 / 33,75 | 27,50 / 33,75 | **50,00** / 45,00 | **13,00** / 12,00 | 10,50 / 12,00 | 115,50 / 136,50 | 84,62% |
-| **TT** (Dev/QA) | 6,00 / 33,75 | 17,50 / 33,75 | 43,00 / 45,00 | **23,50** / 12,00 | 7,00 / 12,00 | 97,00 / 136,50 | 71,06% |
-| **ĐA** (BA) | 30,00 / 31,50 | 22,00 / 31,50 | 7,00 / 42,00 | **11,00** / 10,50 | **16,50** / 10,50 | 86,50 / 126,00 | 68,65% |
-| **TK** (Dev/QA) | 17,00 / 36,00 | 9,00 / 36,00 | **48,00** / 48,00 | **19,50** / 13,50 | 12,00 / 13,50 | 105,50 / 147,00 | 71,77% |
-| **Tổng nhóm** | **86,00 / 171,00** | **82,00 / 171,00** | **155,00 / 228,00** | **75,00 / 61,50** | **62,00 / 61,50** | **460,00 / 693,00** | **66,38%** |
+| **ST** (PM) | 18,50 / 27,00 | 6,00 / 27,00 | 7,00 / 36,00 | 8,00 / 10,50 | **16,00** / 10,50 | 55,50 / 111,00 | 50,00% |
+| **MA** (Tech Lead) | 14,50 / 29,25 | 27,50 / 29,25 | **50,00** / 39,00 | **13,00** / 10,50 | 10,50 / 10,50 | 115,50 / 118,50 | 97,47% |
+| **TT** (Dev/QA) | 6,00 / 29,25 | 17,50 / 29,25 | **43,00** / 39,00 | **23,50** / 10,50 | 7,00 / 10,50 | 97,00 / 118,50 | 81,86% |
+| **ĐA** (BA) | **30,00** / 27,00 | 22,00 / 27,00 | 7,00 / 36,00 | **11,00** / 10,50 | **16,50** / 10,50 | 86,50 / 111,00 | 77,93% |
+| **TK** (Dev/QA) | 17,00 / 29,25 | 9,00 / 29,25 | **48,00** / 39,00 | **19,50** / 10,50 | **12,00** / 10,50 | 105,50 / 118,50 | 89,03% |
+| **Tổng nhóm** | **86,00 / 141,75** | **82,00 / 141,75** | **155,00 / 189,00** | **75,00 / 52,50** | **62,00 / 52,50** | **460,00 / 577,50** | **79,65%** |
 
 **Nhận xét đầu vào cho bước cân bằng nguồn lực (tệp `03`):**
-- **Tổng thể 14 tuần:** Tổng nhu cầu $E = 460{,}00$ giờ (và kể cả sau dự phòng $529{,}00$ giờ) vẫn nằm trong tổng quỹ khả dụng $693{,}00$ giờ của nhóm.
-- **Điểm nghẽn trước cân bằng tại `M3` (Tuần 7–10):** `MA` ($50{,}00 / 45{,}00$ giờ = $111{,}1\%$) vượt nhẹ quỹ khả dụng, `TK` ($100{,}0\%$) chạm trần và `TT` ($95{,}6\%$) tiệm cận trần, trong khi `ST` ($14{,}6\%$) và `ĐA` ($16{,}7\%$) còn nhiều dư địa hỗ trợ chuẩn bị dữ liệu/tài liệu.
-- **Điểm nghẽn trước cân bằng tại `M4`–`M5` (Tuần 11–14):** Do lịch ôn thi/thi học kỳ làm `Available Hours` giảm còn $61{,}50$ giờ/milestone, `TT` ($195{,}8\%$ ở M4) và `TK` ($144{,}4\%$ ở M4), cũng như `ĐA` ($157{,}1\%$ ở M5) bị quá tải cục bộ nếu không kéo sớm công việc chuẩn bị dữ liệu mẫu (`1.4.1`) và khung báo cáo (`1.5.1`) sang cuối `M3` hoặc phân chia lại tải. Đây là cơ sở định lượng trực tiếp để thực hiện cân bằng tải ở tệp `03`.
+- **Tổng thể 14 tuần:** Tổng nhu cầu $E = 460{,}00$ giờ (`79,65%`) và kể cả sau dự phòng $529{,}00$ giờ (`91,60%`) vẫn nằm trong tổng quỹ khả dụng $577{,}50$ giờ của nhóm.
+- **Điểm nghẽn trước cân bằng tại `M1` & `M3`:** `ĐA` (`111,1%` ở M1) và bộ ba kỹ thuật ở `M3` (`MA: 128,2%`, `TK: 123,1%`, `TT: 110,3%`) vượt quỹ khả dụng tuần, trong khi `ST` (`19,4%`) và `ĐA` (`19,4%`) ở `M3` còn nhiều dư địa hỗ trợ.
+- **Điểm nghẽn trước cân bằng tại `M4`–`M5` (Tuần 11–14):** Do lịch ôn thi/thi học kỳ làm `Available Hours` giảm còn $52{,}50$ giờ/milestone (`4,50–6,00 h/tuần/người`), `TT` (`223,8%` ở M4), `TK` (`185,7%` ở M4) và `ĐA` (`157,1%` ở M5) bị quá tải nghiêm trọng nếu không kéo sớm công việc chuẩn bị (`1.4.1`, `1.4.2`, `1.5.1`) sang `M2`–`M3`. Đây là cơ sở định lượng trực tiếp cho tệp `03`.
 
 ---
 
@@ -166,7 +166,33 @@ Số liệu `Available Hours` đối chiếu từ Bảng 3.3 của `01_co_cau_va
 | :--- | :--- | ---: | :--- |
 | **Tổng nỗ lực cơ sở (Baseline $E$)** | Tổng cộng dồn từ 16 gói WBS Cấp 3 ($\sum E_i$) | **460,00** | Đã bao gồm 163,00 giờ công việc ẩn. |
 | **Quỹ dự phòng rủi ro (15% tổng $E$)** | $15\% \times 460{,}00$ *(nằm trong khung chuẩn $10\%\text{–}20\%$, tương ứng $\approx 4{,}52\,\sigma_{\text{dự án}}$ với $\sigma_{\text{dự án}} = 15{,}27$ giờ)* | **69,00** | Dùng ứng phó rủi ro $\sigma$ cao ở `1.3.2`, `1.3.3`, `1.3.4`, `1.4.2` và áp lực tuần thi `M4`–`M5`; tách riêng, chỉ giải ngân khi có phát sinh thực tế qua PM phê duyệt. |
-| **Tổng nỗ lực dự kiến toàn dự án** | **Tổng $E$ + Quỹ dự phòng rủi ro ($460{,}00 + 69{,}00$)** | **529,00** | Chiếm $76{,}33\%$ tổng quỹ khả dụng 14 tuần của 5 thành viên ($693{,}00$ giờ). |
+| **Tổng nỗ lực dự kiến toàn dự án** | **Tổng $E$ + Quỹ dự phòng rủi ro ($460{,}00 + 69{,}00$)** | **529,00** | Chiếm $91{,}60\%$ tổng quỹ khả dụng 14 tuần của 5 thành viên ($577{,}50$ giờ). |
+
+### 5.3. Quy đổi Nỗ lực ($E$) sang Thời lượng (`Duration`) làm đầu vào cho Task 04 (CPM/PDM)
+
+Áp dụng đúng công thức quy đổi sang lịch thực tế (không chia cảm tính cho 8 giờ/ngày):
+$$\text{Duration (tuần)} = \frac{E_{\text{gói}}}{\sum \text{Giờ khả dụng/tuần của các TV } (A/R)}, \qquad \text{Duration (ngày)} = \lceil \text{Duration (tuần)} \times 7 \rceil$$
+
+- **Công suất khả dụng/tuần theo tệp `01`:** Tuần thường (`M1`–`M3`): `ST = 9,00`, `MA = 9,75`, `TT = 9,75`, `ĐA = 9,00`, `TK = 9,75` giờ/tuần. Tuần thi (`M4`–`M5`): trung bình `5,25` giờ/tuần/người (ôn thi `6,00h`, cao điểm thi `4,50h`).
+
+| Mã WBS | Issue | Milestone | $E$ (giờ) | Thành viên thực hiện (`A`/`R`) | $\sum$ Giờ khả dụng/tuần | Duration (tuần) | Duration (ngày lịch) | Ghi chú giãn lịch / tuần thi (đầu vào Task 04) |
+| :-: | :-: | :-: | ---: | :--- | ---: | ---: | ---: | :--- |
+| `1.1.1` | `#11` | `M1` | 30,00 | ST (9,00) + ĐA (9,00) | 18,00 | 1,67 | **12** | Đã hoàn tất sớm trong đợt khởi tạo |
+| `1.1.2` | `#24` | `M1` | 33,00 | ĐA (9,00) + TK (9,75) | 18,75 | 1,76 | **13** | Chạy song song/nối tiếp sau `1.1.1` |
+| `1.1.3` | `#12` | `M1` | 23,00 | ST (9,00) + MA (9,75) + ĐA (9,00) | 27,75 | 0,83 | **6** | Phản biện chỉ số sau `1.1.2` |
+| `1.2.1` | `#13` | `M2` | 31,00 | ĐA (9,00) | 9,00 | 3,44 | **25** | 1 người `A/R`; phần lõi của ĐA (17h) ≈ 14 ngày |
+| `1.2.2` | `#15` | `M2` | 24,00 | MA (9,75) | 9,75 | 2,46 | **18** | Nếu áp dụng Pair `MA+TK` (19,50h/T) rút còn 9 ngày |
+| `1.2.3` | `#19` | `M2` | 27,00 | MA (9,75) + TT (9,75) | 19,50 | 1,38 | **10** | Thiết kế ERD (`SQLite 3`) & wireframe (`Figma`) |
+| `1.3.1` | `#16` | `M3` | 20,00 | MA (9,75) + TK (9,75) | 19,50 | 1,03 | **8** | Khởi tạo khung `React + FastAPI + SQLite 3` |
+| `1.3.2` | `#17` | `M3` | 42,00 | MA (9,75) + TT (9,75) + TK (9,75) | 29,25 | 1,44 | **11** | Gói $\sigma = 6,00$ cao nhất, cần theo dõi sát |
+| `1.3.3` | `#18` | `M3` | 35,00 | MA (9,75) + TK (9,75) | 19,50 | 1,79 | **13** | Gói $\sigma = 5,67$, chạy song song một phần với `1.3.2` |
+| `1.3.4` | `#20` | `M3` | 58,00 | TT (9,75) + MA (9,75) + TK (9,75) | 29,25 | 1,98 | **14** | Hội tụ tích hợp E2E Dashboard |
+| `1.4.1` | `#23` | `M4` *(thi)* | 30,00 | TT (5,25) + TK (5,25) | 10,50 | 2,86 | **20** | Tuần thi cao điểm (`4,50h/người`) giãn lên **24 ngày**; đã kéo sớm 25h sang M2–M3 |
+| `1.4.2` | `#21` | `M4` *(thi)* | 27,00 | TT (5,25) + MA (5,25) + TK (5,25) | 15,75 | 1,71 | **12** | Tuần thi cao điểm giãn lên **14 ngày**; đã kéo sớm 5h sang M3 |
+| `1.4.3` | `#22` | `M4` *(thi)* | 18,00 | ST (5,25) + TT (5,25) + ĐA (5,25) | 15,75 | 1,14 | **8** | Tuần thi cao điểm giãn lên **10 ngày** |
+| `1.5.1` | `#14` | `M5` *(thi)* | 28,00 | ST (5,25) + ĐA (5,25) + TK (5,25) | 15,75 | 1,78 | **13** | Tuần thi cao điểm giãn lên **15 ngày**; đã kéo sớm 17h sang M2–M3 |
+| `1.5.2` | `#9` | `M5` *(thi)* | 18,00 | ST (5,25) + MA (5,25) + ĐA (5,25) | 15,75 | 1,14 | **8** | Tuần thi cao điểm giãn lên **10 ngày** |
+| `1.5.3` | `#10` | `M5` *(thi)* | 16,00 | ST (5,25) | 5,25 | 3,05 | **22** | Gồm 10h họp 5 người; phần rà soát của riêng ST (6h) ≈ 8 ngày |
 
 ---
 

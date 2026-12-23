@@ -6,7 +6,7 @@
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
 > **Người phụ trách tệp:** Phạm Đức Anh - MSV: 2451160746  
-> **Trạng thái số liệu:** Đã được PM và 5 thành viên rà soát, thống nhất chốt làm baseline lập kế hoạch chính thức của nhóm (cập nhật `2026-12-16`); mọi điều chỉnh thực tế phát sinh sau này thực hiện qua quy trình Change Request.
+> **Trạng thái số liệu:** Đã được PM và 5 thành viên rà soát, thống nhất chốt làm baseline lập kế hoạch chính thức của nhóm (cập nhật `2026-12-23` theo chuẩn công suất `6–10 giờ/tuần/người` và quy đổi Effort → Duration của Task 04); mọi điều chỉnh thực tế phát sinh sau này thực hiện qua quy trình Change Request.
 
 ---
 
@@ -107,37 +107,37 @@ Bảng dưới đây lấy **24 giờ/tuần làm quỹ dự án tối đa trư�
 
 ### 3.2. Bảng đối soát theo tuần
 
-Mỗi ô ghi `C/E/P → rảnh trước hệ số → Available Hours`, đơn vị giờ. Minh họa phép tính `4/0/4 → 16 → 12`: `24 - 4 - 0 - 4 = 16`, rồi `16 × 0,75 = 12`. Bộ số liệu lịch học, thi và bận cá nhân dưới đây là **baseline kế hoạch đã thống nhất của nhóm** (tăng giờ ôn thi `E = 6–8h/tuần` ở tuần 11–14 của giai đoạn `M4`–`M5`).
+Mỗi ô ghi `C/E/P → rảnh trước hệ số → Available Hours`, đơn vị giờ. Minh họa phép tính `6/0/6 → 12 → 9,00`: `24 - 6 - 0 - 6 = 12`, rồi `12 × 0,75 = 9,00`. Bộ số liệu lịch học, thi và bận cá nhân dưới đây là **baseline kế hoạch đã thống nhất của nhóm**, bám sát công suất thực tế của sinh viên (`9,00–9,75 h/tuần` ở tuần bình thường thuộc ngưỡng chuẩn `6–10 h/tuần/người`; giảm còn `6,00 h/tuần` ở tuần ôn thi và `4,50 h/tuần` ở tuần thi cao điểm `M4`–`M5`).
 
 | Tuần | Milestone | ST: C/E/P → rảnh → khả dụng | MA: C/E/P → rảnh → khả dụng | TT: C/E/P → rảnh → khả dụng | ĐA: C/E/P → rảnh → khả dụng | TK: C/E/P → rảnh → khả dụng |
 |---:|---|---|---|---|---|---|
-| 1 | M1 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 2 | M1 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 3 | M1 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 4 | M2 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 5 | M2 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 6 | M2 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 7 | M3 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 8 | M3 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 9 | M3 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 10 | M3 | 4/0/4 → 16 → 12,00 | 6/0/3 → 15 → 11,25 | 4/0/5 → 15 → 11,25 | 6/0/4 → 14 → 10,50 | 4/0/4 → 16 → 12,00 |
-| 11 | M4 | 4/6/4 → 10 → 7,50 | 6/8/3 → 7 → 5,25 | 4/6/5 → 9 → 6,75 | 6/8/4 → 6 → 4,50 | 4/6/4 → 10 → 7,50 |
-| 12 | M4 | 4/8/4 → 8 → 6,00 | 6/6/3 → 9 → 6,75 | 4/8/5 → 7 → 5,25 | 6/6/4 → 8 → 6,00 | 4/8/4 → 8 → 6,00 |
-| 13 | M5 | 4/6/4 → 10 → 7,50 | 6/8/3 → 7 → 5,25 | 4/6/5 → 9 → 6,75 | 6/8/4 → 6 → 4,50 | 4/6/4 → 10 → 7,50 |
-| 14 | M5 | 4/8/4 → 8 → 6,00 | 6/6/3 → 9 → 6,75 | 4/8/5 → 7 → 5,25 | 6/6/4 → 8 → 6,00 | 4/8/4 → 8 → 6,00 |
+| 1 | M1 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 2 | M1 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 3 | M1 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 4 | M2 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 5 | M2 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 6 | M2 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 7 | M3 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 8 | M3 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 9 | M3 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 10 | M3 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 | 6/0/5 → 13 → 9,75 | 6/0/6 → 12 → 9,00 | 6/0/5 → 13 → 9,75 |
+| 11 | M4 | 6/4/6 → 8 → 6,00 | 6/5/5 → 8 → 6,00 | 6/5/5 → 8 → 6,00 | 6/4/6 → 8 → 6,00 | 6/5/5 → 8 → 6,00 |
+| 12 | M4 | 6/6/6 → 6 → 4,50 | 6/7/5 → 6 → 4,50 | 6/7/5 → 6 → 4,50 | 6/6/6 → 6 → 4,50 | 6/7/5 → 6 → 4,50 |
+| 13 | M5 | 6/4/6 → 8 → 6,00 | 6/5/5 → 8 → 6,00 | 6/5/5 → 8 → 6,00 | 6/4/6 → 8 → 6,00 | 6/5/5 → 8 → 6,00 |
+| 14 | M5 | 6/6/6 → 6 → 4,50 | 6/7/5 → 6 → 4,50 | 6/7/5 → 6 → 4,50 | 6/6/6 → 6 → 4,50 | 6/7/5 → 6 → 4,50 |
 
 ### 3.3. Tổng hợp Available Hours theo Milestone và toàn dự án
 
 | Thành viên | M1 (3 tuần) | M2 (3 tuần) | M3 (4 tuần) | M4 (2 tuần) | M5 (2 tuần) | Tổng 14 tuần |
 |---|---:|---:|---:|---:|---:|---:|
-| ST | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | **147,00** |
-| MA | 33,75 | 33,75 | 45,00 | 12,00 | 12,00 | **136,50** |
-| TT | 33,75 | 33,75 | 45,00 | 12,00 | 12,00 | **136,50** |
-| ĐA | 31,50 | 31,50 | 42,00 | 10,50 | 10,50 | **126,00** |
-| TK | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | **147,00** |
-| **Tổng nhóm** | **171,00** | **171,00** | **228,00** | **61,50** | **61,50** | **693,00** |
+| ST | 27,00 | 27,00 | 36,00 | 10,50 | 10,50 | **111,00** |
+| MA | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | **118,50** |
+| TT | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | **118,50** |
+| ĐA | 27,00 | 27,00 | 36,00 | 10,50 | 10,50 | **111,00** |
+| TK | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | **118,50** |
+| **Tổng nhóm** | **141,75** | **141,75** | **189,00** | **52,50** | **52,50** | **577,50** |
 
-Các số trong bảng là giờ-người, đã nhân Focus Factor 0,75. Tổng M1–M5 của từng thành viên bằng tổng 14 tuần; tổng nhóm là tổng 5 thành viên (`693,00` giờ). Bảng này là mẫu số chính thức dùng để tính `Utilization % = Assigned Work Hours / Available Hours × 100%` trong tài liệu cân bằng nguồn lực `03_danh_gia_va_can_bang_nguon_luc.md`.
+Các số trong bảng là giờ-người, đã nhân Focus Factor 0,75. Tổng M1–M5 của từng thành viên bằng tổng 14 tuần; tổng nhóm là tổng 5 thành viên (`577,50` giờ). Bảng này là mẫu số chính thức dùng để tính `Utilization % = Assigned Work Hours / Available Hours × 100%` trong tài liệu cân bằng nguồn lực `03_danh_gia_va_can_bang_nguon_luc.md` và làm công suất đầu vào quy đổi **Effort → Duration** sang Task 04.
 
 ---
 
@@ -185,9 +185,9 @@ Các công cụ, runtime và phiên bản trong bảng là Tech Stack chuẩn c�
 | Khoản mục | Cách tính / giả định | Giá trị kế hoạch |
 |---|---|---:|
 | Chi phí tiền mặt trực tiếp | Phần mềm mã nguồn mở, thiết bị sẵn có, DB/hosting cục bộ, không gọi API trả phí | **0 VNĐ** |
-| Nhân công quy đổi tham khảo | 693 person-hours × 50.000 VNĐ/person-hour (đơn giá giả định để so sánh, không phải chi phí thực trả) | 34.650.000 VNĐ |
-| Dự phòng kế hoạch | 15% × 34.650.000 VNĐ; khoản dự phòng kinh tế quy đổi, không phải ngân sách tiền mặt được duyệt | 5.197.500 VNĐ |
-| Tổng giá trị kinh tế tham khảo | Nhân công quy đổi + dự phòng; không gồm khoản chi tiền mặt | 39.847.500 VNĐ |
+| Nhân công quy đổi tham khảo | 577,50 person-hours × 50.000 VNĐ/person-hour (đơn giá giả định để so sánh, không phải chi phí thực trả) | 28.875.000 VNĐ |
+| Dự phòng kế hoạch | 15% × 28.875.000 VNĐ; khoản dự phòng kinh tế quy đổi, không phải ngân sách tiền mặt được duyệt | 4.331.250 VNĐ |
+| Tổng giá trị kinh tế tham khảo | Nhân công quy đổi + dự phòng; không gồm khoản chi tiền mặt | 33.206.250 VNĐ |
 | Ngân sách tiền mặt được đề xuất | Chi trực tiếp 0 VNĐ; nếu phát sinh dịch vụ trả phí phải xin duyệt và cập nhật kế hoạch | **0 VNĐ** |
 
 Không cộng giá trị nhân công quy đổi và dự phòng phi tiền mặt vào chi phí tiền mặt của đề tài. Mọi dịch vụ trả phí (API/hosting) cần được nhóm thống nhất trước; phương án mặc định là không phát sinh chi phí.
@@ -198,15 +198,15 @@ Không cộng giá trị nhân công quy đổi và dự phòng phi tiền mặt
 
 | Mục tự kiểm | Kết quả / việc cần làm |
 |---|---|
-| Phép tính Available Hours | Đã kiểm tra theo công thức `24 - C - E - P`, sau đó nhân `0,75`; bảng tổng từng milestone và toàn dự án cộng khớp 14 tuần. Tổng nhóm 693,00 person-hours. |
+| Phép tính Available Hours | Đã kiểm tra theo công thức `24 - C - E - P`, sau đó nhân `0,75`; công suất tuần bình thường `9,00–9,75 h/tuần` nằm đúng dải `6–10 h/tuần/người`, tuần thi giảm còn `4,50–6,00 h/tuần`. Tổng nhóm 577,50 person-hours. |
 | Focus Factor | Mọi thành viên dùng 0,75, nằm trong dải bắt buộc 0,70–0,80; không dùng 1,00. |
 | Cấu trúc milestone | M1: 3 tuần; M2: 3 tuần; M3: 4 tuần; M4: 2 tuần; M5: 2 tuần; tổng 14 tuần, khớp cây WBS 1.1–1.5. |
 | Phạm vi | Không đưa LMS hoàn chỉnh, tự động chấm điểm thay giảng viên, tự huấn luyện LLM, ứng dụng mobile/plugin IDE, hay triển khai production toàn trường vào danh mục công việc. Tích hợp Google Gemini API (`gemini-2.5-flash`, Free Tier); Replay Log JSON với `AI_MODE=replay` là mặc định. |
 | Chi phí | Baseline tiền mặt 0 VNĐ; không sử dụng dịch vụ Cloud/VPS hay API trả phí. Nhân công quy đổi và dự phòng được tách riêng, ghi rõ là giá trị giả định phi tiền mặt. |
 | Thiết bị | Đã đối soát 05 máy cá nhân của ST, MA, TT, ĐA, TK trong Bảng 4.1 đạt ngưỡng tối thiểu (`≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`). |
-| Lịch học, thi và bận cá nhân | Bộ số liệu `C/E/P` cho 14 tuần (đặc biệt tuần 11–14) đã được chốt làm baseline chính thức (`693,00` giờ khả dụng) để tính `Utilization %` ở tệp `03`. |
+| Lịch học, thi và bận cá nhân | Bộ số liệu `C/E/P` cho 14 tuần (đặc biệt tuần 11–14) đã được chốt làm baseline chính thức (`577,50` giờ khả dụng) để tính `Utilization %` ở tệp `03` và quy đổi Duration ở Task 04. |
 | Skill Matrix | Bảng 7 kỹ năng × 5 thành viên đã được thống nhất theo vai trò; các khoảng trống kỹ năng đã có biện pháp Pair Work/review chéo trong tệp `03`. |
 | Dataset/API/cloud | Mục tiêu 25 phiên tổng hợp, 5 tài khoản giả lập, dưới 0,1 GB; Replay Log JSON và `AI_MODE=replay` là mặc định, không cần token API để nghiệm thu. Gemini API `gemini-2.5-flash` dùng Free Tier; không sử dụng Colab/Kaggle và không thuê Cloud/VPS. |
 | Tiêu chí C04, C08, C09, C11, C12 | Đã rà soát đầy đủ số học, RBS 1–4, Focus Factor, C/E/P, Skill Matrix và cấu hình thiết bị theo `04_checklist_kiem_tra_uoc_luong.md`. |
 
-**Kết luận tự kiểm:** Baseline nguồn lực trong tệp nhất quán về số học (`693,00` giờ khả dụng), phù hợp phạm vi Task 01, chi phí tiền mặt `0 VNĐ` và đã đồng bộ hoàn chỉnh sang các tệp `02`, `03`, `04`, `05` cũng như GitHub Project `#13`.
+**Kết luận tự kiểm:** Baseline nguồn lực trong tệp nhất quán về số học (`577,50` giờ khả dụng, công suất `9,00–9,75 h/tuần` tuần thường và `4,50–6,00 h/tuần` tuần thi), phù hợp phạm vi Task 01, chi phí tiền mặt `0 VNĐ` và đã đồng bộ hoàn chỉnh sang các tệp `02`, `03`, `04`, `05` cũng như làm đầu vào trực tiếp cho Task 04.

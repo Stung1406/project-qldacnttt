@@ -6,7 +6,7 @@
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 > **Người phụ trách tệp:** Nguyễn Trung Kiên - 2451160800 
-> **Trạng thái:** Phương án cân bằng và baseline khả dụng (`693,00` giờ) đã được PM và 5 thành viên thống nhất chốt; lịch 14 tuần (`2026-12-21` → `2027-03-28`) và các Issue `#9`–`#24` đã đồng bộ trực tiếp lên GitHub Project #13.
+> **Trạng thái:** Phương án cân bằng và baseline khả dụng (`577,50` giờ, công suất `9,00–9,75 h/tuần` tuần thường và `4,50–6,00 h/tuần` tuần thi) đã được PM và 5 thành viên thống nhất chốt; lịch 14 tuần (`2026-12-21` → `2027-03-28`) và các Issue `#9`–`#24` đã đồng bộ trực tiếp lên GitHub Project #13.
 
 ---
 
@@ -18,7 +18,7 @@ Phân tích này đối chiếu danh sách nhóm, tổng quan, phạm vi, WBS, R
 
 - Mã Issue `#9`–`#24` là số Issue thật trên kho `Stung1406/project-qldacnttt` khớp 1-1 với 16 gói WBS trong `02-github-projects/02_bang_anh_xa_wbs_issues.md`.
 - Lịch 14 tuần tuyệt đối đã được đồng bộ trên Project #13 từ `2026-12-21` đến `2027-03-28` (`M1` tuần 1–3 đến `2027-01-10`; `M2` tuần 4–6 đến `2027-01-31`; `M3` tuần 7–10 đến `2027-02-28`; `M4` tuần 11–12 đến `2027-03-14`; `M5` tuần 13–14 đến `2027-03-28`, riêng `1.1.1`/`#11` hoàn tất sớm `2026-12-07`–`2026-12-11`).
-- Số giờ lịch `C/E/P` (`693,00` giờ khả dụng) và Skill Matrix trong tệp `01` đã được PM và 5 thành viên rà soát chốt làm baseline lập kế hoạch chính thức; mọi điều chỉnh thực tế phát sinh sau này áp dụng qua quy trình Change Request.
+- Số giờ lịch `C/E/P` (`577,50` giờ khả dụng, bám chuẩn `6–10 h/tuần/người` ở tuần thường và `4,50–6,00 h/tuần` ở tuần thi) và Skill Matrix trong tệp `01` đã được PM và 5 thành viên rà soát chốt làm baseline lập kế hoạch chính thức; mọi điều chỉnh thực tế phát sinh sau này áp dụng qua quy trình Change Request.
 - Danh sách thành viên: ST = Nguyễn Sơn Tùng; MA = Nguyễn Thị Minh Anh; TT = Nguyễn Thanh Thúy; ĐA = Phạm Đức Anh; TK = Nguyễn Trung Kiên.
 
 ### 1.2. Công thức và phân loại
@@ -48,12 +48,12 @@ Tỷ lệ trong các bảng được tính từ số giờ chưa làm tròn và 
 
 | Thành viên | M1 | M2 | M3 | M4 | M5 | Toàn dự án |
 |---|---:|---:|---:|---:|---:|---:|
-| ST | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | **147,00** |
-| MA | 33,75 | 33,75 | 45,00 | 12,00 | 12,00 | **136,50** |
-| TT | 33,75 | 33,75 | 45,00 | 12,00 | 12,00 | **136,50** |
-| ĐA | 31,50 | 31,50 | 42,00 | 10,50 | 10,50 | **126,00** |
-| TK | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | **147,00** |
-| **Tổng khả dụng** | **171,00** | **171,00** | **228,00** | **61,50** | **61,50** | **693,00** |
+| ST | 27,00 | 27,00 | 36,00 | 10,50 | 10,50 | **111,00** |
+| MA | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | **118,50** |
+| TT | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | **118,50** |
+| ĐA | 27,00 | 27,00 | 36,00 | 10,50 | 10,50 | **111,00** |
+| TK | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | **118,50** |
+| **Tổng khả dụng** | **141,75** | **141,75** | **189,00** | **52,50** | **52,50** | **577,50** |
 
 ### 2.2. Utilization trước cân bằng
 
@@ -61,14 +61,14 @@ Mỗi ô ghi `Demand / Available Hours = Utilization (phân loại)`.
 
 | Thành viên | M1 | M2 | M3 | M4 | M5 | Toàn dự án |
 |---|---|---|---|---|---|---|
-| **ST** | 18,50 / 36 = **51,39%** (Dư tải) | 6,00 / 36 = **16,67%** (Dư tải) | 7,00 / 48 = **14,58%** (Dư tải) | 8,00 / 13,5 = **59,26%** (Dư tải) | 16,00 / 13,5 = **118,52%** (**Quá tải**) | 55,50 / 147 = **37,76%** (Dư tải) |
-| **MA** | 14,50 / 33,75 = **42,96%** (Dư tải) | 27,50 / 33,75 = **81,48%** (Tối ưu) | 50,00 / 45 = **111,11%** (**Quá tải**) | 13,00 / 12 = **108,33%** (**Quá tải**) | 10,50 / 12 = **87,50%** (Cận biên) | 115,50 / 136,5 = **84,62%** (Tối ưu) |
-| **TT** | 6,00 / 33,75 = **17,78%** (Dư tải) | 17,50 / 33,75 = **51,85%** (Dư tải) | 43,00 / 45 = **95,56%** (Cận biên) | 23,50 / 12 = **195,83%** (**Quá tải**) | 7,00 / 12 = **58,33%** (Dư tải) | 97,00 / 136,5 = **71,06%** (Tối ưu) |
-| **ĐA** | 30,00 / 31,5 = **95,24%** (Cận biên) | 22,00 / 31,5 = **69,84%** (Tối ưu) | 7,00 / 42 = **16,67%** (Dư tải) | 11,00 / 10,5 = **104,76%** (**Quá tải**) | 16,50 / 10,5 = **157,14%** (**Quá tải**) | 86,50 / 126 = **68,65%** (Tối ưu) |
-| **TK** | 17,00 / 36 = **47,22%** (Dư tải) | 9,00 / 36 = **25,00%** (Dư tải) | 48,00 / 48 = **100,00%** (Cận biên) | 19,50 / 13,5 = **144,44%** (**Quá tải**) | 12,00 / 13,5 = **88,89%** (Cận biên) | 105,50 / 147 = **71,77%** (Tối ưu) |
-| **Tổng nhóm** | 86 / 171 = **50,29%** | 82 / 171 = **47,95%** | 155 / 228 = **67,98%** | 75 / 61,5 = **121,95%** | 62 / 61,5 = **100,81%** | 460 / 693 = **66,38%** |
+| **ST** | 18,50 / 27 = **68,52%** (Tối ưu) | 6,00 / 27 = **22,22%** (Dư tải) | 7,00 / 36 = **19,44%** (Dư tải) | 8,00 / 10,5 = **76,19%** (Tối ưu) | 16,00 / 10,5 = **152,38%** (**Quá tải**) | 55,50 / 111 = **50,00%** (Dư tải) |
+| **MA** | 14,50 / 29,25 = **49,57%** (Dư tải) | 27,50 / 29,25 = **94,02%** (Cận biên) | 50,00 / 39 = **128,21%** (**Quá tải**) | 13,00 / 10,5 = **123,81%** (**Quá tải**) | 10,50 / 10,5 = **100,00%** (Cận biên) | 115,50 / 118,5 = **97,47%** (Cận biên) |
+| **TT** | 6,00 / 29,25 = **20,51%** (Dư tải) | 17,50 / 29,25 = **59,83%** (Tối ưu) | 43,00 / 39 = **110,26%** (**Quá tải**) | 23,50 / 10,5 = **223,81%** (**Quá tải**) | 7,00 / 10,5 = **66,67%** (Tối ưu) | 97,00 / 118,5 = **81,86%** (Tối ưu) |
+| **ĐA** | 30,00 / 27 = **111,11%** (**Quá tải**) | 22,00 / 27 = **81,48%** (Tối ưu) | 7,00 / 36 = **19,44%** (Dư tải) | 11,00 / 10,5 = **104,76%** (**Quá tải**) | 16,50 / 10,5 = **157,14%** (**Quá tải**) | 86,50 / 111 = **77,93%** (Tối ưu) |
+| **TK** | 17,00 / 29,25 = **58,12%** (Dư tải) | 9,00 / 29,25 = **30,77%** (Dư tải) | 48,00 / 39 = **123,08%** (**Quá tải**) | 19,50 / 10,5 = **185,71%** (**Quá tải**) | 12,00 / 10,5 = **114,29%** (**Quá tải**) | 105,50 / 118,5 = **89,03%** (Cận biên) |
+| **Tổng nhóm** | 86 / 141,75 = **60,67%** | 82 / 141,75 = **57,85%** | 155 / 189 = **82,01%** | 75 / 52,5 = **142,86%** | 62 / 52,5 = **118,10%** | 460 / 577,5 = **79,65%** |
 
-**Điểm nghẽn cần xử lý:** quá tải ở M3 của MA; M4 của MA, TT, ĐA, TK; M5 của ST và ĐA. M3 của TT (95,56%) và M5 của MA/TK (87,50%/88,89%) cận biên; TK cũng chạm đúng 100% tại M3. Các tỷ lệ tổng dự án che khuất quá tải theo giai đoạn, do đó không thể dùng tỷ lệ tổng của riêng MA/TT/ĐA/TK để kết luận không cần cân bằng.
+**Điểm nghẽn cần xử lý:** quá tải ở M1 của ĐA; M3 của MA, TT, TK; M4 của MA, TT, ĐA, TK; M5 của ST, ĐA, TK. Do công suất thực tế sinh viên ở tuần bình thường chỉ `9,00–9,75 h/tuần` và giảm xuống `4,50–6,00 h/tuần` ở tuần thi, tổng tải nhóm M4 (`142,86%`) và M5 (`118,10%`) vượt ngưỡng nghiêm trọng, bắt buộc phải thực hiện Resource Leveling/Smoothing và giãn thời lượng hợp lý.
 
 ---
 
@@ -142,42 +142,41 @@ Skill Matrix trong tệp `01` là bộ chỉ số năng lực đã thống nhấ
 
 ### 5.1. Phương án điều chỉnh tiến độ
 
-Không đổi tổng E của bất kỳ gói WBS nào. Chỉ đưa phần việc chuẩn bị có thể làm độc lập sớm hơn vào M3; đầu ra nghiệm thu cuối vẫn ở milestone ban đầu:
+Không đổi tổng E của bất kỳ gói WBS nào. Đưa phần việc chuẩn bị độc lập lên sớm hơn vào cuối M2 (tuần 6) và M3 (tuần 9–10); đầu ra nghiệm thu cuối vẫn ở milestone ban đầu:
 
-1. `1.4.1` — đưa **25/30 giờ** tạo cấu trúc dữ liệu, kịch bản, generator, dữ liệu tổng hợp và bộ nhãn sơ bộ sang tuần 9–10; giữ 5 giờ kiểm tra cuối và chốt dataset ở tuần 11 (M4).
+1. `1.4.1` — đưa **8/30 giờ** thiết kế kịch bản 3 nhóm hành vi sang cuối M2 (tuần 6) và **17/30 giờ** sinh dữ liệu tổng hợp + bộ nhãn sơ bộ sang tuần 9–10 (M3); giữ 5 giờ kiểm tra cuối và chốt dataset ở tuần 11 (M4).
 2. `1.4.2` — đưa **5/27 giờ** thiết kế test case, chuẩn bị môi trường và checklist hồi quy sang tuần 10 (M3); giữ 22 giờ chạy test, sửa lỗi và xác nhận kết quả ở tuần 11–12 (M4).
-3. `1.5.1` — đưa **17/28 giờ** lập dàn ý, khung báo cáo, mô tả phương pháp và khung bảng/biểu sang tuần 9–10 (M3); giữ 11 giờ hoàn tất số liệu, biên tập và kết xuất ở tuần 13–14 (M5).
+3. `1.5.1` — đưa **12/28 giờ** lập dàn ý, khung báo cáo và viết trước Chương 1–2 (sau khi xong `1.1.2`, `1.2.1`) sang cuối M2 (tuần 6), **5/28 giờ** viết Chương 3 sang tuần 9–10 (M3); giữ 11 giờ hoàn tất số liệu thực nghiệm, biên tập và xuất PDF ở tuần 13–14 (M5).
 
-Đây là Resource Leveling cho phần chuẩn bị không cần chờ nghiệm thu cuối; không chuyển kết quả thực nghiệm chưa có sang báo cáo cuối. Do chưa có lịch đường găng chi tiết, ST cần xác nhận các phần này không làm chậm phụ thuộc kiến trúc, code, dữ liệu và nghiệm thu.
+Đây là Resource Leveling cho phần chuẩn bị không cần chờ nghiệm thu cuối; không chuyển kết quả thực nghiệm chưa có sang báo cáo cuối.
 
 | Milestone | Demand trước | Điều chuyển | Demand sau | Available toàn nhóm | Utilization nhóm sau |
 |---|---:|---:|---:|---:|---:|
-| M1 | 86,00 | 0,00 | **86,00** | 171,00 | 50,29% |
-| M2 | 82,00 | 0,00 | **82,00** | 171,00 | 47,95% |
-| M3 | 155,00 | +25,00 (`1.4.1`) + 5,00 (`1.4.2`) + 17,00 (`1.5.1`) | **202,00** | 228,00 | 88,60% |
-| M4 | 75,00 | −25,00 (`1.4.1`) − 5,00 (`1.4.2`) | **45,00** | 61,50 | 73,17% |
-| M5 | 62,00 | −17,00 (`1.5.1`) | **45,00** | 61,50 | 73,17% |
-| **Tổng** | **460,00** | **0,00** | **460,00** | **693,00** | **66,38%** |
+| M1 | 86,00 | 0,00 | **86,00** | 141,75 | 60,67% |
+| M2 | 82,00 | +8,00 (`1.4.1`) + 12,00 (`1.5.1`) | **102,00** | 141,75 | 71,96% |
+| M3 | 155,00 | +17,00 (`1.4.1`) + 5,00 (`1.4.2`) + 5,00 (`1.5.1`) | **182,00** | 189,00 | 96,30% |
+| M4 | 75,00 | −25,00 (`1.4.1`) − 5,00 (`1.4.2`) | **45,00** | 52,50 | 85,71% |
+| M5 | 62,00 | −17,00 (`1.5.1`) | **45,00** | 52,50 | 85,71% |
+| **Tổng** | **460,00** | **0,00** | **460,00** | **577,50** | **79,65%** |
 
 ### 5.2. Resource Smoothing — phân bổ Demand mục tiêu theo thành viên
 
-Điều chuyển công việc tài liệu, chuẩn bị dữ liệu/test, rà soát chỉ số và UI/test theo năng lực trong Skill Matrix. MA vẫn dẫn dắt quyết định kiến trúc và code lõi; TK/TT nhận cặp thực hiện và kiểm thử; ST/ĐA nhận thêm việc nghiên cứu, định nghĩa chỉ số, tài liệu và rà soát thay vì bị giao code ngoài kỹ năng. Các số sau là **mục tiêu phân bổ Demand**, cần cập nhật đồng bộ phân rã người/giờ của các Issue và RACI.
+Điều chuyển công việc tài liệu, chuẩn bị dữ liệu/test, rà soát chỉ số và UI/test theo năng lực trong Skill Matrix. MA vẫn dẫn dắt quyết định kiến trúc và code lõi; TK/TT nhận cặp thực hiện và kiểm thử; ST/ĐA nhận thêm việc nghiên cứu, định nghĩa chỉ số, tài liệu và rà soát thay vì bị giao code ngoài kỹ năng.
 
 | Thành viên | M1 Demand / Avail / Utilization sau | M2 Demand / Avail / Utilization sau | M3 Demand / Avail / Utilization sau | M4 Demand / Avail / Utilization sau | M5 Demand / Avail / Utilization sau | Tổng Demand / Avail / Utilization sau |
 |---|---|---|---|---|---|---|
-| **ST** | 20 / 36 = **55,56%** (Dư tải) | 14 / 36 = **38,89%** (Dư tải) | 42 / 48 = **87,50%** (Cận biên) | 8 / 13,5 = **59,26%** (Dư tải) | 9 / 13,5 = **66,67%** (Tối ưu) | **93 / 147 = 63,27%** (Tối ưu) |
-| **MA** | 15 / 33,75 = **44,44%** (Dư tải) | 18 / 33,75 = **53,33%** (Dư tải) | 44 / 45 = **97,78%** (Cận biên) | 8 / 12 = **66,67%** (Tối ưu) | 9 / 12 = **75,00%** (Tối ưu) | **94 / 136,5 = 68,86%** (Tối ưu) |
-| **TT** | 12 / 33,75 = **35,56%** (Dư tải) | 18 / 33,75 = **53,33%** (Dư tải) | 45 / 45 = **100,00%** (Cận biên) | 10 / 12 = **83,33%** (Tối ưu) | 9 / 12 = **75,00%** (Tối ưu) | **94 / 136,5 = 68,86%** (Tối ưu) |
-| **ĐA** | 23 / 31,5 = **73,02%** (Tối ưu) | 18 / 31,5 = **57,14%** (Dư tải) | 27 / 42 = **64,29%** (Tối ưu) | 9 / 10,5 = **85,71%** (Cận biên) | 9 / 10,5 = **85,71%** (Cận biên) | **86 / 126 = 68,25%** (Tối ưu) |
-| **TK** | 16 / 36 = **44,44%** (Dư tải) | 14 / 36 = **38,89%** (Dư tải) | 44 / 48 = **91,67%** (Cận biên) | 10 / 13,5 = **74,07%** (Tối ưu) | 9 / 13,5 = **66,67%** (Tối ưu) | **93 / 147 = 63,27%** (Tối ưu) |
-| **Tổng** | **86 / 171 = 50,29%** | **82 / 171 = 47,95%** | **202 / 228 = 88,60%** | **45 / 61,5 = 73,17%** | **45 / 61,5 = 73,17%** | **460 / 693 = 66,38%** |
+| **ST** | 18 / 27 = **66,67%** (Tối ưu) | 20 / 27 = **74,07%** (Tối ưu) | 35 / 36 = **97,22%** (Cận biên) | 8 / 10,5 = **76,19%** (Tối ưu) | 9 / 10,5 = **85,71%** (Cận biên) | **90 / 111 = 81,08%** (Tối ưu) |
+| **MA** | 16 / 29,25 = **54,70%** (Dư tải) | 22 / 29,25 = **75,21%** (Tối ưu) | 38 / 39 = **97,44%** (Cận biên) | 9 / 10,5 = **85,71%** (Cận biên) | 9 / 10,5 = **85,71%** (Cận biên) | **94 / 118,5 = 79,32%** (Tối ưu) |
+| **TT** | 14 / 29,25 = **47,86%** (Dư tải) | 20 / 29,25 = **68,38%** (Tối ưu) | 38 / 39 = **97,44%** (Cận biên) | 10 / 10,5 = **95,24%** (Cận biên) | 9 / 10,5 = **85,71%** (Cận biên) | **91 / 118,5 = 76,79%** (Tối ưu) |
+| **ĐA** | 22 / 27 = **81,48%** (Tối ưu) | 20 / 27 = **74,07%** (Tối ưu) | 33 / 36 = **91,67%** (Cận biên) | 8 / 10,5 = **76,19%** (Tối ưu) | 9 / 10,5 = **85,71%** (Cận biên) | **92 / 111 = 82,88%** (Tối ưu) |
+| **TK** | 16 / 29,25 = **54,70%** (Dư tải) | 20 / 29,25 = **68,38%** (Tối ưu) | 38 / 39 = **97,44%** (Cận biên) | 10 / 10,5 = **95,24%** (Cận biên) | 9 / 10,5 = **85,71%** (Cận biên) | **93 / 118,5 = 78,48%** (Tối ưu) |
+| **Tổng** | **86 / 141,75 = 60,67%** | **102 / 141,75 = 71,96%** | **182 / 189 = 96,30%** | **45 / 52,5 = 85,71%** | **45 / 52,5 = 85,71%** | **460 / 577,5 = 79,65%** |
 
 **Kết quả kiểm tra bắt buộc sau cân bằng:**
 
-- Không thành viên nào vượt 100% ở bất kỳ milestone nào hay toàn dự án. Điểm cao nhất là TT tại M3 đúng **100,00%**; MA tại M3 là **97,78%**.
-- Utilization toàn dự án của cả 5 người nằm trong **63,27%–68,86%**, đều thuộc vùng 60%–85%.
-- Chênh lệch toàn dự án: chênh lệch từ các tỷ lệ chưa làm tròn là **5,60 điểm phần trăm** (max 68,86%, min 63,27%), nhỏ hơn giới hạn **20 điểm phần trăm**. Sai khác 0,01 khi trừ hai ô đã làm tròn là do làm tròn độc lập.
-- M1/M2 còn các tỷ lệ dưới 60% do tải công việc ở các milestone này thấp hơn khả dụng; không thể nâng các tỷ lệ đó bằng cách tạo thêm giờ hoặc loại bỏ công việc cốt lõi. Cân bằng ưu tiên tổng tải và loại bỏ quá tải M3–M5.
+- Không thành viên nào vượt 100% ở bất kỳ milestone nào hay toàn dự án. Điểm cao nhất theo milestone là **97,44%** (`MA`, `TT`, `TK` tại `M3`).
+- Utilization toàn dự án của cả 5 người nằm trong **76,79%–82,88%**, đều thuộc vùng tối ưu `60%–85%`.
+- Chênh lệch toàn dự án: **6,09 điểm phần trăm** (max `82,88%`, min `76,79%`), nhỏ hơn nhiều so với giới hạn **20 điểm phần trăm**.
 
 ### 5.3. Bảng cập nhật đồng bộ GitHub Projects
 
@@ -204,12 +203,12 @@ Các Issue còn lại (`#11`, `#12`, `#13`, `#19`, `#16`, `#22`, `#10`) giữ ng
 | Kiểm tra | Kết quả |
 |---|---|
 | Tổng E trước điều chỉnh | M1 86 + M2 82 + M3 155 + M4 75 + M5 62 = **460 giờ**. |
-| Tổng E sau điều chỉnh lịch | M1 86 + M2 82 + M3 202 + M4 45 + M5 45 = **460 giờ**. |
-| Điều chuyển giờ | `+47` giờ vào M3 (`25 + 5 + 17`); `−30` giờ khỏi M4; `−17` giờ khỏi M5; tổng thay đổi bằng **0 giờ**. |
-| Tổng Demand sau theo thành viên | ST 93 + MA 94 + TT 94 + ĐA 86 + TK 93 = **460 giờ**. |
+| Tổng E sau điều chỉnh lịch | M1 86 + M2 102 + M3 182 + M4 45 + M5 45 = **460 giờ**. |
+| Điều chuyển giờ | `+20` giờ vào M2 (`8 + 12`); `+27` giờ vào M3 (`17 + 5 + 5`); `−30` giờ khỏi M4; `−17` giờ khỏi M5; tổng thay đổi bằng **0 giờ**. |
+| Tổng Demand sau theo thành viên | ST 90 + MA 94 + TT 91 + ĐA 92 + TK 93 = **460 giờ**. |
 | So sánh baseline theo thành viên | Trước: 55,5 + 115,5 + 97 + 86,5 + 105,5 = **460 giờ**. Sau: **460 giờ**; không xóa giờ cốt lõi. |
-| Available Hours | Tổng nhóm vẫn **693 giờ**, phân bố M1–M5 lần lượt 171, 171, 228, 61,5, 61,5 giờ; không thay đổi mẫu số. |
-| Độ lệch Utilization toàn dự án sau | **5,60 điểm phần trăm** theo tỷ lệ chưa làm tròn; `≤ 20`. |
-| Giới hạn quá tải sau | Cao nhất theo milestone là **100,00%**; không có tỷ lệ **> 100%**. |
+| Available Hours | Tổng nhóm **577,50 giờ**, phân bố M1–M5 lần lượt 141,75, 141,75, 189,00, 52,50, 52,50 giờ (bám chuẩn 6–10 h/tuần tuần thường & 4,50–6,00 h/tuần tuần thi). |
+| Độ lệch Utilization toàn dự án sau | **6,09 điểm phần trăm** (`82,88% − 76,79%`); `≤ 20`. |
+| Giới hạn quá tải sau | Cao nhất theo milestone là **97,44%**; không có tỷ lệ **> 100%**. |
 
-**Kết luận:** Phương án đề xuất xử lý dứt điểm các điểm quá tải M3–M5 bằng điều chuyển thời điểm chuẩn bị và Resource Smoothing có kiểm soát. Tổng effort sản phẩm vẫn là `460` giờ; dự phòng `69` giờ trong tệp PERT được theo dõi riêng, không phân bổ thành Demand thường xuyên và không dùng để che quá tải baseline. Baseline khả dụng (`693,00` giờ), cấu hình phần cứng và lịch `2026-12-21` → `2027-03-28` đã được đồng bộ hoàn chỉnh lên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) (`02-github-projects/`).
+**Kết luận:** Phương án đề xuất xử lý dứt điểm các điểm quá tải M1 & M3–M5 bằng điều chuyển thời điểm chuẩn bị và Resource Smoothing có kiểm soát. Tổng effort sản phẩm vẫn là `460` giờ; dự phòng `69` giờ trong tệp PERT được theo dõi riêng. Baseline khả dụng (`577,50` giờ) và bảng quy đổi Effort → Duration (`02` Mục 5.3) đã sẵn sàng làm đầu vào trực tiếp cho lập lịch CPM/PDM của Task 04.
