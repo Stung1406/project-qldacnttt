@@ -75,7 +75,7 @@ Available Hours dưới đây là số liệu từ baseline kế hoạch đã ch
 | TK | 16 | 14 | 44 | 10 | 9 | 93 | 63,27% |
 | **Toàn nhóm** | **86** | **82** | **202** | **45** | **45** | **460** | **66,38%** |
 
-Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Mốc khởi động sớm cho `#23` (`2026-12-21`), `#21` (`2027-01-03`) và `#14` (`2026-12-21`) đã được đồng bộ trực tiếp lên GitHub Project #13; nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
+Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Mốc khởi động sớm cho `#23` (`2026-12-22`), `#21` (`2027-01-03`) và `#14` (`2027-01-13`, đúng Duration 13 ngày) đã được đồng bộ tuần tự trên GitHub Project #13; nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
 
 ## 5. Phương án san tải (Leveling / Smoothing)
 
