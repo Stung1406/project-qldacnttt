@@ -75,7 +75,7 @@ Available Hours dưới đây là số liệu từ baseline kế hoạch đã ch
 | TK | 16 | 14 | 44 | 10 | 9 | 93 | 63,27% |
 | **Toàn nhóm** | **86** | **82** | **202** | **45** | **45** | **460** | **66,38%** |
 
-Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Mốc khởi động sớm cho `#23` (`2026-12-22`), `#21` (`2027-01-03`) và `#14` (`2027-01-13`, đúng Duration 13 ngày) đã được đồng bộ tuần tự trên GitHub Project #13; nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
+Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Trên biểu đồ Roadmap của GitHub Project #13, 16 gói WBS được bố trí nối tiếp bậc thang (Finish-to-Start, không chồng lấn) trong đúng 3 tháng `2026-11-02` → `2027-01-31` (`#23`: `2027-01-05`→`2027-01-10`, `#21`: `2027-01-11`→`2027-01-15`, `#14`: `2027-01-20`→`2027-01-24`); nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
 
 ## 5. Phương án san tải (Leveling / Smoothing)
 
