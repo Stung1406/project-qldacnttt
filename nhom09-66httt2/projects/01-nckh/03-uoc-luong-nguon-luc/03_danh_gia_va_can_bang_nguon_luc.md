@@ -6,7 +6,7 @@
 > **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT), lớp 66HTTT2
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 > **Người phụ trách tệp:** Nguyễn Trung Kiên - 2451160800 
-> **Trạng thái:** Phương án cân bằng và baseline khả dụng (`577,50` giờ, công suất `9,00–9,75 h/tuần` tuần thường và `4,50–6,00 h/tuần` tuần thi) đã được PM và 5 thành viên thống nhất chốt; lịch 14 tuần (`2026-12-21` → `2027-03-28`) và các Issue `#9`–`#24` đã đồng bộ trực tiếp lên GitHub Project #13.
+> **Trạng thái:** Phương án cân bằng và baseline khả dụng (`577,50` giờ, công suất `9,00–9,75 h/tuần` tuần thường và `4,50–6,00 h/tuần` tuần thi) đã được PM và 5 thành viên thống nhất chốt; lịch 3 tháng (`2026-11-02` → `2027-01-31`, 13 tuần) và các Issue `#9`–`#24` đã đồng bộ trực tiếp lên GitHub Project #13.
 
 ---
 
@@ -17,7 +17,7 @@
 Phân tích này đối chiếu danh sách nhóm, tổng quan, phạm vi, WBS, RACI, bảng năng lực/khả dụng, bảng PERT, dự toán hạ tầng/chi phí và hồ sơ `02-github-projects/` ([GitHub Project #13](https://github.com/users/Stung1406/projects/13)):
 
 - Mã Issue `#9`–`#24` là số Issue thật trên kho `Stung1406/project-qldacnttt` khớp 1-1 với 16 gói WBS trong `02-github-projects/02_bang_anh_xa_wbs_issues.md`.
-- Lịch 14 tuần tuyệt đối đã được đồng bộ trên Project #13 từ `2026-12-21` đến `2027-03-28` (`M1` tuần 1–3 đến `2027-01-10`; `M2` tuần 4–6 đến `2027-01-31`; `M3` tuần 7–10 đến `2027-02-28`; `M4` tuần 11–12 đến `2027-03-14`; `M5` tuần 13–14 đến `2027-03-28`, riêng `1.1.1`/`#11` hoàn tất sớm `2026-12-07`–`2026-12-11`).
+- Lịch 3 tháng (13 tuần / 91 ngày) đã được đồng bộ trên Project #13 từ `2026-11-02` đến `2027-01-31` (`M1` đến `2026-11-15`; `M2` đến `2026-12-06`; `M3` đến `2027-01-03`; `M4` đến `2027-01-17`; `M5` đến `2027-01-31`).
 - Số giờ lịch `C/E/P` (`577,50` giờ khả dụng, bám chuẩn `6–10 h/tuần/người` ở tuần thường và `4,50–6,00 h/tuần` ở tuần thi) và Skill Matrix trong tệp `01` đã được PM và 5 thành viên rà soát chốt làm baseline lập kế hoạch chính thức; mọi điều chỉnh thực tế phát sinh sau này áp dụng qua quy trình Change Request.
 - Danh sách thành viên: ST = Nguyễn Sơn Tùng; MA = Nguyễn Thị Minh Anh; TT = Nguyễn Thanh Thúy; ĐA = Phạm Đức Anh; TK = Nguyễn Trung Kiên.
 
@@ -180,21 +180,21 @@ Không đổi tổng E của bất kỳ gói WBS nào. Đưa phần việc chu�
 
 ### 5.3. Bảng cập nhật đồng bộ GitHub Projects
 
-Các mã `#9`–`#24` khớp 1-1 với Issue thật trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) và `02-github-projects/02_bang_anh_xa_wbs_issues.md`. **Estimate E của mọi WBS được giữ nguyên** (`460,00` giờ); điều chỉnh lịch trên Project #13 (khung 14 tuần `2026-12-21` → `2027-03-28`, riêng `1.1.1`/`#11` xong sớm) tách thời điểm khởi động phần chuẩn bị lên sớm hơn mà không giảm tổng effort.
+Các mã `#9`–`#24` khớp 1-1 với Issue thật trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) và `02-github-projects/02_bang_anh_xa_wbs_issues.md`. **Estimate E của mọi WBS được giữ nguyên** (`460,00` giờ); điều chỉnh lịch trên Project #13 (khung 3 tháng `2026-11-02` → `2027-01-31`, 13 tuần / 91 ngày) tách thời điểm khởi động phần chuẩn bị lên sớm hơn mà không giảm tổng effort.
 
 | Issue thật / WBS | Estimate E sau | Assignees / RACI trên Project #13 & phương án hỗ trợ | Start Date (Project #13) | Target Date (Project #13) | Trường đã đồng bộ |
 |---|---:|---|---|---|---|
-| [#24](https://github.com/Stung1406/project-qldacnttt/issues/24) / `1.1.2` | 33 giờ (không đổi) | ĐA, TK; thêm ST rà tổng hợp/kết nối mục tiêu trong quá trình review | `2026-12-11` *(Tuần 1)* | `2027-01-04` *(M1)* | Estimate, Start/Target Date |
-| [#15](https://github.com/Stung1406/project-qldacnttt/issues/15) / `1.2.2` | 24 giờ (không đổi) | MA (A/R); bổ sung TK làm Pair/Backup luồng API/log; ĐA rà yêu cầu/dữ liệu | `2027-01-17` *(Tuần 4–5)* | `2027-01-25` *(M2)* | Estimate, Start/Target Date, Backup RACI |
-| [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) / `1.3.2` | 42 giờ (không đổi) | MA (A/R); TK (R) pair logger/diff; TT (R) UI/QA/autosave | `2027-02-05` *(Tuần 7)* | `2027-02-18` *(M3)* | Estimate, Start/Target Date, Assignees |
-| [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) / `1.3.3` | 35 giờ (không đổi) | MA (A/R); TK (R) service; ST + ĐA đồng rà chỉ số; TT backup hồi quy | `2027-02-11` *(Tuần 8)* | `2027-02-23` *(M3)* | Estimate, Start/Target Date, Backup RACI |
-| [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) / `1.3.4` | 58 giờ (không đổi) | TT (A/R); MA (R) backup FE; TK (R) tích hợp/test; ST/ĐA review biểu đồ | `2027-02-15` *(Tuần 9)* | `2027-02-28` *(M3)* | Estimate, Start/Target Date, Assignees |
-| [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) / `1.4.1` | 30 giờ (không đổi) | TT (A/R); TK (R) kiểm tra dữ liệu; ST/ĐA góp kịch bản/nhãn; MA (C) | **`2027-02-15`** *(Tuần 9 — sớm hơn)* | `2027-03-06` *(M4, chốt dataset)* | Start Date đồng bộ **25h M3 + 5h M4** |
-| [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) / `1.4.2` | 27 giờ (không đổi) | TT (A/R); TK (R) chạy test; MA (R) sửa lỗi kỹ thuật; ST review test report | **`2027-02-22`** *(Tuần 10 — sớm hơn)* | `2027-03-12` *(M4, nghiệm thu test)* | Start Date đồng bộ **5h M3 + 22h M4** |
-| [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) / `1.5.1` | 28 giờ (không đổi) | ĐA (R) lead biên tập; ST (A) viết/rà quản lý & kết quả; TK (R) minh chứng | **`2027-02-15`** *(Tuần 9 — sớm hơn)* | `2027-03-22` *(M5, hoàn tất báo cáo)* | Start Date đồng bộ **17h M3 + 11h M5** |
-| [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) / `1.5.2` | 18 giờ (không đổi) | ST (A/R); ĐA (R) hỗ trợ nội dung; MA (R) demo kỹ thuật; TT/TK (C) review | `2027-03-20` *(Tuần 13)* | `2027-03-25` *(M5)* | Estimate, Start/Target Date, Assignees |
+| [#24](https://github.com/Stung1406/project-qldacnttt/issues/24) / `1.1.2` | 33 giờ (không đổi) | ĐA, TK; thêm ST rà tổng hợp/kết nối mục tiêu trong quá trình review | `2026-11-02` *(Tuần 1)* | `2026-11-14` *(M1)* | Estimate, Start/Target Date |
+| [#15](https://github.com/Stung1406/project-qldacnttt/issues/15) / `1.2.2` | 24 giờ (không đổi) | MA (A/R); bổ sung TK làm Pair/Backup luồng API/log; ĐA rà yêu cầu/dữ liệu | `2026-11-22` *(Tuần 3–5)* | `2026-12-01` *(M2)* | Estimate, Start/Target Date, Backup RACI |
+| [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) / `1.3.2` | 42 giờ (không đổi) | MA (A/R); TK (R) pair logger/diff; TT (R) UI/QA/autosave | `2026-12-12` *(Tuần 6–8)* | `2026-12-22` *(M3)* | Estimate, Start/Target Date, Assignees |
+| [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) / `1.3.3` | 35 giờ (không đổi) | MA (A/R); TK (R) service; ST + ĐA đồng rà chỉ số; TT backup hồi quy | `2026-12-17` *(Tuần 7–9)* | `2026-12-29` *(M3)* | Estimate, Start/Target Date, Backup RACI |
+| [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) / `1.3.4` | 58 giờ (không đổi) | TT (A/R); MA (R) backup FE; TK (R) tích hợp/test; ST/ĐA review biểu đồ | `2026-12-21` *(Tuần 8–9)* | `2027-01-03` *(M3)* | Estimate, Start/Target Date, Assignees |
+| [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) / `1.4.1` | 30 giờ (không đổi) | TT (A/R); TK (R) kiểm tra dữ liệu; ST/ĐA góp kịch bản/nhãn; MA (C) | **`2026-12-21`** *(Tuần 8 — sớm hơn)* | `2027-01-09` *(M4, chốt dataset)* | Start Date đồng bộ **25h M3 + 5h M4** |
+| [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) / `1.4.2` | 27 giờ (không đổi) | TT (A/R); TK (R) chạy test; MA (R) sửa lỗi kỹ thuật; ST review test report | **`2027-01-03`** *(Cuối M3 — sớm hơn)* | `2027-01-14` *(M4, nghiệm thu test)* | Start Date đồng bộ **5h M3 + 22h M4** |
+| [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) / `1.5.1` | 28 giờ (không đổi) | ĐA (R) lead biên tập; ST (A) viết/rà quản lý & kết quả; TK (R) minh chứng | **`2026-12-21`** *(Tuần 8 — sớm hơn)* | `2027-01-25` *(M5, hoàn tất báo cáo)* | Start Date đồng bộ **17h M3 + 11h M5** |
+| [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) / `1.5.2` | 18 giờ (không đổi) | ST (A/R); ĐA (R) hỗ trợ nội dung; MA (R) demo kỹ thuật; TT/TK (C) review | `2027-01-21` *(Tuần 12–13)* | `2027-01-28` *(M5)* | Estimate, Start/Target Date, Assignees |
 
-Các Issue còn lại (`#11`, `#12`, `#13`, `#19`, `#16`, `#22`, `#10`) giữ nguyên `Estimate (E)` và đồng bộ lịch tương ứng trên GitHub Project #13 (`2026-12-07` → `2027-03-28`).
+Các Issue còn lại (`#11`, `#12`, `#13`, `#19`, `#16`, `#22`, `#10`) giữ nguyên `Estimate (E)` và đồng bộ lịch tương ứng trên GitHub Project #13 (`2026-11-02` → `2027-01-31`).
 
 ---
 

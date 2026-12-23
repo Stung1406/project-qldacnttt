@@ -26,7 +26,7 @@
 ### 1.2. Kết quả xử lý và đồng bộ các điểm rà soát (cập nhật 2026-12-16)
 1. **Đồng bộ Task 02 (`02-github-projects/`) và GitHub Project #13:**
    - Thư mục `02-github-projects/` (`01_cau_hinh_github_project.md`, `02_bang_anh_xa_wbs_issues.md`, `03_phan_cong_va_can_bang_tai.md`) đã hoàn thiện và liên kết 1-1 với **16 Issues thật `#9`–`#24`** trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) (công khai). Toàn bộ mã giữ chỗ `[#Issue-01]`–`[#Issue-16]` trong `02`, `03`, `04` đã được thay bằng số Issue thật.
-   - 5 Milestone (`#1`–`#5`) và các trường `Estimate`, `Start Date`, `Target Date` trên Project #13 đã được đồng bộ sang khung 14 tuần **`2026-12-21` → `2027-03-28`** (riêng `1.1.1`/`#11` hoàn tất sớm `2026-12-07`–`2026-12-11`), loại bỏ tình trạng quá hạn và phản ánh đúng lịch khởi động sớm sau Resource Leveling (`#23`: `2027-02-15`, `#21`: `2027-02-22`, `#14`: `2027-02-15`).
+   - 5 Milestone (`#1`–`#5`) và các trường `Estimate`, `Start Date`, `Target Date` trên Project #13 đã được đồng bộ sang khung 3 tháng **`2026-11-02` → `2027-01-31`** (13 tuần / 91 ngày), phản ánh đúng lịch khởi động sớm sau Resource Leveling (`#23`: `2026-12-21`, `#21`: `2027-01-03`, `#14`: `2026-12-21`).
 2. **Chốt baseline `Available Hours`, `Skill Matrix` và cấu hình thiết bị cá nhân trong `01` & `05`:**
    - Lịch `C/E/P` (`577,50` giờ khả dụng, `Focus Factor = 0,75`, công suất tuần thường `9,00–9,75 h/tuần`, tuần thi `4,50–6,00 h/tuần`), `Skill Matrix` và thông số phần cứng baseline của 5 laptop (`01` Bảng 4.1 & `05` Bảng 1.1: tối thiểu `≥ 8–16 GB RAM`, SSD trống `≥ 30–50 GB`) đã được rà soát và chốt làm baseline lập kế hoạch chính thức của nhóm.
 3. **Chuẩn hóa hành chính & tham chiếu chi phí sau Smoothing:**
@@ -75,7 +75,7 @@
 
 ### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 - [x] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
-  - *Minh chứng / Vị trí đối chiếu:* Trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) (`Stung1406/project-qldacnttt`) và `02-github-projects/02_bang_anh_xa_wbs_issues.md`, đủ 16/16 Issues WBS (`#9`–`#24`) đều có `Estimate` khớp PERT (`Tổng = 460h`) và `Start Date`/`Target Date` đồng bộ theo lịch 14 tuần `2026-12-21` → `2027-03-28`, phản ánh các mốc khởi động sớm sau Resource Leveling (`#23`: `2027-02-15`, `#21`: `2027-02-22`, `#14`: `2027-02-15`) và 5 Milestone `#1`–`#5` không quá hạn.
+  - *Minh chứng / Vị trí đối chiếu:* Trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) (`Stung1406/project-qldacnttt`) và `02-github-projects/02_bang_anh_xa_wbs_issues.md`, đủ 16/16 Issues WBS (`#9`–`#24`) đều có `Estimate` khớp PERT (`Tổng = 460h`) và `Start Date`/`Target Date` đồng bộ theo lịch 3 tháng `2026-11-02` → `2027-01-31` (13 tuần / 91 ngày), phản ánh các mốc khởi động sớm sau Resource Leveling (`#23`: `2026-12-21`, `#21`: `2027-01-03`, `#14`: `2026-12-21`) và đồng bộ 5 Milestone `#1`–`#5`.
 - [x] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
   - *Minh chứng / Vị trí đối chiếu:* Kiểm tra `git log refs/heads/nhom09-66httt2` xác nhận **5/5 thành viên (100%)** đã trực tiếp tham gia hoàn thiện và push đầy đủ các commit chuẩn `[task03]` (bao gồm đợt chốt Tech Stack `2026-12-17`) từ tài khoản cá nhân: `ST`/`Stung1406` (`e80848c`, `92e6e51`, `5cf0b26` và commit nghiệm thu cuối), `ĐA`/`Wayto1303` (`6e689f9`, `985ebee`, `f5648ac`), `MA`/`minhanh137` (`e30821c`, `eae21f3`, `4b5a668`), `TT`/`thuyst45-pixel` (`14d8d4e`, `03440e2`, `618601e`), `TK`/`kienbest` (`0a125d4`, `f7bfcb0`, `2bbcc9f`). *(Ngoài ra cả 5/5 thành viên đều đã đồng bộ commit `[task01]` và `[task02]` cho đợt chốt stack.)*
 - [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
@@ -89,22 +89,22 @@
 
 | Mã WBS | Issue thật (`Project #13`) | `Estimate (E)` (giờ) | `Assignees` trên GitHub (`RACI`) | Điều chỉnh áp dụng từ cân bằng tải (`03` Mục 5.3) | `Start Date` (đã đồng bộ) | `Target Date` (đã đồng bộ) | Trạng thái |
 | :-: | :-: | ---: | :--- | :--- | :---: | :---: | :---: |
-| `1.1.1` | [#11](https://github.com/Stung1406/project-qldacnttt/issues/11) | `30` | `ĐA` (`Wayto1303`) · `A`: `ST` | Hoàn tất baseline phạm vi (`12 ngày`) | `2026-12-28` | `2027-01-08` | `Done` |
-| `1.1.2` | [#24](https://github.com/Stung1406/project-qldacnttt/issues/24) | `33` | `ĐA` (`Wayto1303`), `TK` (`kienbest`) | Thêm `ST` rà tổng hợp (`13 ngày`) | `2026-12-28` | `2027-01-09` | `In Review` |
-| `1.1.3` | [#12](https://github.com/Stung1406/project-qldacnttt/issues/12) | `23` | `MA` (`minhanh137`), `ĐA` (`Wayto1303`) · `A`: `ST` | Giữ nguyên (`6 ngày`) | `2027-01-05` | `2027-01-10` | `Todo` |
-| `1.2.1` | [#13](https://github.com/Stung1406/project-qldacnttt/issues/13) | `31` | `ĐA` (`Wayto1303`) | Giữ nguyên (`14 ngày` phần lõi) | `2027-01-11` | `2027-01-24` | `Todo` |
-| `1.2.2` | [#15](https://github.com/Stung1406/project-qldacnttt/issues/15) | `24` | `MA` (`minhanh137`) | Thêm `TK` Pair/Backup (`10 ngày`) | `2027-01-17` | `2027-01-26` | `Todo` |
-| `1.2.3` | [#19](https://github.com/Stung1406/project-qldacnttt/issues/19) | `27` | `TT` (`thuyst45-pixel`) · `A`: `MA` | Giữ nguyên (`10 ngày`) | `2027-01-22` | `2027-01-31` | `Todo` |
-| `1.3.1` | [#16](https://github.com/Stung1406/project-qldacnttt/issues/16) | `20` | `MA` (`minhanh137`), `TK` (`kienbest`) | Giữ nguyên (`8 ngày`) | `2027-02-01` | `2027-02-08` | `Todo` |
-| `1.3.2` | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) | `42` | `MA`, `TT`, `TK` | `TK` pair logger/diff (`11 ngày`) | `2027-02-06` | `2027-02-16` | `Todo` |
-| `1.3.3` | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) | `35` | `MA` (`minhanh137`), `TK` (`kienbest`) | `ST` + `ĐA` đồng rà chỉ số (`13 ngày`) | `2027-02-11` | `2027-02-23` | `Todo` |
-| `1.3.4` | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) | `58` | `TT`, `MA`, `TK` | `MA` backup FE (`14 ngày`) | `2027-02-15` | `2027-02-28` | `Todo` |
-| `1.4.1` | [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) | `30` | `TT` (`thuyst45-pixel`), `TK` (`kienbest`) | Kéo sớm chuẩn bị (`20 ngày`) | **`2027-02-15`** | `2027-03-06` | `Todo` |
-| `1.4.2` | [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) | `27` | `TT`, `MA`, `TK` | Kéo sớm 5h chuẩn bị (`12 ngày`) | **`2027-02-28`** | `2027-03-11` | `Todo` |
-| `1.4.3` | [#22](https://github.com/Stung1406/project-qldacnttt/issues/22) | `18` | `TT` (`thuyst45-pixel`), `ĐA` (`Wayto1303`) · `A`: `ST` | Giữ nguyên (`8 ngày`) | `2027-03-07` | `2027-03-14` | `Todo` |
-| `1.5.1` | [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) | `28` | `ĐA` (`Wayto1303`), `TK` (`kienbest`) · `A`: `ST` | Lập khung sớm từ M2–M3 | **`2027-02-15`** | `2027-03-22` | `Todo` |
-| `1.5.2` | [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) | `18` | `ST`, `MA`, `ĐA` | `MA` demo kỹ thuật (`8 ngày`) | `2027-03-18` | `2027-03-25` | `Todo` |
-| `1.5.3` | [#10](https://github.com/Stung1406/project-qldacnttt/issues/10) | `16` | `ST` (`Stung1406`) | Rà soát & nộp bài (`8 ngày`) | `2027-03-21` | `2027-03-28` | `Todo` |
+| `1.1.1` | [#11](https://github.com/Stung1406/project-qldacnttt/issues/11) | `30` | `ĐA` (`Wayto1303`) · `A`: `ST` | Hoàn tất baseline phạm vi (`12 ngày`) | `2026-11-02` | `2026-11-13` | `Done` |
+| `1.1.2` | [#24](https://github.com/Stung1406/project-qldacnttt/issues/24) | `33` | `ĐA` (`Wayto1303`), `TK` (`kienbest`) | Thêm `ST` rà tổng hợp (`13 ngày`) | `2026-11-02` | `2026-11-14` | `In Review` |
+| `1.1.3` | [#12](https://github.com/Stung1406/project-qldacnttt/issues/12) | `23` | `MA` (`minhanh137`), `ĐA` (`Wayto1303`) · `A`: `ST` | Giữ nguyên (`6 ngày`) | `2026-11-10` | `2026-11-15` | `Todo` |
+| `1.2.1` | [#13](https://github.com/Stung1406/project-qldacnttt/issues/13) | `31` | `ĐA` (`Wayto1303`) | Giữ nguyên (`14 ngày` phần lõi) | `2026-11-16` | `2026-11-29` | `Todo` |
+| `1.2.2` | [#15](https://github.com/Stung1406/project-qldacnttt/issues/15) | `24` | `MA` (`minhanh137`) | Thêm `TK` Pair/Backup (`10 ngày`) | `2026-11-22` | `2026-12-01` | `Todo` |
+| `1.2.3` | [#19](https://github.com/Stung1406/project-qldacnttt/issues/19) | `27` | `TT` (`thuyst45-pixel`) · `A`: `MA` | Giữ nguyên (`10 ngày`) | `2026-11-27` | `2026-12-06` | `Todo` |
+| `1.3.1` | [#16](https://github.com/Stung1406/project-qldacnttt/issues/16) | `20` | `MA` (`minhanh137`), `TK` (`kienbest`) | Giữ nguyên (`8 ngày`) | `2026-12-07` | `2026-12-14` | `Todo` |
+| `1.3.2` | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) | `42` | `MA`, `TT`, `TK` | `TK` pair logger/diff (`11 ngày`) | `2026-12-12` | `2026-12-22` | `Todo` |
+| `1.3.3` | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) | `35` | `MA` (`minhanh137`), `TK` (`kienbest`) | `ST` + `ĐA` đồng rà chỉ số (`13 ngày`) | `2026-12-17` | `2026-12-29` | `Todo` |
+| `1.3.4` | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) | `58` | `TT`, `MA`, `TK` | `MA` backup FE (`14 ngày`) | `2026-12-21` | `2027-01-03` | `Todo` |
+| `1.4.1` | [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) | `30` | `TT` (`thuyst45-pixel`), `TK` (`kienbest`) | Kéo sớm chuẩn bị (`20 ngày`) | **`2026-12-21`** | `2027-01-09` | `Todo` |
+| `1.4.2` | [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) | `27` | `TT`, `MA`, `TK` | Kéo sớm 5h chuẩn bị (`12 ngày`) | **`2027-01-03`** | `2027-01-14` | `Todo` |
+| `1.4.3` | [#22](https://github.com/Stung1406/project-qldacnttt/issues/22) | `18` | `TT` (`thuyst45-pixel`), `ĐA` (`Wayto1303`) · `A`: `ST` | Giữ nguyên (`8 ngày`) | `2027-01-10` | `2027-01-17` | `Todo` |
+| `1.5.1` | [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) | `28` | `ĐA` (`Wayto1303`), `TK` (`kienbest`) · `A`: `ST` | Lập khung sớm từ M2–M3 | **`2026-12-21`** | `2027-01-25` | `Todo` |
+| `1.5.2` | [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) | `18` | `ST`, `MA`, `ĐA` | `MA` demo kỹ thuật (`8 ngày`) | `2027-01-21` | `2027-01-28` | `Todo` |
+| `1.5.3` | [#10](https://github.com/Stung1406/project-qldacnttt/issues/10) | `16` | `ST` (`Stung1406`) | Rà soát & nộp bài (`8 ngày`) | `2027-01-24` | `2027-01-31` | `Todo` |
 
 ### 3.2. Bảng theo dõi tình trạng commit Task 03 của 5 thành viên (`C14`)
 

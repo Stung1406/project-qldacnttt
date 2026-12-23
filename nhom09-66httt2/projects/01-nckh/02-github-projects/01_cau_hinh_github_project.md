@@ -14,13 +14,13 @@
 
 | Milestone | Phạm vi | Hạn hoàn thành |
 |---|---|---:|
-| GĐ1 - 1.1 Khởi tạo & Nghiên cứu | Khởi tạo, nghiên cứu và chỉ số | 2027-01-10 |
-| GĐ2 - 1.2 Phân tích & Thiết kế | SRS, kiến trúc, CSDL và UI/UX | 2027-01-31 |
-| GĐ3 - 1.3 Xây dựng Prototype | Nền tảng, các module và Dashboard | 2027-02-28 |
-| GĐ4 - 1.4 Kiểm thử & Đánh giá | Dữ liệu mẫu, kiểm thử và phân tích | 2027-03-14 |
-| GĐ5 - 1.5 Tổng kết & Bàn giao | Báo cáo, demo, nghiệm thu và nộp bài | 2027-03-28 |
+| GĐ1 - 1.1 Khởi tạo & Nghiên cứu | Khởi tạo, nghiên cứu và chỉ số | 2026-11-15 |
+| GĐ2 - 1.2 Phân tích & Thiết kế | SRS, kiến trúc, CSDL và UI/UX | 2026-12-06 |
+| GĐ3 - 1.3 Xây dựng Prototype | Nền tảng, các module và Dashboard | 2027-01-03 |
+| GĐ4 - 1.4 Kiểm thử & Đánh giá | Dữ liệu mẫu, kiểm thử và phân tích | 2027-01-17 |
+| GĐ5 - 1.5 Tổng kết & Bàn giao | Báo cáo, demo, nghiệm thu và nộp bài | 2027-01-31 |
 
-*(Cập nhật ngày `2026-12-23`: Lịch triển khai toàn dự án được chuẩn hóa đúng **3 tháng tròn (`2026-12-28` → `2027-03-28`, 91 ngày)**, toàn bộ Issues bắt đầu đúng từ mốc GĐ1 `2026-12-28`, không quá hạn và khớp Duration quy đổi từ Effort của Task 03.)*
+*(Cập nhật ngày `2026-12-23`: Lịch triển khai toàn dự án được chuẩn hóa đúng **3 tháng tròn bắt đầu từ đầu tháng 11 (`2026-11-02` → `2027-01-31`, 91 ngày)**, toàn bộ Issues khớp hạn 5 Milestone và Duration quy đổi từ Effort của Task 03.)*
 
 ## 3. Labels
 

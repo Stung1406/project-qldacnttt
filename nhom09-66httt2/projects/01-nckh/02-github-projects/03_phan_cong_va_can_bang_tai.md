@@ -55,7 +55,7 @@ Mã Issue, người được gán, mốc ngày và trạng thái dưới đây l
 
 ## 4. Capacity và tải sau cân bằng
 
-Available Hours dưới đây là số liệu từ baseline kế hoạch đã chốt của nhóm trong hồ sơ nguồn lực với Focus Factor 0,75 (cập nhật `2026-12-16`, đồng bộ cùng lịch trình `2026-12-21` → `2027-03-28` trên GitHub Project #13).
+Available Hours dưới đây là số liệu từ baseline kế hoạch đã chốt của nhóm trong hồ sơ nguồn lực với Focus Factor 0,75 (đồng bộ cùng lịch trình 3 tháng `2026-11-02` → `2027-01-31` trên GitHub Project #13).
 
 | Thành viên | M1 khả dụng | M2 khả dụng | M3 khả dụng | M4 khả dụng | M5 khả dụng | Tổng khả dụng |
 |---|---:|---:|---:|---:|---:|---:|
@@ -75,7 +75,7 @@ Available Hours dưới đây là số liệu từ baseline kế hoạch đã ch
 | TK | 16 | 14 | 44 | 10 | 9 | 93 | 63,27% |
 | **Toàn nhóm** | **86** | **82** | **202** | **45** | **45** | **460** | **66,38%** |
 
-Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Mốc khởi động sớm cho `#23` (`2027-02-15`, tuần 9), `#21` (`2027-02-22`, tuần 10) và `#14` (`2027-02-15`, tuần 9) đã được đồng bộ trực tiếp lên GitHub Project #13; nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
+Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Mốc khởi động sớm cho `#23` (`2026-12-21`), `#21` (`2027-01-03`) và `#14` (`2026-12-21`) đã được đồng bộ trực tiếp lên GitHub Project #13; nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
 
 ## 5. Phương án san tải (Leveling / Smoothing)
 
@@ -96,7 +96,7 @@ Tổng giờ của các gói không đổi; chỉ đưa phần chuẩn bị đ�
 | M5 | 62 | -17 | 45 | 61,50 | 73,17% |
 | **Tổng** | **460** | **0** | **460** | **693** | **66,38%** |
 
-Phương án san tải thời điểm bắt đầu đã được chốt và đồng bộ trực tiếp lên `Start Date` của `#23`, `#21`, `#14` trên GitHub Project #13 (lịch 14 tuần `2026-12-21` → `2027-03-28`); phần điều chỉnh RACI/phân bổ giờ chi tiết theo người tiếp tục do PM và các thành viên R theo dõi khi triển khai từng Issue.
+Phương án san tải thời điểm bắt đầu đã được chốt và đồng bộ trực tiếp lên `Start Date` của `#23`, `#21`, `#14` trên GitHub Project #13 (lịch 3 tháng `2026-11-02` → `2027-01-31`, 13 tuần); phần điều chỉnh RACI/phân bổ giờ chi tiết theo người tiếp tục do PM và các thành viên R theo dõi khi triển khai từng Issue.
 
 ## 6. Kiểm soát kỹ năng và người dự phòng
 
