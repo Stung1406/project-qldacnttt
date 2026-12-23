@@ -20,7 +20,7 @@
 | GĐ4 - 1.4 Kiểm thử & Đánh giá | Dữ liệu mẫu, kiểm thử và phân tích | 2027-03-14 |
 | GĐ5 - 1.5 Tổng kết & Bàn giao | Báo cáo, demo, nghiệm thu và nộp bài | 2027-03-28 |
 
-*(Cập nhật ngày `2026-12-16`: Lịch 14 tuần của các Milestone mở được điều chỉnh sang khung `2026-12-21` → `2027-03-28` — với `WBS 1.1.1` đã hoàn tất sớm — nhằm loại bỏ trạng thái quá hạn và đồng bộ với phương án Resource Leveling của Task 03.)*
+*(Cập nhật ngày `2026-12-23`: Lịch triển khai toàn dự án được chuẩn hóa đúng **3 tháng tròn (`2026-12-28` → `2027-03-28`, 91 ngày)**, toàn bộ Issues bắt đầu đúng từ mốc GĐ1 `2026-12-28`, không quá hạn và khớp Duration quy đổi từ Effort của Task 03.)*
 
 ## 3. Labels
 
