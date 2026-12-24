@@ -75,7 +75,7 @@ Available Hours dưới đây là số liệu từ baseline kế hoạch đã ch
 | TK | 16 | 14 | 44 | 10 | 9 | 93 | 63,27% |
 | **Toàn nhóm** | **86** | **82** | **202** | **45** | **45** | **460** | **66,38%** |
 
-Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Trên biểu đồ Roadmap của GitHub Project #13, 16 gói WBS được bố trí nối tiếp bậc thang (Finish-to-Start, không chồng lấn) trong đúng 3 tháng `2026-11-02` → `2027-01-31` (`#23`: `2027-01-05`→`2027-01-10`, `#21`: `2027-01-11`→`2027-01-15`, `#14`: `2027-01-20`→`2027-01-24`); nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
+Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Trên biểu đồ Roadmap của GitHub Project #13, 16 gói WBS được đồng bộ đúng Schedule Baseline PDM/CPM của Task 04 trong khung 3 tháng `2026-11-02` → `2027-01-31` (`#23`: `2026-12-21`→`2027-01-02`, `#21`: `2027-01-05`→`2027-01-16`, `#14`: `2027-01-09`→`2027-01-21`, 11 gói đường găng gắn nhãn `critical-path`); nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
 
 ## 5. Phương án san tải (Leveling / Smoothing)
 
@@ -96,7 +96,7 @@ Tổng giờ của các gói không đổi; chỉ đưa phần chuẩn bị đ�
 | M5 | 62 | -17 | 45 | 61,50 | 73,17% |
 | **Tổng** | **460** | **0** | **460** | **693** | **66,38%** |
 
-Phương án san tải thời điểm bắt đầu đã được chốt và đồng bộ trực tiếp lên `Start Date` của `#23`, `#21`, `#14` trên GitHub Project #13 (lịch 3 tháng `2026-11-02` → `2027-01-31`, 13 tuần); phần điều chỉnh RACI/phân bổ giờ chi tiết theo người tiếp tục do PM và các thành viên R theo dõi khi triển khai từng Issue.
+Phương án san tải thời điểm bắt đầu đã được chốt và đồng bộ trực tiếp lên `Start Date`/`Target Date` trên GitHub Project #13 theo Schedule Baseline PDM/CPM Task 04 (khung 3 tháng `2026-11-02` → `2027-01-31`, 91 ngày); phần điều chỉnh RACI/phân bổ giờ chi tiết theo người tiếp tục do PM và các thành viên R theo dõi khi triển khai từng Issue.
 
 ## 6. Kiểm soát kỹ năng và người dự phòng
 

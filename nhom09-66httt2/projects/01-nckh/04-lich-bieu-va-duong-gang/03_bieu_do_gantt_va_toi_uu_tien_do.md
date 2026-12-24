@@ -19,29 +19,29 @@ gantt
 
     section GĐ1 - 1.1 Khởi tạo & Nghiên cứu
     1.1.1 Xác định mục tiêu, phạm vi & lập KH :crit, w111, 2026-11-02, 12d
-    1.1.2 Nghiên cứu tổng quan tài liệu :crit, w112, 2026-11-08, 13d
+    1.1.2 Nghiên cứu tổng quan tài liệu :crit, w112, 2026-11-04, 13d
     1.1.3 Xây dựng bộ tiêu chí & chỉ số :crit, w113, 2026-11-15, 6d
 
     section GĐ2 - 1.2 Phân tích & Thiết kế
     1.2.1 Khảo sát nhu cầu & đặc tả SRS :crit, w121, 2026-11-19, 14d
-    1.2.2 Thiết kế kiến trúc & luồng dữ liệu :w122, 2026-11-25, 9d
-    1.2.3 Thiết kế CSDL (ERD) & UI/UX Dashboard :w123, 2026-11-30, 10d
+    1.2.2 Thiết kế kiến trúc & luồng dữ liệu :w122, 2026-11-19, 9d
+    1.2.3 Thiết kế CSDL (ERD) & UI/UX Dashboard :w123, 2026-11-22, 10d
 
     section GĐ3 - 1.3 Xây dựng Prototype
-    1.3.1 Thiết lập môi trường & khung dự án :crit, w131, 2026-12-05, 8d
-    1.3.2 Module thu thập dấu vết bài làm & AI :crit, w132, 2026-12-09, 11d
-    1.3.3 Module phân tích & tính toán chỉ số :w133, 2026-12-17, 13d
-    1.3.4 Dashboard cho giảng viên :crit, w134, 2026-12-24, 14d
+    1.3.1 Thiết lập môi trường & khung dự án :crit, w131, 2026-12-03, 8d
+    1.3.2 Module thu thập dấu vết bài làm & AI :crit, w132, 2026-12-11, 11d
+    1.3.3 Module phân tích & tính toán chỉ số :w133, 2026-12-13, 13d
+    1.3.4 Dashboard cho giảng viên :crit, w134, 2026-12-22, 14d
 
     section GĐ4 - 1.4 Kiểm thử & Đánh giá
-    1.4.1 Dữ liệu mẫu & kịch bản kiểm thử :w141, 2027-01-05, 13d
-    1.4.2 Kiểm thử, đo lường & hiệu chỉnh :crit, w142, 2027-01-11, 12d
-    1.4.3 Phân tích kết quả thực nghiệm :crit, w143, 2027-01-16, 8d
+    1.4.1 Dữ liệu mẫu & kịch bản kiểm thử :w141, 2026-12-21, 13d
+    1.4.2 Kiểm thử, đo lường & hiệu chỉnh :crit, w142, 2027-01-05, 12d
+    1.4.3 Phân tích kết quả thực nghiệm :crit, w143, 2027-01-13, 8d
 
     section GĐ5 - 1.5 Tổng kết & Bàn giao
-    1.5.1 Viết báo cáo tổng kết NCKH :w151, 2027-01-20, 13d
-    1.5.2 Chuẩn bị slide & kịch bản demo :crit, w152, 2027-01-25, 8d
-    1.5.3 Nghiệm thu nội bộ & nộp bài :crit, w153, 2027-01-29, 8d
+    1.5.1 Viết báo cáo tổng kết NCKH :w151, 2027-01-09, 13d
+    1.5.2 Chuẩn bị slide & kịch bản demo :crit, w152, 2027-01-16, 8d
+    1.5.3 Nghiệm thu nội bộ & nộp bài :crit, w153, 2027-01-24, 8d
 ```
 
 Danh sách gói găng được đánh dấu `crit`: `1.1.1`, `1.1.2`, `1.1.3`, `1.2.1`, `1.3.1`, `1.3.2`, `1.3.4`, `1.4.2`, `1.4.3`, `1.5.2`, `1.5.3`.
@@ -87,8 +87,8 @@ Gói kỹ thuật có $\sigma_E$ lớn nhất trên đường găng là **`1.3.2
 | Phương án | Hành động chính | Thay đổi quan hệ/gói | Thời lượng sau nén | Chi phí | Rủi ro & điều kiện kiểm soát |
 |---|---|---|---:|---:|---|
 | Baseline có sự cố | `1.3.2` trễ `+7d` | `1.3.2`: `11 -> 18d` | `98d`; kết thúc `2027-02-07` | Không nêu chi phí | Vượt hạn chót `7d` |
-| 1 - Fast Tracking | Lead FE/API & seed/dataset | `1.3.2 -> 1.3.4`: `FS - 4d`; `1.3.2 -> 1.4.1`: `FS - 4d` | `94d`; kết thúc `2027-01-28` | `0 VNĐ` | Rework UI/schema khi endpoint Logger đổi; chỉ lead `1.3.4` riêng còn `96d` |
-| 2 - Crashing | Điều động nguồn lực M3 sang gói hội tụ | `1.3.4 -3d`; `1.4.2 -3d`; `1.5.2 -2d` | Tối đa `94d`; kết thúc `2027-01-28` | `0 VNĐ` | Nhánh `1.4.1`/`1.5.1` trở thành đường găng mới; kiểm tra Utilization `<=100%` M4–M5 |
+| 1 - Fast Tracking | Lead FE/API & seed/dataset | `1.3.2 -> 1.3.4`: `FS - 4d`; `1.3.2 -> 1.4.1`: `FS - 4d` | `94d`; kết thúc `2027-02-03` | `0 VNĐ` | Rework UI/schema khi endpoint Logger đổi; chỉ lead `1.3.4` riêng còn `96d` |
+| 2 - Crashing | Điều động nguồn lực M3 sang gói hội tụ | `1.3.4 -3d`; `1.4.2 -3d`; `1.5.2 -2d` | Tối đa `94d`; kết thúc `2027-02-03` | `0 VNĐ` | Nhánh `1.4.1`/`1.5.1` trở thành đường găng mới; kiểm tra Utilization `<=100%` M4–M5 |
 | **3 - Fast Tracking + Crashing (khuyến nghị)** | Lead hai nhánh + crashing đúng điểm hội tụ | `1.3.4: 14 -> 11d`; `1.4.1: 13 -> 11d` | **`91d`; kết thúc `2027-01-31`** | **`0 VNĐ`** | ĐA `83,33%`, ST `54,50%`; có 2 đường găng song song qua `1.3.4` và `1.4.1` |
 
 ## 3. Mục 3 - Schedule Baseline chốt cuối
@@ -97,22 +97,22 @@ Gói kỹ thuật có $\sigma_E$ lớn nhất trên đường găng là **`1.3.2
 
 | Mã WBS | Issue | Milestone | Estimate (h) | Duration (ngày) | Start Date | Target Date | Đường găng (TF=0) | Hạn Milestone |
 |---|---:|---|---:|---:|---|---|:---:|---|
-| `1.1.1` | `#11` | GĐ1 - 1.1 Khởi tạo & Nghiên cứu | 30,00 | 12 | 2026-11-02 | 2026-11-07 | Có | 2026-11-20 |
-| `1.1.2` | `#24` | GĐ1 - 1.1 Khởi tạo & Nghiên cứu | 33,00 | 13 | 2026-11-08 | 2026-11-14 | Có | 2026-11-20 |
-| `1.1.3` | `#12` | GĐ1 - 1.1 Khởi tạo & Nghiên cứu | 23,00 | 6 | 2026-11-15 | 2026-11-18 | Có | 2026-11-20 |
-| `1.2.1` | `#13` | GĐ2 - 1.2 Phân tích & Thiết kế | 31,00 | 14 | 2026-11-19 | 2026-11-24 | Có | 2026-12-02 |
-| `1.2.2` | `#15` | GĐ2 - 1.2 Phân tích & Thiết kế | 24,00 | 9 | 2026-11-25 | 2026-11-29 | Không (`TF=1`) | 2026-12-02 |
-| `1.2.3` | `#19` | GĐ2 - 1.2 Phân tích & Thiết kế | 27,00 | 10 | 2026-11-30 | 2026-12-04 | Không (`TF=1`) | 2026-12-02 |
-| `1.3.1` | `#16` | GĐ3 - 1.3 Xây dựng Prototype | 20,00 | 8 | 2026-12-05 | 2026-12-08 | Có | 2027-01-04 |
-| `1.3.2` | `#17` | GĐ3 - 1.3 Xây dựng Prototype | 42,00 | 11 | 2026-12-09 | 2026-12-16 | Có | 2027-01-04 |
-| `1.3.3` | `#18` | GĐ3 - 1.3 Xây dựng Prototype | 35,00 | 13 | 2026-12-17 | 2026-12-23 | Không (`TF=1`) | 2027-01-04 |
-| `1.3.4` | `#20` | GĐ3 - 1.3 Xây dựng Prototype | 58,00 | 14 | 2026-12-24 | 2027-01-04 | Có | 2027-01-04 |
-| `1.4.1` | `#23` | GĐ4 - 1.4 Kiểm thử & Đánh giá | 30,00 | 13 | 2027-01-05 | 2027-01-10 | Không (`TF=2`) | 2027-01-20 |
-| `1.4.2` | `#21` | GĐ4 - 1.4 Kiểm thử & Đánh giá | 27,00 | 12 | 2027-01-11 | 2027-01-15 | Có | 2027-01-20 |
-| `1.4.3` | `#22` | GĐ4 - 1.4 Kiểm thử & Đánh giá | 18,00 | 8 | 2027-01-16 | 2027-01-19 | Có | 2027-01-20 |
-| `1.5.1` | `#14` | GĐ5 - 1.5 Tổng kết & Bàn giao | 28,00 | 13 | 2027-01-20 | 2027-01-24 | Không (`TF=2`) | 2027-01-31 |
-| `1.5.2` | `#9` | GĐ5 - 1.5 Tổng kết & Bàn giao | 18,00 | 8 | 2027-01-25 | 2027-01-28 | Có | 2027-01-31 |
-| `1.5.3` | `#10` | GĐ5 - 1.5 Tổng kết & Bàn giao | 16,00 | 8 | 2027-01-29 | 2027-01-31 | Có | 2027-01-31 |
+| `1.1.1` | `#11` | GĐ1 - 1.1 Khởi tạo & Nghiên cứu | 30,00 | 12 | 2026-11-02 | 2026-11-13 | Có | 2026-11-20 |
+| `1.1.2` | `#24` | GĐ1 - 1.1 Khởi tạo & Nghiên cứu | 33,00 | 13 | 2026-11-04 | 2026-11-16 | Có | 2026-11-20 |
+| `1.1.3` | `#12` | GĐ1 - 1.1 Khởi tạo & Nghiên cứu | 23,00 | 6 | 2026-11-15 | 2026-11-20 | Có | 2026-11-20 |
+| `1.2.1` | `#13` | GĐ2 - 1.2 Phân tích & Thiết kế | 31,00 | 14 | 2026-11-19 | 2026-12-02 | Có | 2026-12-02 |
+| `1.2.2` | `#15` | GĐ2 - 1.2 Phân tích & Thiết kế | 24,00 | 9 | 2026-11-19 | 2026-11-27 | Không (`TF=1, FF=0`) | 2026-12-02 |
+| `1.2.3` | `#19` | GĐ2 - 1.2 Phân tích & Thiết kế | 27,00 | 10 | 2026-11-22 | 2026-12-01 | Không (`TF=1`) | 2026-12-02 |
+| `1.3.1` | `#16` | GĐ3 - 1.3 Xây dựng Prototype | 20,00 | 8 | 2026-12-03 | 2026-12-10 | Có | 2027-01-04 |
+| `1.3.2` | `#17` | GĐ3 - 1.3 Xây dựng Prototype | 42,00 | 11 | 2026-12-11 | 2026-12-21 | Có | 2027-01-04 |
+| `1.3.3` | `#18` | GĐ3 - 1.3 Xây dựng Prototype | 35,00 | 13 | 2026-12-13 | 2026-12-25 | Không (`TF=1`) | 2027-01-04 |
+| `1.3.4` | `#20` | GĐ3 - 1.3 Xây dựng Prototype | 58,00 | 14 | 2026-12-22 | 2027-01-04 | Có | 2027-01-04 |
+| `1.4.1` | `#23` | GĐ4 - 1.4 Kiểm thử & Đánh giá | 30,00 | 13 | 2026-12-21 | 2027-01-02 | Không (`TF=2`) | 2027-01-20 |
+| `1.4.2` | `#21` | GĐ4 - 1.4 Kiểm thử & Đánh giá | 27,00 | 12 | 2027-01-05 | 2027-01-16 | Có | 2027-01-20 |
+| `1.4.3` | `#22` | GĐ4 - 1.4 Kiểm thử & Đánh giá | 18,00 | 8 | 2027-01-13 | 2027-01-20 | Có | 2027-01-20 |
+| `1.5.1` | `#14` | GĐ5 - 1.5 Tổng kết & Bàn giao | 28,00 | 13 | 2027-01-09 | 2027-01-21 | Không (`TF=2`) | 2027-01-31 |
+| `1.5.2` | `#9` | GĐ5 - 1.5 Tổng kết & Bàn giao | 18,00 | 8 | 2027-01-16 | 2027-01-23 | Có | 2027-01-31 |
+| `1.5.3` | `#10` | GĐ5 - 1.5 Tổng kết & Bàn giao | 16,00 | 8 | 2027-01-24 | 2027-01-31 | Có | 2027-01-31 |
 
 ### 3.2. Due Date 5 Milestone
 
@@ -130,17 +130,17 @@ Gói kỹ thuật có $\sigma_E$ lớn nhất trên đường găng là **`1.3.2
 
 ![GitHub Projects Roadmap Baseline](images/roadmap_baseline.png)
 
-> **Ghi chú:** `[Đang chờ ST chụp và nhúng ảnh sau khi đồng bộ Project #13 ở Nhịp 3]`
+> **Xác nhận đồng bộ (Nhịp 3 — `Stung1406`):** Đã đồng bộ đủ 16 gói WBS (`#9`–`#24`), 5 Milestones (`#1`–`#5`: `2026-11-20`, `2026-12-02`, `2027-01-04`, `2027-01-20`, `2027-01-31`) và gắn đủ 11/11 nhãn đỏ `critical-path` (`#B60205`) trên [GitHub Project #13 (Roadmap View — Quarter)](https://github.com/users/Stung1406/projects/13/views/3); ảnh chụp thực tế lưu tại `images/roadmap_baseline.png`.
 
 ### 4.2. Tự rà soát phần lịch biểu của Dev/QA (`TK`)
 
 | Mã WBS | Vai trò/Issue | Khung lịch | Nhóm CPM | Đối chiếu & điểm kiểm soát |
 |---|---|---|---|---|
-| `1.1.2` | R - `#24` | `2026-11-08` → `2026-11-14` | Găng (`TF=0`) | Cùng `ĐA` tổng hợp tài liệu; chốt câu hỏi nghiên cứu sau 2 ngày để `1.1.3` nhận đầu vào và không làm trượt nhánh găng. |
-| `1.3.1` | R - `#16` | `2026-12-05` → `2026-12-08` | Găng (`TF=0`) | Pair với `MA`; setup khung `React 18 + FastAPI + SQLite 3` đúng checklist, không trễ cổng `2026-12-08` vì gói là predecessor trực tiếp của `1.3.2`. |
-| `1.3.3` | R - `#18` | `2026-12-17` → `2026-12-23` | Cận găng (`TF=1`) | Pair `MA–TK` triển khai service; dùng schema giao cho `1.3.4` sớm 5 ngày; kiểm tra test case biên để không làm rơi TF còn `1` ngày. |
-| `1.4.1` | R - `#23` | `2027-01-05` → `2027-01-10` | Không găng (`TF=2`) | Cùng `TT` quản lý dataset và kịch bản 25 phiên; duy trì lead `FS - 1d` với `1.3.2`, đồng thời kiểm tra seed JSON/SQLite trước khi `1.4.2` khởi động. |
-| `1.5.1` | R - `#14` | `2027-01-20` → `2027-01-24` | Không găng (`TF=2`) | Cung cấp bằng chứng kỹ thuật, log test và kết quả đo lường cho `ĐA`; không tự kết luận phần học thuật; bảo đảm báo cáo hoàn tất trước `1.5.3` ngày `2027-01-31`. |
+| `1.1.2` | R - `#24` | `2026-11-04` → `2026-11-16` | Găng (`TF=0`) | Cùng `ĐA` tổng hợp tài liệu; chốt câu hỏi nghiên cứu sau 2 ngày để `1.1.3` nhận đầu vào và không làm trượt nhánh găng. |
+| `1.3.1` | R - `#16` | `2026-12-03` → `2026-12-10` | Găng (`TF=0`) | Pair với `MA`; setup khung `React 18 + FastAPI + SQLite 3` đúng checklist, không trễ cổng `2026-12-10` vì gói là predecessor trực tiếp của `1.3.2`. |
+| `1.3.3` | R - `#18` | `2026-12-13` → `2026-12-25` | Cận găng (`TF=1`) | Pair `MA–TK` triển khai service; dùng schema giao cho `1.3.4` sớm 5 ngày; kiểm tra test case biên để không làm rơi TF còn `1` ngày. |
+| `1.4.1` | R - `#23` | `2026-12-21` → `2027-01-02` | Không găng (`TF=2`) | Cùng `TT` quản lý dataset và kịch bản 25 phiên; duy trì lead `FS - 1d` với `1.3.2`, đồng thời kiểm tra seed JSON/SQLite trước khi `1.4.2` khởi động (`2027-01-05`). |
+| `1.5.1` | R - `#14` | `2027-01-09` → `2027-01-21` | Không găng (`TF=2`) | Cung cấp bằng chứng kỹ thuật, log test và kết quả đo lường cho `ĐA`; không tự kết luận phần học thuật; bảo đảm báo cáo hoàn tất trước `1.5.3` ngày `2027-01-31`. |
 
 Kết luận rà soát: TK không có milestone nào vượt `100%` sau cân bằng nguồn lực; trong gói `1.3.3` cần giữ danh mục test và schema đồng bộ, tại `1.4.1` cần phối hợp chặt với TT, và tại `1.5.1` cung cấp bằng chứng kỹ thuật để tránh trễ hội tụ cuối.
 
@@ -162,11 +162,11 @@ Kết luận rà soát: TK không có milestone nào vượt `100%` sau cân b�
 
 | Mã WBS | Issue / Vai trò | $E$ (h) | $D$ (d) | Nhóm CPM | Khung lịch Baseline | Đánh giá rủi ro QA, tuần thi & biện pháp kiểm soát của `TT` |
 | :-: | :---: | ---: | ---: | :---: | :---: | :--- |
-| `1.2.3` | `#19` (`R`) | 27,00 | 10 | Cận găng (`TF=1, FF=1`) | `2026-11-30 → 2026-12-04` | Vẽ ERD `SQLite 3` (`Draw.io`) và wireframe Dashboard (`Figma Free`) từ `1.2.2` (`SS + 3d`); chỉ có `1` ngày đệm trước `1.3.1` (`FS`), phải khóa schema & wireframe trước `2026-12-04`. |
-| `1.3.4` | `#20` (`A/R`) | **58,00** | **14** | **Đường găng (`TF=0`)** | `2026-12-24 → 2027-01-04` | Gói có Effort lớn nhất dự án (`58h`) và nằm trên đường găng; tải `TT` tại `M3` là `38 / 39h = 97,44%` (cận biên). Cần chốt Mock Data sớm từ `1.3.2`, chia component `Chart.js` & `react-diff-viewer-continued` với `MA` (backup FE) và `TK` (tích hợp) để giữ đúng mốc `2027-01-04`. |
-| `1.4.1` | `#23` (`A/R`) | 30,00 | 13 | Ngoài găng (`TF=2, FF=2`) | `2027-01-05 → 2027-01-10` | Sinh & làm sạch bộ `25` phiên mẫu ẩn danh (`SV_01`–`SV_05`, `14h` gán nhãn) cùng `30` Test Cases (`Pytest`, `Vitest`, `Postman`). Nhờ san tải `25h` chuẩn bị sang `M2`–`M3` và giữ **`TF = 2` ngày đệm**, `1.4.1` hoàn tất bộ 25 phiên **trước `1.4.2` đúng `2 ngày`** (`EF = 62` so với `ES_{1.4.2} = 64` trong CPM). |
-| `1.4.2` | `#21` (`A/R`) | **27,00** | **12** | **Đường găng (`TF=0`)** | `2027-01-11 → 2027-01-15` | **Điểm nóng tuần thi (`M4`):** Công suất giảm còn `5,25 h/tuần/người` (`TT` dùng `10 / 10,5h = 95,24%`), độ bất định cao nhất đường găng ($\sigma_D = 1{,}92\text{ ngày}$). Kiểm soát bằng việc nhận sẵn 25 phiên + test scripts từ `1.4.1` trước `2` ngày, chạy hồi quy offline bằng `AI_MODE=replay`, `TK` chạy test đối chiếu và `MA` vá lỗi kỹ thuật ngay trong ngày. |
-| `1.4.3` | `#22` (`R`) | 18,00 | 8 | **Đường găng (`TF=0`)** | `2027-01-16 → 2027-01-19` | Chạy trong tuần thi `M4` nhưng khởi động gối đầu `FS - 4d` trước khi `1.4.2` kết thúc 4 ngày; dùng script `pandas` dựng sẵn để xuất bảng so sánh 3 kịch bản hành vi ngay khi test chính hoàn tất, bàn giao kịp cho `1.5.2` (`FS - 5d`) và `1.5.1` (`FF + 1d`). |
+| `1.2.3` | `#19` (`R`) | 27,00 | 10 | Cận găng (`TF=1, FF=1`) | `2026-11-22 → 2026-12-01` | Vẽ ERD `SQLite 3` (`Draw.io`) và wireframe Dashboard (`Figma Free`) từ `1.2.2` (`SS + 3d`); chỉ có `1` ngày đệm trước `1.3.1` (`FS`), phải khóa schema & wireframe trước `2026-12-01`. |
+| `1.3.4` | `#20` (`A/R`) | **58,00** | **14** | **Đường găng (`TF=0`)** | `2026-12-22 → 2027-01-04` | Gói có Effort lớn nhất dự án (`58h`) và nằm trên đường găng; tải `TT` tại `M3` là `38 / 39h = 97,44%` (cận biên). Cần chốt Mock Data sớm từ `1.3.2`, chia component `Chart.js` & `react-diff-viewer-continued` với `MA` (backup FE) và `TK` (tích hợp) để giữ đúng mốc `2027-01-04`. |
+| `1.4.1` | `#23` (`A/R`) | 30,00 | 13 | Ngoài găng (`TF=2, FF=2`) | `2026-12-21 → 2027-01-02` | Sinh & làm sạch bộ `25` phiên mẫu ẩn danh (`SV_01`–`SV_05`, `14h` gán nhãn) cùng `30` Test Cases (`Pytest`, `Vitest`, `Postman`). Nhờ san tải `25h` chuẩn bị sang `M2`–`M3` và giữ **`TF = 2` ngày đệm**, `1.4.1` hoàn tất bộ 25 phiên **trước `1.4.2` đúng `2 ngày`** (`EF = 62` so với `ES_{1.4.2} = 64` trong CPM). |
+| `1.4.2` | `#21` (`A/R`) | **27,00** | **12** | **Đường găng (`TF=0`)** | `2027-01-05 → 2027-01-16` | **Điểm nóng tuần thi (`M4`):** Công suất giảm còn `5,25 h/tuần/người` (`TT` dùng `10 / 10,5h = 95,24%`), độ bất định cao nhất đường găng ($\sigma_D = 1{,}92\text{ ngày}$). Kiểm soát bằng việc nhận sẵn 25 phiên + test scripts từ `1.4.1` trước `2` ngày, chạy hồi quy offline bằng `AI_MODE=replay`, `TK` chạy test đối chiếu và `MA` vá lỗi kỹ thuật ngay trong ngày. |
+| `1.4.3` | `#22` (`R`) | 18,00 | 8 | **Đường găng (`TF=0`)** | `2027-01-13 → 2027-01-20` | Chạy trong tuần thi `M4` nhưng khởi động gối đầu `FS - 4d` trước khi `1.4.2` kết thúc 4 ngày; dùng script `pandas` dựng sẵn để xuất bảng so sánh 3 kịch bản hành vi ngay khi test chính hoàn tất, bàn giao kịp cho `1.5.2` (`FS - 5d`) và `1.5.1` (`FF + 1d`). |
 
 - **Tổng hợp tải cá nhân của `TT`:** Tổng Demand sau cân bằng của `TT` là **`91,00 / 118,50h` (`76,79%` — vùng tối ưu)**, không có milestone nào vượt `100%` (`M1: 47,86%`, `M2: 68,38%`, `M3: 97,44%`, `M4: 95,24%`, `M5: 85,71%`). Điểm nhạy cảm nhất là cặp gói găng `1.3.4` (`58h`, `14d`) và `1.4.2` (`27h`, `12d`, tuần thi), được bảo vệ trực tiếp bởi `2` ngày đệm bàn giao dữ liệu từ `1.4.1` (`TF = 2`) và cơ chế `Replay Log JSON`.
 

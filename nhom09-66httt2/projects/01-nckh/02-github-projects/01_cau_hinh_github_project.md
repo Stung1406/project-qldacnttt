@@ -14,13 +14,13 @@
 
 | Milestone | Phạm vi | Hạn hoàn thành |
 |---|---|---:|
-| GĐ1 - 1.1 Khởi tạo & Nghiên cứu | Khởi tạo, nghiên cứu và chỉ số | 2026-11-18 |
-| GĐ2 - 1.2 Phân tích & Thiết kế | SRS, kiến trúc, CSDL và UI/UX | 2026-12-04 |
+| GĐ1 - 1.1 Khởi tạo & Nghiên cứu | Khởi tạo, nghiên cứu và chỉ số | 2026-11-20 |
+| GĐ2 - 1.2 Phân tích & Thiết kế | SRS, kiến trúc, CSDL và UI/UX | 2026-12-02 |
 | GĐ3 - 1.3 Xây dựng Prototype | Nền tảng, các module và Dashboard | 2027-01-04 |
-| GĐ4 - 1.4 Kiểm thử & Đánh giá | Dữ liệu mẫu, kiểm thử và phân tích | 2027-01-19 |
+| GĐ4 - 1.4 Kiểm thử & Đánh giá | Dữ liệu mẫu, kiểm thử và phân tích | 2027-01-20 |
 | GĐ5 - 1.5 Tổng kết & Bàn giao | Báo cáo, demo, nghiệm thu và nộp bài | 2027-01-31 |
 
-*(Cập nhật ngày `2026-12-23`: Lịch triển khai toàn dự án được chuẩn hóa đúng **3 tháng tròn bắt đầu từ đầu tháng 11 (`2026-11-02` → `2027-01-31`, 91 ngày)**, phân bổ nối tiếp bậc thang Finish-to-Start không chồng lấn trên Roadmap theo tỷ lệ Estimate/Duration và khớp hạn 5 Milestone.)*
+*(Cập nhật Task 04 ngày `2026-12-24`: Lịch triển khai toàn dự án giữ nguyên **khung 3 tháng (`2026-11-02` → `2027-01-31`, 91 ngày)**, đồng bộ trực tiếp theo Schedule Baseline PDM/CPM trong `04-lich-bieu-va-duong-gang/` (`D_CP = 91` ngày, 11 gói đường găng gắn nhãn `critical-path`), hạn 5 Milestone khớp $EF$ gói cuối từng giai đoạn.)*
 
 ## 3. Labels
 
