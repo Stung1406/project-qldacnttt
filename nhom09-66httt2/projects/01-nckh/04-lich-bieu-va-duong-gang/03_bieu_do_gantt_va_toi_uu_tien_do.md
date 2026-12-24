@@ -143,3 +143,66 @@ Gói kỹ thuật có $\sigma_E$ lớn nhất trên đường găng là **`1.3.2
 | `1.5.1` | R - `#14` | `2027-01-20` → `2027-01-24` | Không găng (`TF=2`) | Cung cấp bằng chứng kỹ thuật, log test và kết quả đo lường cho `ĐA`; không tự kết luận phần học thuật; bảo đảm báo cáo hoàn tất trước `1.5.3` ngày `2027-01-31`. |
 
 Kết luận rà soát: TK không có milestone nào vượt `100%` sau cân bằng nguồn lực; trong gói `1.3.3` cần giữ danh mục test và schema đồng bộ, tại `1.4.1` cần phối hợp chặt với TT, và tại `1.5.1` cung cấp bằng chứng kỹ thuật để tránh trễ hội tụ cuối.
+
+---
+
+## 5. Mục 5 - Rà Soát Tác Động Chi Phí, Rủi Ro QA & Lịch Tuần Thi Của `TT`
+
+> **Người phụ trách rà soát:** Nguyễn Thanh Thúy — MSV `2451160835` — Dev/QA (`TT`, GitHub: `thuyst45-pixel`)
+
+### 5.1. Đối chiếu tác động chi phí khi nén tiến độ với `05_du_toan_chi_phi_va_ha_tang.md`
+
+- **Giữ nguyên chi phí tiền mặt trực tiếp `0 VNĐ`:** Theo `05_du_toan_chi_phi_va_ha_tang.md` (Mục 3.1), Phương án Tối ưu chi phí (Baseline) có tổng chi phí trực tiếp bằng **`0 VNĐ`** trên 05 laptop cá nhân (`460,00` giờ máy cơ sở / `529,00` giờ gồm `15%` dự phòng) và bộ công nghệ mã nguồn mở cố định (`React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued`, `Python 3.11 + FastAPI + pydantic + pandas + difflib`, `SQLite 3`, `Pytest + Vitest + Postman`, `Google Gemini API (gemini-2.5-flash, Free Tier)` kèm `Replay Log JSON`).
+- **Tác động của Phương án 3 (Fast Tracking + Crashing nội bộ):**
+  - *Fast Tracking* (`1.3.2 -> 1.3.4` và `1.3.2 -> 1.4.1` đều dùng `FS - 4d`): Sử dụng Mock Data, API Contract và JSON schema/seed đóng băng sớm trên `localhost`, không phát sinh công cụ mới hay chi phí tiền mặt (`0 VNĐ`).
+  - *Crashing nội bộ* (`ĐA` hỗ trợ `1.3.4` thêm `+6h`, `ST` hỗ trợ `1.4.1` thêm `+5h`): Tận dụng quỹ giờ dư tải nội bộ (`ĐA` đạt `92,5 / 111 = 83,33%`; `ST` đạt `60,5 / 111 = 54,50%`), không thuê ngoài và không làm thay đổi dự toán tiền mặt (`0 VNĐ`; nhân công quy đổi vẫn tính trên đơn giá giả định phi tiền mặt).
+  - *Kiểm soát quota AI khi chạy QA gấp:* Trong giai đoạn `1.4.1`–`1.4.2`, hệ thống đặt mặc định **`AI_MODE=replay`** (`Replay Log JSON`) để chạy hồi quy `Pytest`/`Vitest`/`Postman` không chạm ngưỡng `10` RPM / `250.000` TPM / `250–500` RPD của `Gemini API Free Tier` (chỉ gọi live khi xác minh các ca cuối), bảo đảm chi phí trực tiếp vẫn là **`0 VNĐ`**.
+
+### 5.2. Rà soát 05 gói công việc trọng tâm của `TT` & kiểm soát lịch tuần thi (`M4`–`M5`)
+
+| Mã WBS | Issue / Vai trò | $E$ (h) | $D$ (d) | Nhóm CPM | Khung lịch Baseline | Đánh giá rủi ro QA, tuần thi & biện pháp kiểm soát của `TT` |
+| :-: | :---: | ---: | ---: | :---: | :---: | :--- |
+| `1.2.3` | `#19` (`R`) | 27,00 | 10 | Cận găng (`TF=1, FF=1`) | `2026-11-30 → 2026-12-04` | Vẽ ERD `SQLite 3` (`Draw.io`) và wireframe Dashboard (`Figma Free`) từ `1.2.2` (`SS + 3d`); chỉ có `1` ngày đệm trước `1.3.1` (`FS`), phải khóa schema & wireframe trước `2026-12-04`. |
+| `1.3.4` | `#20` (`A/R`) | **58,00** | **14** | **Đường găng (`TF=0`)** | `2026-12-24 → 2027-01-04` | Gói có Effort lớn nhất dự án (`58h`) và nằm trên đường găng; tải `TT` tại `M3` là `38 / 39h = 97,44%` (cận biên). Cần chốt Mock Data sớm từ `1.3.2`, chia component `Chart.js` & `react-diff-viewer-continued` với `MA` (backup FE) và `TK` (tích hợp) để giữ đúng mốc `2027-01-04`. |
+| `1.4.1` | `#23` (`A/R`) | 30,00 | 13 | Ngoài găng (`TF=2, FF=2`) | `2027-01-05 → 2027-01-10` | Sinh & làm sạch bộ `25` phiên mẫu ẩn danh (`SV_01`–`SV_05`, `14h` gán nhãn) cùng `30` Test Cases (`Pytest`, `Vitest`, `Postman`). Nhờ san tải `25h` chuẩn bị sang `M2`–`M3` và giữ **`TF = 2` ngày đệm**, `1.4.1` hoàn tất bộ 25 phiên **trước `1.4.2` đúng `2 ngày`** (`EF = 62` so với `ES_{1.4.2} = 64` trong CPM). |
+| `1.4.2` | `#21` (`A/R`) | **27,00** | **12** | **Đường găng (`TF=0`)** | `2027-01-11 → 2027-01-15` | **Điểm nóng tuần thi (`M4`):** Công suất giảm còn `5,25 h/tuần/người` (`TT` dùng `10 / 10,5h = 95,24%`), độ bất định cao nhất đường găng ($\sigma_D = 1{,}92\text{ ngày}$). Kiểm soát bằng việc nhận sẵn 25 phiên + test scripts từ `1.4.1` trước `2` ngày, chạy hồi quy offline bằng `AI_MODE=replay`, `TK` chạy test đối chiếu và `MA` vá lỗi kỹ thuật ngay trong ngày. |
+| `1.4.3` | `#22` (`R`) | 18,00 | 8 | **Đường găng (`TF=0`)** | `2027-01-16 → 2027-01-19` | Chạy trong tuần thi `M4` nhưng khởi động gối đầu `FS - 4d` trước khi `1.4.2` kết thúc 4 ngày; dùng script `pandas` dựng sẵn để xuất bảng so sánh 3 kịch bản hành vi ngay khi test chính hoàn tất, bàn giao kịp cho `1.5.2` (`FS - 5d`) và `1.5.1` (`FF + 1d`). |
+
+- **Tổng hợp tải cá nhân của `TT`:** Tổng Demand sau cân bằng của `TT` là **`91,00 / 118,50h` (`76,79%` — vùng tối ưu)**, không có milestone nào vượt `100%` (`M1: 47,86%`, `M2: 68,38%`, `M3: 97,44%`, `M4: 95,24%`, `M5: 85,71%`). Điểm nhạy cảm nhất là cặp gói găng `1.3.4` (`58h`, `14d`) và `1.4.2` (`27h`, `12d`, tuần thi), được bảo vệ trực tiếp bởi `2` ngày đệm bàn giao dữ liệu từ `1.4.1` (`TF = 2`) và cơ chế `Replay Log JSON`.
+
+---
+
+## 6. Mục 6 - Giải Đáp 10 Câu Hỏi Tự Đánh Giá Nhanh (Mục 15 Đề Bài TH4)
+
+1. **Vì sao khi quy đổi $E \to D$ (ví dụ `1.4.2` hay `1.5.3`) không chia cho `8 giờ/ngày`?**
+   - Vì sinh viên học song song nhiều môn, không làm việc toàn thời gian `8h/ngày` cho đồ án; với `Focus Factor = 0,75`, quỹ khả dụng thực tế chỉ `9,00–9,75 h/tuần` ở tuần thường (`M1`–`M3`) và giảm xuống `5,25 h/tuần` trung bình ở tuần ôn/thi (`M4`–`M5`). Dùng công thức $D = \lceil (E / \sum \text{Available/tuần}) \times 7 \rceil$: gói `1.4.2` ($E=27{,}00\text{h}$, 3 người A/R tuần thi tổng `15,75 h/tuần`) cho $D = \lceil (27 / 15{,}75) \times 7 \rceil = \mathbf{12\text{ ngày lịch}}$ (chia cho `8h/ngày` sẽ sai thành `4` ngày); gói `1.5.3` (lõi PM `6,00h`, `ST` tuần thi `5,25 h/tuần`) cho $D = \lceil (6 / 5{,}25) \times 7 \rceil = \mathbf{8\text{ ngày lịch}}$.
+
+2. **Phân biệt `Total Float (TF)` và `Free Float (FF)` qua ví dụ cụ thể `1.2.2` (`TF = 1`, `FF = 0`)?**
+   - **`TF` (`LS - ES`):** Khoảng thời gian tối đa gói có thể trễ mà **không làm trễ hạn chót toàn dự án** (`Day 91`). **`FF` ($\min (ES_j - \Delta_{ij}) - ES_i$):** Khoảng thời gian tối đa gói có thể trễ mà **không làm chậm `ES` của bất kỳ hậu nhiệm trực tiếp nào** (luôn có $0 \le FF \le TF$).
+   - Tại `1.2.2` (`#15`): $ES=17, LS=18 \implies \mathbf{TF = 1\text{ ngày}}$, nhưng hậu nhiệm `1.2.3` nối qua `SS+3d` ($ES_{1.2.3}=20$) và `1.3.1` qua `FS` ($ES_{1.3.1}=31$) nên $FF = \min(20-3,\; 31-9) - 17 = \mathbf{0\text{ ngày}}$. Nghĩa là `1.2.2` trễ `1` ngày thì tổng dự án chưa trễ hạn chót `Day 91`, nhưng sẽ **đẩy lùi ngay $ES$ của `1.2.3`** từ `Day 20` sang `Day 21`.
+
+3. **Nếu gói ngoài găng `1.4.1` (`TF = 2` ngày) bị trễ `7` ngày thì dự án có bị trễ không, và trễ bao nhiêu ngày?**
+   - **Có**, dự án bị **trễ `7 - 2 = 5 ngày`** (tổng thời lượng tăng từ `91` lên **`96` ngày**).
+   - Vì `1.4.1` có $ES=49, EF=62, LS=51, LF=64$ ($TF=2$); trễ `7` ngày đẩy $EF_{1.4.1}$ từ `62` lên `69`, làm hậu nhiệm găng `1.4.2` (`FS`) phải dời $ES_{1.4.2}$ từ `64` lên `69` (`+5` ngày), kéo theo chuỗi `1.4.2 -> 1.4.3 -> 1.5.2 -> 1.5.3` trễ `5` ngày và biến `1.4.1` thành đường găng mới.
+
+4. **Vì sao khi cần nén tiến độ (`Crashing` / `Fast Tracking`) chỉ tập trung nén các gói nằm trên Đường găng?**
+   - Vì tổng thời lượng dự án $T_{\text{dự án}}$ do chuỗi công việc dài nhất (Đường găng, $TF = 0$) quyết định. Các gói ngoài găng ($TF > 0$) chạy song song và còn dự trữ thời gian nên rút ngắn chúng **không làm giảm $T_{\text{dự án}}$** mà chỉ gây lãng phí công sức. Khi `1.3.2` trễ `+7d` (`T = 98d`), mọi biện pháp rút ngắn bắt buộc phải tác động vào chuỗi găng (`1.3.2 -> 1.3.4 -> 1.4.2 -> 1.4.3 -> 1.5.2 -> 1.5.3`) và chỉ mở rộng sang nhánh song song khi nhánh đó trở thành đường găng mới.
+
+5. **Khi `Crashing` bằng cách điều động nhân sự nội bộ, phải kiểm tra ngưỡng `Utilization <= 100%` như thế nào?**
+   - Phải cộng giờ tăng thêm vào Demand của thành viên được điều động ở đúng Milestone đó và toàn dự án, bảo đảm `Utilization = Demand / Available Hours <= 100%` (đặc biệt tại `M4`–`M5` tuần thi chỉ có `5,25 h/tuần/người`). Trong Phương án 3, sau khi cộng `+6h` cho `ĐA` ở `1.3.4` và `+5h` cho `ST` ở `1.4.1`, tải toàn kỳ của `ĐA` là `92,5 / 111 = 83,33% < 100%` và của `ST` là `60,5 / 111 = 54,50% < 100%` nên mới khả thi về mặt nhân lực.
+
+6. **Vì sao trong bài toán nén `1.3.4` và `1.4.1` lại xuất hiện hiện tượng 2 đường găng song song, và rủi ro quản lý là gì?**
+   - Khi `1.3.2` trễ `+7d` (`T=98d`), nếu chỉ nén `1.3.2 -> 1.3.4 (FS - 4d)` thì `T` chỉ giảm về `96d` vì nhánh `1.4.1` lập tức chạm $TF=0$ và chặn `1.4.2`. Để kéo về `91d` ở Phương án 3, phải nén đồng thời cả `1.3.4` (`14 -> 11d`) và `1.4.1` (`13 -> 11d`), khiến **cả hai nhánh qua `1.3.4` và `1.4.1` cùng có $TF = 0$** trước khi hội tụ tại `1.4.2`. Rủi ro: xác suất trễ hạn tăng vì **chỉ cần 1 trong 2 nhánh** bị trễ thì toàn dự án sẽ trễ theo, đòi hỏi giám sát song song cả UI Dashboard (`1.3.4`) lẫn Dataset (`1.4.1`).
+
+7. **Vì sao khi tính độ lệch chuẩn dự án $\sigma_{CP}$ chỉ cộng phương sai $\sigma_{D,i}^2$ của các gói trên Đường găng mà không cộng cả 16 gói?**
+   - Vì đường găng là chuỗi công việc nối tiếp quyết định trực tiếp phân phối của tổng thời lượng $T_{\text{dự án}}$; các gói ngoài găng có $TF > 0$ không trực tiếp kéo dài $T_{\text{dự án}}$, nếu cộng toàn bộ 16 gói sẽ tính trùng phương sai các nhánh song song và thổi phồng bất định. Theo PERT–CPM, tổng phương sai đường găng chỉ lấy trên **11 gói găng** (`1.1.1`, `1.1.2`, `1.1.3`, `1.2.1`, `1.3.1`, `1.3.2`, `1.3.4`, `1.4.2`, `1.4.3`, `1.5.2`, `1.5.3`): $\sum \sigma_{D,i}^2 = \mathbf{19{,}243\text{ ngày}^2} \implies \sigma_{CP} = \sqrt{19{,}243} = \mathbf{4{,}39\text{ ngày}}$.
+
+8. **Vì sao nhóm ưu tiên chọn `Fast Tracking` trước khi đã chốt API Contract và trong điều kiện thiếu ngân sách?**
+   - Vì ngân sách trực tiếp của dự án bị ràng buộc **`0 VNĐ`** (`05_du_toan_chi_phi_va_ha_tang.md`), nhóm không thể chi tiền thuê thêm nhân sự hay mua công cụ/API thương mại để Crashing từ bên ngoài. Đồng thời, khi API Contract, Mock Data và JSON Schema đã đóng băng sớm từ `1.3.2` (`Day 41` / `Day 49`), rủi ro phải làm lại (*rework*) do chạy song song giảm xuống mức thấp; nhờ đó `Fast Tracking` (`1.3.2 -> 1.3.4` và `1.3.2 -> 1.4.1` với `FS - 4d`) giúp rút ngay **`-4 ngày`** (`98d -> 94d`) với chi phí **`0 VNĐ`** trước khi dùng `Crashing` nội bộ rút tiếp `3` ngày về `91d`.
+
+9. **Nguyên tắc đồng bộ `Start Date` / `Target Date` giữa Schedule Baseline và GitHub Project `#13` là gì?**
+   - Mọi thay đổi về `Start Date`, `Target Date`, `Milestone Due Date` và liên kết `Depends on` trên `03_bieu_do_gantt_va_toi_uu_tien_do.md` phải được **cập nhật đồng bộ 1-1** lên các trường ngày trên **GitHub Project `#13`** và bảng ánh xạ `02_bang_anh_xa_wbs_issues.md` (giữ nguyên `Estimate E` = `460h`). Không để chênh lệch giữa tài liệu Gantt (`2026-11-02 → 2027-01-31`) và Roadmap View trên GitHub.
+
+10. **Vì sao sau khi nén tiến độ bắt buộc phải tính lại Đường găng mới bằng Forward Pass và Backward Pass?**
+    - Vì khi rút ngắn thời lượng các gói găng hoặc chèn *lead* (`FS - 4d`), dự trữ $TF$ của các nhánh song song/cận găng (`TF = 1` hoặc `TF = 2`) bị thu hẹp hoặc bằng `0`, làm đường găng dịch chuyển hoặc tách đôi. Minh chứng trực tiếp tại Mục 2.2: nếu không tính lại CPM khi nén `1.3.2 -> 1.3.4 (FS - 4d)`, ta dễ nhầm là giảm được `4` ngày (`94d`), nhưng sau khi duyệt xuôi/ngược lại thì nhánh `1.4.1` trở thành đường găng mới chặn ở **`96` ngày**; tương tự ở Phương án 2, nhánh `1.4.1`/`1.5.1` trở thành đường găng mới chặn ở **`94` ngày**; còn Phương án 3 xuất hiện **2 đường găng song song**.
+
