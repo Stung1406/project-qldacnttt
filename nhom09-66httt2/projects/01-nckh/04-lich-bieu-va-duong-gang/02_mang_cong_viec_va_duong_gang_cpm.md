@@ -95,56 +95,67 @@ Từ tập $\Delta_{ij}$ trên mạng có hướng không chu trình (DAG), th�
 
 ```mermaid
 flowchart LR
-    classDef crit fill:#fde8e8,stroke:#B60205,stroke-width:2.5px,color:#7f1d1d;
-    classDef norm fill:#f8fafc,stroke:#475569,stroke-width:1.5px,color:#0f172a;
+    W111["1.1.1 Khởi tạo và lập KH<br/>D=12, 0-12, TF=0"]
+    W112["1.1.2 Tổng quan tài liệu<br/>D=13, 2-15, TF=0"]
+    W113["1.1.3 Bộ chỉ số đánh giá<br/>D=6, 13-19, TF=0"]
+    W121["1.2.1 Khảo sát và SRS<br/>D=14, 17-31, TF=0"]
+    W122["1.2.2 Kiến trúc và AI Log<br/>D=9, 17-26, TF=1, FF=0"]
+    W123["1.2.3 ERD và UI-UX<br/>D=10, 20-30, TF=1"]
+    W131["1.3.1 Thiết lập môi trường<br/>D=8, 31-39, TF=0"]
+    W132["1.3.2 Module dấu vết và AI<br/>D=11, 39-50, TF=0"]
+    W133["1.3.3 Module tính chỉ số<br/>D=13, 41-54, TF=1"]
+    W134["1.3.4 Dashboard GV<br/>D=14, 50-64, TF=0"]
+    W141["1.4.1 Dữ liệu mẫu và Test Plan<br/>D=13, 49-62, TF=2"]
+    W142["1.4.2 Kiểm thử và sửa lỗi<br/>D=12, 64-76, TF=0"]
+    W143["1.4.3 Phân tích thực nghiệm<br/>D=8, 72-80, TF=0"]
+    W151["1.5.1 Báo cáo NCKH<br/>D=13, 68-81, TF=2"]
+    W152["1.5.2 Slide và Demo<br/>D=8, 75-83, TF=0"]
+    W153["1.5.3 Nghiệm thu và Nộp bài<br/>D=8, 83-91, TF=0"]
 
-    W111["1.1.1 Khởi tạo & KH (D=12 | 0..12 | TF=0)"]:::crit
-    W112["1.1.2 Tổng quan tài liệu (D=13 | 2..15 | TF=0)"]:::crit
-    W113["1.1.3 Bộ chỉ số đánh giá (D=6 | 13..19 | TF=0)"]:::crit
-    W121["1.2.1 Khảo sát & SRS (D=14 | 17..31 | TF=0)"]:::crit
-    W122["1.2.2 Kiến trúc & AI Log (D=9 | 17..26 | TF=1, FF=0)"]:::norm
-    W123["1.2.3 ERD & UI/UX (D=10 | 20..30 | TF=1)"]:::norm
-    W131["1.3.1 Thiết lập môi trường (D=8 | 31..39 | TF=0)"]:::crit
-    W132["1.3.2 Module dấu vết & AI (D=11 | 39..50 | TF=0)"]:::crit
-    W133["1.3.3 Module tính chỉ số (D=13 | 41..54 | TF=1)"]:::norm
-    W134["1.3.4 Dashboard GV (D=14 | 50..64 | TF=0)"]:::crit
-    W141["1.4.1 Dữ liệu mẫu & Test Plan (D=13 | 49..62 | TF=2)"]:::norm
-    W142["1.4.2 Kiểm thử & sửa lỗi (D=12 | 64..76 | TF=0)"]:::crit
-    W143["1.4.3 Phân tích thực nghiệm (D=8 | 72..80 | TF=0)"]:::crit
-    W151["1.5.1 Báo cáo NCKH (D=13 | 68..81 | TF=2)"]:::norm
-    W152["1.5.2 Slide & Demo (D=8 | 75..83 | TF=0)"]:::crit
-    W153["1.5.3 Nghiệm thu & Nộp bài (D=8 | 83..91 | TF=0)"]:::crit
+    W111 ==>|SS+2| W112
+    W111 -->|FS| W113
+    W112 ==>|FS-2| W113
+    W111 -->|FS| W121
+    W113 ==>|FS-2| W121
+    W113 -->|SS+4| W122
+    W122 -->|SS+3| W123
+    W121 ==>|FS| W131
+    W122 -->|FS| W131
+    W123 -->|FS| W131
+    W131 ==>|FS| W132
+    W131 -->|FS| W133
+    W132 -->|SS+2| W133
+    W132 ==>|FS| W134
+    W133 -->|FS-5| W134
+    W123 -->|FS| W141
+    W132 -->|FS-1| W141
+    W134 ==>|FS| W142
+    W141 -->|FS| W142
+    W142 ==>|FS-4| W143
+    W112 -->|FS| W151
+    W141 -->|FS| W151
+    W142 -->|SS+4| W151
+    W143 -->|FF+1| W151
+    W134 -->|FS| W152
+    W143 ==>|FS-5| W152
+    W151 -->|FS| W153
+    W152 ==>|FS| W153
 
-    W111 -->|"SS+2"| W112
-    W111 -->|"FS"| W113
-    W112 -->|"FS-2"| W113
-    W111 -->|"FS"| W121
-    W113 -->|"FS-2"| W121
-    W113 -->|"SS+4"| W122
-    W122 -->|"SS+3"| W123
-    W121 -->|"FS"| W131
-    W122 -->|"FS"| W131
-    W123 -->|"FS"| W131
-    W131 -->|"FS"| W132
-    W131 -->|"FS"| W133
-    W132 -->|"SS+2"| W133
-    W132 -->|"FS"| W134
-    W133 -->|"FS-5"| W134
-    W123 -->|"FS"| W141
-    W132 -->|"FS-1"| W141
-    W134 -->|"FS"| W142
-    W141 -->|"FS"| W142
-    W142 -->|"FS-4"| W143
-    W112 -->|"FS"| W151
-    W141 -->|"FS"| W151
-    W142 -->|"SS+4"| W151
-    W143 -->|"FF+1"| W151
-    W134 -->|"FS"| W152
-    W143 -->|"FS-5"| W152
-    W151 -->|"FS"| W153
-    W152 -->|"FS"| W153
+    classDef crit fill:#fde8e8,stroke:#B60205,stroke-width:2.5px,color:#7f1d1d
+    classDef norm fill:#f8fafc,stroke:#475569,stroke-width:1.5px,color:#0f172a
+    class W111,W112,W113,W121,W131,W132,W134,W142,W143,W152,W153 crit
+    class W122,W123,W133,W141,W151 norm
 
-    linkStyle 0,2,4,7,10,13,17,19,25,27 stroke:#B60205,stroke-width:2.5px,color:#B60205;
+    linkStyle 0 stroke:#B60205,stroke-width:2.5px
+    linkStyle 2 stroke:#B60205,stroke-width:2.5px
+    linkStyle 4 stroke:#B60205,stroke-width:2.5px
+    linkStyle 7 stroke:#B60205,stroke-width:2.5px
+    linkStyle 10 stroke:#B60205,stroke-width:2.5px
+    linkStyle 13 stroke:#B60205,stroke-width:2.5px
+    linkStyle 17 stroke:#B60205,stroke-width:2.5px
+    linkStyle 19 stroke:#B60205,stroke-width:2.5px
+    linkStyle 25 stroke:#B60205,stroke-width:2.5px
+    linkStyle 27 stroke:#B60205,stroke-width:2.5px
 ```
 
 ---

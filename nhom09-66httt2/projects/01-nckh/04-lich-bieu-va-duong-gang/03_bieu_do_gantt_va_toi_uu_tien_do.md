@@ -17,31 +17,31 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
 
-    section GĐ1 - 1.1 Khởi tạo & Nghiên cứu
-    1.1.1 Xác định mục tiêu, phạm vi & lập KH :crit, w111, 2026-11-02, 12d
+    section GĐ1 - 1.1 Khởi tạo và Nghiên cứu
+    1.1.1 Xác định mục tiêu - phạm vi và lập KH :crit, w111, 2026-11-02, 12d
     1.1.2 Nghiên cứu tổng quan tài liệu :crit, w112, 2026-11-04, 13d
-    1.1.3 Xây dựng bộ tiêu chí & chỉ số :crit, w113, 2026-11-15, 6d
+    1.1.3 Xây dựng bộ tiêu chí và chỉ số :crit, w113, 2026-11-15, 6d
 
-    section GĐ2 - 1.2 Phân tích & Thiết kế
-    1.2.1 Khảo sát nhu cầu & đặc tả SRS :crit, w121, 2026-11-19, 14d
-    1.2.2 Thiết kế kiến trúc & luồng dữ liệu :w122, 2026-11-19, 9d
-    1.2.3 Thiết kế CSDL (ERD) & UI/UX Dashboard :w123, 2026-11-22, 10d
+    section GĐ2 - 1.2 Phân tích và Thiết kế
+    1.2.1 Khảo sát nhu cầu và đặc tả SRS :crit, w121, 2026-11-19, 14d
+    1.2.2 Thiết kế kiến trúc và luồng dữ liệu :w122, 2026-11-19, 9d
+    1.2.3 Thiết kế CSDL ERD và UI-UX Dashboard :w123, 2026-11-22, 10d
 
     section GĐ3 - 1.3 Xây dựng Prototype
-    1.3.1 Thiết lập môi trường & khung dự án :crit, w131, 2026-12-03, 8d
-    1.3.2 Module thu thập dấu vết bài làm & AI :crit, w132, 2026-12-11, 11d
-    1.3.3 Module phân tích & tính toán chỉ số :w133, 2026-12-13, 13d
+    1.3.1 Thiết lập môi trường và khung dự án :crit, w131, 2026-12-03, 8d
+    1.3.2 Module thu thập dấu vết bài làm và AI :crit, w132, 2026-12-11, 11d
+    1.3.3 Module phân tích và tính toán chỉ số :w133, 2026-12-13, 13d
     1.3.4 Dashboard cho giảng viên :crit, w134, 2026-12-22, 14d
 
-    section GĐ4 - 1.4 Kiểm thử & Đánh giá
-    1.4.1 Dữ liệu mẫu & kịch bản kiểm thử :w141, 2026-12-21, 13d
-    1.4.2 Kiểm thử, đo lường & hiệu chỉnh :crit, w142, 2027-01-05, 12d
+    section GĐ4 - 1.4 Kiểm thử và Đánh giá
+    1.4.1 Dữ liệu mẫu và kịch bản kiểm thử :w141, 2026-12-21, 13d
+    1.4.2 Kiểm thử - đo lường và hiệu chỉnh :crit, w142, 2027-01-05, 12d
     1.4.3 Phân tích kết quả thực nghiệm :crit, w143, 2027-01-13, 8d
 
-    section GĐ5 - 1.5 Tổng kết & Bàn giao
+    section GĐ5 - 1.5 Tổng kết và Bàn giao
     1.5.1 Viết báo cáo tổng kết NCKH :w151, 2027-01-09, 13d
-    1.5.2 Chuẩn bị slide & kịch bản demo :crit, w152, 2027-01-16, 8d
-    1.5.3 Nghiệm thu nội bộ & nộp bài :crit, w153, 2027-01-24, 8d
+    1.5.2 Chuẩn bị slide và kịch bản demo :crit, w152, 2027-01-16, 8d
+    1.5.3 Nghiệm thu nội bộ và nộp bài :crit, w153, 2027-01-24, 8d
 ```
 
 Danh sách gói găng được đánh dấu `crit`: `1.1.1`, `1.1.2`, `1.1.3`, `1.2.1`, `1.3.1`, `1.3.2`, `1.3.4`, `1.4.2`, `1.4.3`, `1.5.2`, `1.5.3`.
