@@ -54,7 +54,13 @@
 ### 3.1. Nguyên tắc kiểm soát phạm vi
 - Mọi thay đổi liên quan đến bộ chỉ số đánh giá, tính năng thu thập dấu vết/tương tác AI, Dashboard giảng viên hoặc các gói WBS đã chốt phải đi qua quy trình Yêu cầu thay đổi (**Change Request - CR**).
 - Ngăn chặn hiện tượng thêm tính năng tùy tiện (Scope Creep), ví dụ tự ý mở rộng sang xây dựng LMS hoàn chỉnh hay huấn luyện LLM riêng ngoài phạm vi đã duyệt.
-- Bộ Tech Stack thống nhất làm đường cơ sở kỹ thuật của dự án gồm: giao diện **React 18 + TypeScript + Vite + Chart.js**; backend và xử lý dữ liệu **Python 3.11 + FastAPI + pandas**; cơ sở dữ liệu **SQLite 3**; tích hợp AI **Google Gemini API Free Tier**, kèm **Replay Log JSON** để phát lại/kiểm thử khi API không khả dụng hoặc bị giới hạn.
+- Bộ Tech Stack thống nhất làm đường cơ sở kỹ thuật của dự án gồm:
+  - **Giao diện & biểu đồ:** `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued` (trên `Node.js 20.x LTS`).
+  - **Backend & phân tích dữ liệu:** `Python 3.11 + FastAPI + pydantic + pandas + difflib`.
+  - **Cơ sở dữ liệu:** `SQLite 3` (`src/database/app.db`).
+  - **Tích hợp AI tạo sinh:** `Google Gemini API (gemini-2.5-flash, Free Tier)`; chế độ mặc định và fallback cục bộ duy nhất là `Replay Log JSON` (`AI_MODE=replay`, `0 VNĐ`).
+  - **Phân loại 4 nhóm mục đích prompt:** pipeline 2 lớp cố định gồm Lớp 1 `Rule-based Keyword & Regex Classifier` chạy cục bộ và Lớp 2 xác minh bổ sung qua `Gemini API`.
+  - **Thiết kế, kiểm thử & tài liệu:** `Draw.io`, `Figma Free`, `Pytest`, `Vitest`, `Postman`, `OBS Studio`, `PowerPoint`, `Markdown-to-PDF`.
 - Việc thay thế, bổ sung hoặc thay đổi thành phần trong bộ Tech Stack trên phải được đề xuất và đánh giá theo quy trình CR trước khi triển khai; không tự ý chuyển sang nền tảng, dịch vụ trả phí hoặc mô hình AI tự huấn luyện ngoài phạm vi đã duyệt.
 
 ### 3.2. Các bước xử lý Yêu cầu thay đổi (Change Request)
@@ -65,4 +71,4 @@
    - Thay đổi lớn làm thay đổi sản phẩm cốt lõi (`D1`–`D5`) hoặc tiến độ: Xin ý kiến Giảng viên hướng dẫn trước khi áp dụng.
 4. **Bước 4 - Cập nhật chuẩn cơ sở & thông báo:** Sau khi được duyệt, điều chỉnh đồng bộ `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, bảng RACI và các mô tả Tech Stack liên quan; ghi nhận quyết định và nội dung thay đổi vào nhật ký thay đổi.
 
-*(Chi tiết biểu mẫu Change Request và Nhật ký thay đổi được tách riêng tại [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md) dành cho thành viên thứ 5 nếu nhóm phân công 5 tệp độc lập.)*
+Chi tiết biểu mẫu Change Request và Nhật ký thay đổi được tách riêng tại [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md) do thành viên Nguyễn Trung Kiên phụ trách.
