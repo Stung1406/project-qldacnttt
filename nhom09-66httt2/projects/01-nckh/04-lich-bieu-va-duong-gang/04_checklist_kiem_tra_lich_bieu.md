@@ -17,10 +17,10 @@
 | Hạng mục đối soát | Giá trị chuẩn kiểm chứng | Tình trạng khớp giữa `01`, `02`, `03` & Project `#13` | Ghi chú xử lý / hiệu chỉnh |
 | :--- | :--- | :---: | :--- |
 | **Phạm vi WBS & Out-of-Scope** | Đủ **16/16 gói WBS Cấp 3** (`1.1.1`–`1.5.3`) ↔ `#9`–`#24`; loại trừ `100%` 5 mục Out-of-Scope & `#25 [CR-01]` | **Khớp 100%** | Kiểm tra tại `01` Mục 2, `02` Mục 1.1, `03` Mục 3.1 và Project `#13`. |
-| **Khung thời gian & Công suất** | **91 ngày lịch** (`2026-11-02` → `2027-01-31`); tuần thường `9,00–9,75 h/w`, tuần thi `M4`–`M5` `5,25 h/w`, `Focus Factor = 0,75` | **Khớp 100%** | Kế thừa đúng `01_co_cau...` (Mục 3) & `02_bang_uoc_luong...` (Mục 5.3). |
+| **Khung thời gian & Công suất** | **91 ngày lịch** (`2026-11-02` → `2027-01-31`); tuần thường `9,00–9,75 h/w`, tuần thi `M4`–`M5` `5,25 h/w`, `Focus Factor = 0,75` | **Khớp 100%** | Kế thừa đúng `01_co_cau...` (Mục 3) & `02_bang_uoc_luong...` (Phần 6.3). |
 | **Hiệu chỉnh Effort → Duration** | `1.2.1` (`14d` lõi `17h`), `1.2.2` (`9d` Pair `MA+TK`), `1.4.1` (`13d` san tải `M3+M4`), `1.5.3` (`8d` lõi PM `6h`) | **Khớp 100%** | Thống nhất xuyên suốt `01` Mục 1.4, `02` Mục 2.1 & `03` Mục 1 & 3. *(Ghi nhận lưu ý `1h` ở `ĐA` M1 `22h` vs `23h` giữ nguyên baseline tại `01` Mục 3.2).* |
 | **Mạng PDM, CPM & Đường găng** | `28` cạnh DAG không vòng/không nút mồ côi; **11 gói găng** ($TF=0$); `1.2.2` có $FF=0 < TF=1$; $T = D_{CP} = 91\text{d}$ | **Khớp 100%** | Đã sửa đồng bộ lại ngày `Start Date`/`Target Date` trong `03` (Mục 1, 2.3, 3.1, 4.2, 5.2) để khớp tuyệt đối `ES`/`EF` ở `02`. |
-| **PERT–CPM ($Z$-score) & Nén tiến độ** | $\sum \sigma_{D,i}^2 = 19{,}243$, $\sigma_{CP} = 4{,}39\text{d}$, $Z = 0{,}00$ ($50{,}00\% < 85\%$); trễ `+7d` tại `1.3.2` (`98d` → `91d`, `0 VNĐ`) | **Khớp 100%** | Sửa mốc `94d` trong `03` Mục 2.3 thành `2027-02-03` (chính xác `94` ngày từ `2026-11-02`). |
+| **PERT–CPM ($Z$-score) & Nén tiến độ** | $\sum \sigma_{D,i}^2 = 19{,}243$, $\sigma_{CP} = 4{,}39\text{d}$, $Z = 0{,}00$ ($50{,}00\% < 85\%$); trễ `+7d` tại `1.3.2` (`98d` → `91d`, `0 VNĐ`); đồng bộ 2 chiều với báo cáo PERT chuẩn hóa (`[task03-pert]`): **`3/4` gói rủi ro Cao ($\sigma_E \ge 4{,}00$h: `1.3.2`, `1.3.4`, `1.4.2`) nằm trên Đường găng (`TF=0`)**, gói còn lại (`1.3.3`) là **Cận găng (`TF=1`)** | **Khớp 100%** | Đã đối soát 2 chiều giữa `02_bang_uoc_luong_pert_wbs.md` (Phần 4–5) với `02` (Mục 4.3, `99a9956`) và `03` (Mục 5.2, `8cc4359`); sửa mốc `94d` trong `03` Mục 2.3 thành `2027-02-03`. |
 | **GitHub Project #13, Milestones & Labels** | 16 Issues `#9`–`#24` khớp Schedule Baseline; 5 Milestones (`2026-11-20`, `12-02`, `01-04`, `01-20`, `01-31`); **11/11 nhãn `critical-path` (`#B60205`)** | **Khớp 100%** | Đã cập nhật trực tiếp qua `gh` CLI và đồng bộ lại `02-github-projects/01`–`03`, kèm ảnh `images/roadmap_baseline.png`. |
 
 ---
@@ -74,10 +74,10 @@
 | STT | Thành viên (`Mã` — MSV) | GitHub Login | Phần việc & rà soát lịch biểu | Commit `[task04]` xác thực | Trạng thái (`S14`) |
 | :-: | :--- | :--- | :--- | :---: | :---: |
 | 1 | **Phạm Đức Anh** (`ĐA` — `2451160746`) | `Wayto1303` | Lập `01_quan_he_phu_thuoc_va_thoi_luong.md` & rà soát lịch BA (`01` Mục 3.2) | `98c3e61` | **Đạt** |
-| 2 | **Nguyễn Thị Minh Anh** (`MA` — `2451160744`) | `minhanh137` | Lập `02_mang_cong_viec_va_duong_gang_cpm.md` & rà soát lịch Tech Lead (`02` Mục 5) | `0e7987c` | **Đạt** |
+| 2 | **Nguyễn Thị Minh Anh** (`MA` — `2451160744`) | `minhanh137` | Lập `02_mang_cong_viec_va_duong_gang_cpm.md`, rà soát lịch Tech Lead (`02` Mục 5) & đồng bộ cảnh báo 4 gói rủi ro Cao PERT–CPM | `0e7987c`, `99a9956` | **Đạt** |
 | 3 | **Nguyễn Trung Kiên** (`TK` — `2451160800`) | `kienbest` | Lập `03_bieu_do_gantt_va_toi_uu_tien_do.md` (Mục 1–4) & rà soát lịch Dev/QA (`03` Mục 4.2) | `e54596b` | **Đạt** |
-| 4 | **Nguyễn Thanh Thúy** (`TT` — `2451160835`) | `thuyst45-pixel` | Bổ sung `03` (Mục 5–6), rà soát chi phí/QA tuần thi & tạo/gắn nhãn `critical-path` trên 11 Issues | `5c2639d` | **Đạt** |
-| 5 | **Nguyễn Sơn Tùng** (`ST` — `2451160848`) | `Stung1406` | Đồng bộ Project `#13` + 5 Milestones, chụp `images/roadmap_baseline.png`, hiệu chỉnh nhất quán `03` & `02-github-projects/`, lập `04_checklist_kiem_tra_lich_bieu.md` & rà soát lịch PM | Commit nghiệm thu Nhịp 3 `[task04]` | **Đạt** |
+| 4 | **Nguyễn Thanh Thúy** (`TT` — `2451160835`) | `thuyst45-pixel` | Bổ sung `03` (Mục 5–6), rà soát chi phí/QA tuần thi, gắn nhãn `critical-path` trên 11 Issues & đồng bộ mức cảnh báo PERT cho `1.3.4`, `1.4.2` | `5c2639d`, `8cc4359` | **Đạt** |
+| 5 | **Nguyễn Sơn Tùng** (`ST` — `2451160848`) | `Stung1406` | Đồng bộ Project `#13` + 5 Milestones, chụp `images/roadmap_baseline.png`, hiệu chỉnh nhất quán `03` & `02-github-projects/`, lập `04_checklist_kiem_tra_lich_bieu.md` & rà soát lịch PM | `9936853`, `a99b4a8` *(+ commit đồng bộ cuối `[task04]`)* | **Đạt** |
 
 ### 3.2. Tự rà soát phần lịch biểu cá nhân của Nhóm trưởng / PM (`ST`)
 
@@ -90,4 +90,7 @@
 | `1.5.2` | `#9` (`A/R`) | **Găng (`TF=0`)** | `2027-01-16 → 2027-01-23` ($D=8\text{d}$) | Chạy gối đầu `FS - 5d` từ `1.4.3`, chủ trì thiết kế slide `PowerPoint` & tổng duyệt kịch bản demo `OBS Studio`. |
 | `1.5.3` | `#10` (`A/R`) | **Găng (`TF=0`)** | `2027-01-24 → 2027-01-31` ($D=8\text{d}$) | Phần lõi PM `6h` (`5,25 h/w -> 8d`): nghiệm thu nội bộ toàn bộ hồ sơ, kiểm tra kỷ luật Git & nộp bài đúng hạn `2027-01-31`. |
 
-- **Kiểm tra Utilization của `ST`:** Tải sau cân bằng Task 03 của `ST` là `90,00 / 111,00h = 81,08%` (`<= 100%` tại mọi milestone: `M1: 74,07%`, `M2: 51,85%`, `M3: 19,44%`, `M4: 85,71%`, `M5: 85,71%`). Do `M3` chỉ dùng `19,44%` (`7/36h`), `ST` còn dư `29,00h` ở `M3` nên sẵn sàng gánh phần Crashing `+5h` cho `1.4.1` trong Phương án 3 (`03` Mục 2.2) mà vẫn giữ tổng tải ở `M3` là `33,33%` và toàn dự án ở mức an toàn (`85,59% < 100%`).
+- **Kiểm tra Utilization của `ST` (khớp 100% `03_danh_gia_va_can_bang_nguon_luc.md` Bảng 2.2 & Bảng 5.2):**
+  - **Sau cân bằng (`03` Mục 5.2):** tổng `90,00 / 111,00h = 81,08%` (`<= 100%` tại mọi milestone: `M1: 66,67% [18/27]`, `M2: 74,07% [20/27]`, `M3: 97,22% [35/36]`, `M4: 76,19% [8/10,5]`, `M5: 85,71% [9/10,5]`).
+  - **Trước cân bằng (`03` Bảng 2.2 & `02` Phần 6.2):** tổng `55,50 / 111,00h = 50,00%` (riêng `M3` chỉ dùng `7/36 = 19,44%`, còn dư `29,00h`).
+  - **Khả thi Crashing `+5h` cho `1.4.1` (Phương án 3 tại `03` Mục 2.2):** trên baseline gốc nâng tải `ST` lên `60,50 / 111 = 54,50%` (`M3 = 33,33%`); trên bảng sau cân bằng nâng tổng tải toàn kỳ lên `95,00 / 111 = 85,59% < 100%` (điều chuyển `4h` công tác chuẩn bị tài liệu của `ST` từ `M3` sang `M2` đang dư `7h` để giữ `M3 <= 100%`).
