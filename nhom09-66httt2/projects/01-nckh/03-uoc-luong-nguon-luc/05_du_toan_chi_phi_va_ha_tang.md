@@ -183,11 +183,21 @@ Kiểm tra chéo theo chiều dọc các Milestone từ bảng phân bổ 16 gó
 | `M5` | `1.5` Tổng kết & Bàn giao (T13–T14) | 16,00 | 10,50 | 7,00 | 16,50 | 12,00 | **62,00** | 3.190.000 | 478.500 | 3.668.500 |
 | **Tổng** | **Toàn dự án (`1.1`–`1.5`)** | **55,50** | **115,50** | **97,00** | **86,50** | **105,50** | **460,00** | **23.420.000** | **3.513.000** | **26.933.000** |
 
+#### 3.2.4. Đối chiếu dự toán với mặt bằng thực tế thị trường IT Việt Nam
+
+| Tiêu chí đối chiếu | Giá trị của nhóm `nhom09-66httt2` | Mặt bằng tham chiếu thị trường IT Việt Nam | Kết luận đánh giá |
+| :--- | :--- | :--- | :--- |
+| **Đơn giá giờ công quy đổi** | **`45.000–60.000 VNĐ/giờ`** *(TB ~`50.913 VNĐ/giờ`)* | Khung quy đổi lương Gross **Fresher IT Việt Nam**: `8–14 triệu VNĐ/tháng` $\div 176\text{ giờ} \approx \mathbf{45.000\text{–}80.000\text{ VNĐ/giờ}}$ *(theo ITviec / TopDev Vietnam IT Market Report)*. | **Khớp trực tiếp** khung quy đổi thực tế của nhân sự Fresher IT Việt Nam, không định giá quá cao hay quá thấp. |
+| **Quy mô tổng nỗ lực ($E$)** | **`460,00` giờ cơ sở** / **`529,00` giờ kế hoạch** *(gồm `15%` dự phòng)* | Vùng chấp nhận sát thực tế của Đồ án NCKH sinh viên **Loại B (Web + AI/Data Analytics): `280–550 giờ`** *(thu gọn hợp lý từ định mức Commercial MVP doanh nghiệp `600–1.000 giờ` theo Accelerance/ISBSG)*. | **Nằm gọn trong vùng chuẩn `280–550 giờ`**, bảo đảm độ tin cậy khi triển khai trên 05 sinh viên trong 14 tuần. |
+| **Chuyển đổi dự toán thương mại / nhà nước** | Giá trị nhân công thuần giả định: `23.420.000 VNĐ` (`460,00h`) | Theo **Nghị định 73/2019/NĐ-CP**, **Thông tư 04/2020/TT-BTTTT** và **Quyết định 671/QĐ-BTTTT (2024)** cho phần mềm nội bộ: ngoài lương giờ thuần phải nhân hệ số kiểm thử/sửa lỗi `1,4`, cộng chi phí chung `65%` và thu nhập chịu thuế tính trước `6%` ($G_{PM} = G + C + TL \approx 1{,}749 \times G$). | Làm rõ ranh giới giữa **ước lượng công sức học thuật quy đổi** của nhóm với **dự toán thương mại/ngân sách nhà nước** chính thức. |
+
 ---
 
 ### 3.3. Phần C — Quỹ dự phòng rủi ro (`15%`) & Tổng dự toán ngân sách dự án
 
 Áp dụng thống nhất tỷ lệ dự phòng rủi ro **`15%`** (khớp `69,00` giờ dự phòng trên `460,00` giờ cơ sở trong `02_bang_uoc_luong_pert_wbs.md`), tách riêng dòng dự phòng cho **Chi phí trực tiếp** và **Chi phí nhân công quy đổi**:
+
+- **Căn cứ thống kê liên kết từ `02_bang_uoc_luong_pert_wbs.md`:** Tỷ lệ dự phòng `15%` (`69,00` giờ $\leftrightarrow$ `3.513.000 VNĐ` nhân công quy đổi) tương ứng **`4,52 × σ_tổng`** ($\sigma_{\text{tổng}} = 15{,}27$ giờ, $\sum V_i = 233{,}11$), bao phủ vượt cả cận trên khoảng tin cậy **`99,73%`** ($E_{\text{tổng}} + 3\sigma_{\text{tổng}} = 505{,}80$ giờ $< 529{,}00$ giờ), đủ để hấp thụ rủi ro từ 4 gói $\sigma \ge 4{,}00$ giờ (`1.3.2`: `6,00`h, `1.3.3`: `5,67`h, `1.3.4`: `5,00`h, `1.4.2`: `4,33`h — chiếm **`48,00%`** tổng phương sai) và áp lực lịch tuần thi `M4`–`M5`.
 
 | Thành phần dự toán ngân sách | Công thức / Cơ sở tính | Phương án Tối ưu chi phí *(Baseline — 0 VNĐ tiền mặt)* | Phương án Dự phòng có phí nhẹ *(Nếu phát sinh)* | Bản chất khoản mục |
 | :--- | :--- | ---: | ---: | :--- |
@@ -207,7 +217,7 @@ Kiểm tra chéo theo chiều dọc các Milestone từ bảng phân bổ 16 gó
 
 | Tình huống rủi ro tài nguyên / chi phí | Dấu hiệu nhận biết & Mức độ ảnh hưởng | Phương án thay thế miễn phí (0 VNĐ) | Gói WBS áp dụng |
 | :--- | :--- | :--- | :---: |
-| **Hết quota `Google Gemini API (gemini-2.5-flash, Free Tier)`** *(vượt RPM/RPD miễn phí)* | API trả lỗi `429 Too Many Requests` ở `1.3.2`, `1.3.3`, `1.4.2`. | Kích hoạt **fallback duy nhất đã chốt là `Replay Log JSON`**: đặt cờ cấu hình `.env` là `AI_MODE=replay` để hệ thống đọc bộ kịch bản *prompt–response* từ tệp `Replay Log JSON` chuẩn hóa cục bộ (`0` gọi API ngoài, `0 VNĐ`). | `1.3.2`, `1.3.3`, `1.4.1`, `1.4.2` |
+| **Hết quota `Google Gemini API (gemini-2.5-flash, Free Tier)`** *(vượt RPM/RPD miễn phí)* | API trả lỗi `429 Too Many Requests` ở `1.3.2`, `1.3.3`, `1.4.2`. | Bảo chứng mốc **`0 VNĐ` thực chất** trước cảnh báo rủi ro dịch vụ miễn phí: toàn bộ hệ thống chạy cục bộ (`localhost` + `SQLite 3`), không phụ thuộc nền tảng cloud miễn phí dễ ngủ đông (như Render), đồng thời cài sẵn **fallback duy nhất `AI_MODE=replay`** (`Replay Log JSON` + Lớp 1 `Rule-based Keyword & Regex Classifier` cho `1.3.3`) nên vẫn bảo đảm `100%` kiểm thử (`Pytest`, `Vitest`, `Postman`) và demo ngay khi `Google Gemini API (gemini-2.5-flash, Free Tier)` chạm ngưỡng `10 RPM / 250–500 RPD`. | `1.3.2`, `1.3.3`, `1.4.1`, `1.4.2` |
 | **Thiếu RAM trên máy 8 GB khi chạy đồng thời IDE + FE + BE** | CPU/RAM chạm ngưỡng $> 90\%$ khi mở đồng thời `Visual Studio Code`, trình duyệt, Vite dev server và FastAPI ở `M3`–`M4`. | 1. Chạy trực tiếp 02 tiến trình gọn nhẹ: Vite dev server (`src/frontend/`) và FastAPI (`src/backend/`) kết nối tệp CSDL cục bộ `SQLite 3` (`src/database/app.db`, `< 100 MB RAM`).<br>2. Bật `AI_MODE=replay` dùng `Replay Log JSON` cục bộ và đóng các ứng dụng nền không cần thiết để giải phóng RAM. | `1.3.1`–`1.4.3` |
 | **Giới hạn số file trên `Figma Free`** | Không tạo thêm được file trên team `Figma Free`. | Chuyển phần vẽ sơ đồ kiến trúc và ERD bổ sung sang `Draw.io` (không giới hạn số sơ đồ) và quản lý checklist đầu việc bằng `GitHub Projects (#13)` trên nhánh `nhom09-66httt2`. | `1.1.1`, `1.2.2`, `1.2.3` |
 | **Phát sinh chi phí ngoài kế hoạch (> 0 VNĐ)** | Thành viên đề xuất nạp credit API trả phí hay in bản cứng. | Áp dụng quy trình **Change Request (`05_kiem_soat_thay_doi_pham_vi.md`)**: chỉ được chi khi chứng minh phương án miễn phí không đáp ứng được và phải được PM cùng cả nhóm phê duyệt trước khi thực hiện. | Toàn dự án |
@@ -231,7 +241,8 @@ Kiểm tra chéo theo chiều dọc các Milestone từ bảng phân bổ 16 gó
   - Tổng giờ công từng thành viên: $\text{ST}=55{,}50$; $\text{MA}=115{,}50$; $\text{TT}=97{,}00$; $\text{ĐA}=86{,}50$; $\text{TK}=105{,}50 \rightarrow \text{Tổng } E = \mathbf{460{,}00\text{ giờ}}$.
   - Tổng giờ công theo Milestone: $\text{M1}=86{,}00$; $\text{M2}=82{,}00$; $\text{M3}=155{,}00$; $\text{M4}=75{,}00$; $\text{M5}=62{,}00 \rightarrow \text{Tổng } E = \mathbf{460{,}00\text{ giờ}}$.
   - Giờ làm sạch/gán nhãn dữ liệu ở `1.4.1`: **`14,00` giờ** (khớp công việc ẩn dòng 2 tệp `02`).
-  - Quỹ dự phòng: **`15%`** (`69,00` giờ $\leftrightarrow$ `3.513.000 VNĐ` nhân công quy đổi; `0 VNĐ` trực tiếp ở Baseline; `30.000 VNĐ` ở Phương án dự phòng có phí nhẹ).
+  - Quỹ dự phòng: **`15%`** (`69,00` giờ $\leftrightarrow$ `3.513.000 VNĐ` nhân công quy đổi, tương ứng $4{,}52 \times \sigma_{\text{tổng}}$ với $\sigma_{\text{tổng}} = 15{,}27$ giờ, vượt cận trên khoảng tin cậy `99,73%` = `505,80` giờ; `0 VNĐ` trực tiếp ở Baseline; `30.000 VNĐ` ở Phương án dự phòng có phí nhẹ).
+- [x] **Đối chiếu thực tế & bảo chứng `0 VNĐ`:** Đơn giá `45.000–60.000 VNĐ/giờ` (TB ~`50.913 VNĐ/giờ`) khớp khung Fresher IT Việt Nam và tổng nỗ lực `460,00h` / `529,00h` nằm trong vùng chuẩn Đồ án NCKH Loại B (`280–550 giờ`). Toàn bộ hệ thống chạy cục bộ (`localhost` + `SQLite 3`), không phụ thuộc cloud miễn phí dễ ngủ đông (như Render) và có fallback duy nhất `AI_MODE=replay` (`Replay Log JSON` + Lớp 1 `Rule-based Keyword & Regex Classifier`), bảo chứng `0 VNĐ` khi demo & kiểm thử.
 - [x] **Kiểm tra chéo phép nhân và phép cộng VNĐ:**
   - Theo thành viên: $3.052.500 + 6.930.000 + 4.365.000 + 4.325.000 + 4.747.500 = \mathbf{23.420.000\text{ VNĐ}}$; cộng 15% ($3.513.000$) = $\mathbf{26.933.000\text{ VNĐ}}$.
   - Theo Milestone: $4.422.500 + 4.272.500 + 7.830.000 + 3.705.000 + 3.190.000 = \mathbf{23.420.000\text{ VNĐ}}$; cộng 15% ($3.513.000$) = $\mathbf{26.933.000\text{ VNĐ}}$.
