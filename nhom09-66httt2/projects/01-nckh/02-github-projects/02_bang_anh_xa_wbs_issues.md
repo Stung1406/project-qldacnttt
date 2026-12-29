@@ -19,5 +19,6 @@
 | 1.5.2 | Chuẩn bị slide & kịch bản demo | [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) | GĐ5 - 1.5 Tổng kết & Bàn giao | ST (Stung1406), MA (minhanh137), ĐA (Wayto1303) | 18 | 2027-01-16 | 2027-01-23 | #20 `FS`, #22 `FS-5` (`critical-path`) | Todo |
 | 1.5.3 | Nghiệm thu nội bộ & nộp bài đúng quy chuẩn | [#10](https://github.com/Stung1406/project-qldacnttt/issues/10) | GĐ5 - 1.5 Tổng kết & Bàn giao | ST (Stung1406) | 16 | 2027-01-24 | 2027-01-31 | #14 `FS`, #9 `FS` (`critical-path`) | Todo |
 
-> **Tech Stack chuẩn:** React 18 + TypeScript + Vite + Chart.js; Python 3.11 + FastAPI + pandas; SQLite 3; Google Gemini API Free Tier + Replay Log JSON.
+> **Tech Stack chuẩn:** `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued` (`Node.js 20.x LTS`); `Python 3.11 + FastAPI + pydantic + pandas + difflib` (pipeline phân loại prompt 2 lớp cố định: `Rule-based Keyword & Regex Classifier` + `Gemini API`); `SQLite 3` (`src/database/app.db`); `Google Gemini API (gemini-2.5-flash, Free Tier)` kèm mặc định `Replay Log JSON` (`AI_MODE=replay`); kiểm thử `Pytest + Vitest + Postman`.
+> **Đối chiếu Estimate:** Tổng cột `Estimate` là **460 giờ**, khớp 1-1 với tổng giá trị kỳ vọng $E$ trong `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md`.
 > **Khung thời gian & Schedule Baseline Task 04:** Đúng **3 tháng (`2026-11-02` → `2027-01-31`, 91 ngày)**, đồng bộ 1-1 với mạng PDM/CPM trong `04-lich-bieu-va-duong-gang/` (`11` gói đường găng gắn label `critical-path`, `5` Milestone khớp $EF$).
