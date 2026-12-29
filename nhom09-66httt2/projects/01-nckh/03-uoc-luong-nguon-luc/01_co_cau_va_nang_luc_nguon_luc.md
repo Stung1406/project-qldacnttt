@@ -97,7 +97,7 @@ Available Hours (một Milestone)
   = Tổng Available Hours của các tuần thuộc Milestone đó
 ```
 
-Bảng dưới đây lấy **24 giờ/tuần làm quỹ dự án tối đa trước đối soát** cho mỗi thành viên, sau đó trừ rõ 3 nhóm thời gian không khả dụng gồm C (trùng lịch học chính khóa), E (lịch thi giữa kỳ/cuối kỳ và ôn thi) và P (lịch bận cá nhân) cho toàn bộ 14 tuần (`M1`–`M5`, khớp lịch `2026-12-21` → `2027-03-28`). Bộ số liệu `C/E/P` này đã được 5 thành viên và PM rà soát thống nhất làm baseline lập kế hoạch chính thức; các khoản khấu trừ không trùng nhau để tránh trừ hai lần. Nếu lịch học/thi thực tế phát sinh thay đổi, cập nhật C/E/P rồi tính lại `Available Hours` và `Utilization %`.
+Bảng dưới đây lấy **24 giờ/tuần làm quỹ dự án tối đa trước đối soát** cho mỗi thành viên, sau đó trừ rõ 3 nhóm thời gian không khả dụng gồm C (trùng lịch học chính khóa), E (lịch thi giữa kỳ/cuối kỳ và ôn thi) và P (lịch bận cá nhân) cho toàn bộ 14 tuần (`M1`–`M5`, quỹ năng lực kế hoạch 14 tuần học kỳ ánh xạ vào khung lịch triển khai 3 tháng `2026-11-02` → `2027-01-31` / 91 ngày lịch theo Schedule Baseline Task 04 và GitHub Project #13). Bộ số liệu `C/E/P` này đã được 5 thành viên và PM rà soát thống nhất làm baseline lập kế hoạch chính thức; các khoản khấu trừ không trùng nhau để tránh trừ hai lần. Nếu lịch học/thi thực tế phát sinh thay đổi, cập nhật C/E/P rồi tính lại `Available Hours` và `Utilization %`.
 
 - C: giờ xung đột với lịch học chính khóa trong quỹ 24 giờ dự kiến.
 - E: giờ thi/ôn thi cần dành riêng, không dùng cho dự án.
@@ -139,6 +139,8 @@ Mỗi ô ghi `C/E/P → rảnh trước hệ số → Available Hours`, đơn v�
 
 Các số trong bảng là giờ-người, đã nhân Focus Factor 0,75. Tổng M1–M5 của từng thành viên bằng tổng 14 tuần; tổng nhóm là tổng 5 thành viên (`577,50` giờ). Bảng này là mẫu số chính thức dùng để tính `Utilization % = Assigned Work Hours / Available Hours × 100%` trong tài liệu cân bằng nguồn lực `03_danh_gia_va_can_bang_nguon_luc.md` và làm công suất đầu vào quy đổi **Effort → Duration** sang Task 04.
 
+Đối chiếu với báo cáo PERT chuẩn hóa `02_bang_uoc_luong_pert_wbs.md`: quỹ khả dụng toàn nhóm `577,50` giờ đáp ứng tổng nỗ lực cơ sở $E_{\text{tổng}} = 460{,}00$ giờ (`79,65%`); cận trên khoảng tin cậy `99,73%` là $E_{\text{tổng}} + 3\sigma_{\text{tổng}} = 505{,}80$ giờ với $\sigma_{\text{tổng}} = 15{,}27$ giờ. Tổng nỗ lực kế hoạch gồm dự phòng `15%` là `529,00` giờ (`91,60%` quỹ khả dụng), còn dư đệm `48,50` giờ.
+
 ---
 
 ## 4. Hiện Trạng Hạ Tầng, Phần Mềm Và Dữ Liệu
@@ -176,6 +178,8 @@ Các máy tính cá nhân của 05 thành viên đã được đối soát với
 | Backend / xử lý dữ liệu | Python 3.11 + FastAPI + pydantic + pandas + difflib | Runtime và thư viện cố định | Không phát sinh license; chạy trên localhost |
 | Frontend / biểu đồ | Node.js 20.x LTS + React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued | Runtime và thư viện cố định | Không phát sinh license; chạy trên localhost |
 | AI tạo sinh | Google Gemini API (gemini-2.5-flash, Free Tier) và Replay Log JSON | `AI_MODE=replay` mặc định; Gemini API dùng Free Tier | Không tự train LLM; không lưu khóa API trong repository; không đưa dữ liệu cá nhân lên API |
+| Phân loại prompt AI | Pipeline phân loại 4 nhóm prompt 2 lớp cố định: `Rule-based Keyword & Regex Classifier` cục bộ; `Google Gemini API (gemini-2.5-flash, Free Tier)` xác minh bổ sung, fallback về bộ phân loại cục bộ và `Replay Log JSON` | Lớp 1 chạy mặc định cục bộ; lớp 2 bổ sung khi bật API | Giữ `AI_MODE=replay` làm mặc định; không bắt buộc dùng API để chạy/kiểm thử |
+| Kiểm thử, tài liệu và demo | `Pytest`, `Vitest`, `Postman`, `OBS Studio`, `PowerPoint`, `Markdown-to-PDF` | Kiểm thử Backend/Frontend/API; lập báo cáo và chuẩn bị demo | Dùng các công cụ đã chốt trong WBS; không phát sinh phí bắt buộc |
 | Dataset nghiên cứu | 25 phiên học tập mô phỏng/tổng hợp, tối thiểu nằm trong yêu cầu 20–30 phiên; dự kiến 5 tài khoản giả lập × 5 phiên | 5 tài khoản giả lập; 0 API token bắt buộc; dung lượng ước tính dưới 0,1 GB (JSON/CSV) | Tạo dữ liệu tổng hợp/ẩn danh, không dùng hồ sơ sinh viên nhận diện được; dung lượng là ước tính, kiểm tra lại sau khi sinh dữ liệu |
 
 Các công cụ, runtime và phiên bản trong bảng là Tech Stack chuẩn của nhóm. Hệ thống phát triển và demo chạy cục bộ; Replay Log JSON với `AI_MODE=replay` là chế độ mặc định. Tích hợp Gemini sử dụng `gemini-2.5-flash` trên Free Tier; không phát sinh phí API bắt buộc để hoàn thành prototype.
@@ -189,6 +193,8 @@ Các công cụ, runtime và phiên bản trong bảng là Tech Stack chuẩn c�
 | Dự phòng kế hoạch | 15% × 28.875.000 VNĐ; khoản dự phòng kinh tế quy đổi, không phải ngân sách tiền mặt được duyệt | 4.331.250 VNĐ |
 | Tổng giá trị kinh tế tham khảo | Nhân công quy đổi + dự phòng; không gồm khoản chi tiền mặt | 33.206.250 VNĐ |
 | Ngân sách tiền mặt được đề xuất | Chi trực tiếp 0 VNĐ; nếu phát sinh dịch vụ trả phí phải xin duyệt và cập nhật kế hoạch | **0 VNĐ** |
+
+Mức `28.875.000 VNĐ` trong bảng là quy đổi sơ bộ trước khi có PERT, tính trên toàn bộ quỹ khả dụng (`577,50h × 50.000 VNĐ/h`), không phải dự toán nhân công chính thức. Dự toán chính thức theo $E = 460{,}00$ giờ và đơn giá phân tầng vai trò (`45.000–60.000 VNĐ/h`) được lập tại `05_du_toan_chi_phi_va_ha_tang.md`: `23.420.000 VNĐ` cơ sở + `15%` dự phòng `3.513.000 VNĐ` = `26.933.000 VNĐ`.
 
 Không cộng giá trị nhân công quy đổi và dự phòng phi tiền mặt vào chi phí tiền mặt của đề tài. Mọi dịch vụ trả phí (API/hosting) cần được nhóm thống nhất trước; phương án mặc định là không phát sinh chi phí.
 
