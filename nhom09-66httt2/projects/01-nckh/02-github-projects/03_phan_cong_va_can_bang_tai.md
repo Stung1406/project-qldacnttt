@@ -26,7 +26,7 @@ Tài liệu này nối phân công WBS với Issue thật trên GitHub, đối c
 | ĐA | Phạm Đức Anh (`Wayto1303`, 2451160746) | BA | Yêu cầu, phạm vi, nghiên cứu, tài liệu và báo cáo |
 | TK | Nguyễn Trung Kiên (`kienbest`, 2451160800) | Dev / QA | Phát triển chức năng, kiểm thử, kiểm tra dữ liệu và tài liệu |
 
-Skill Matrix và quỹ giờ khả dụng (`693,00` giờ, `Focus Factor = 0,75`) đã được PM và 5 thành viên rà soát, chốt làm baseline lập kế hoạch chính thức của nhóm (cập nhật `2026-12-16`); mọi thay đổi phát sinh thực tế sau này sẽ cập nhật theo quy trình Change Request.
+Skill Matrix và quỹ giờ khả dụng (`577,50` giờ, `Focus Factor = 0,75`, công suất chuẩn `9,00–9,75 h/tuần` tuần thường và `4,50–6,00 h/tuần` tuần thi M4–M5) đã được PM và 5 thành viên rà soát, chốt làm baseline lập kế hoạch chính thức của nhóm (cập nhật `2026-12-16`), đồng bộ 100% với `03-uoc-luong-nguon-luc/01` và `03`; mọi thay đổi phát sinh thực tế sau này sẽ cập nhật theo quy trình Change Request.
 
 ## 3. Phân công WBS, GitHub Issues và Estimate
 
@@ -40,12 +40,12 @@ Mã Issue, người được gán, mốc ngày và trạng thái dưới đây l
 | 1.2.1 | [#13](https://github.com/Stung1406/project-qldacnttt/issues/13) | Khảo sát nhu cầu và đặc tả SRS | 31 | ĐA | ĐA: A/R |
 | 1.2.2 | [#15](https://github.com/Stung1406/project-qldacnttt/issues/15) | Kiến trúc và luồng thu thập dấu vết | 24 | MA | MA: A/R |
 | 1.2.3 | [#19](https://github.com/Stung1406/project-qldacnttt/issues/19) | ERD và nguyên mẫu UI/UX Dashboard | 27 | TT | MA: A; TT: R |
-| 1.3.1 | [#16](https://github.com/Stung1406/project-qldacnttt/issues/16) | Thiết lập môi trường React 18 + TypeScript + Vite + Chart.js, FastAPI + pandas, SQLite 3 và chỗ tích hợp Gemini API / Replay Log | 20 | MA, TK | MA: A/R; TK: R |
-| 1.3.2 | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) | Logger React/FastAPI lưu lịch sử chỉnh sửa, bản nháp và tương tác AI bằng SQLite 3 + JSON, hỗ trợ Gemini API và Replay Log | 42 | MA, TT, TK | MA: A/R; TT, TK: R |
-| 1.3.3 | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) | Tính chỉ số quá trình bằng Python 3.11 + FastAPI + pandas, lưu kết quả SQLite 3 và phân loại tương tác Gemini API / Replay Log | 35 | MA, TK | MA: A/R; TK: R |
-| 1.3.4 | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) | Dashboard React 18 + TypeScript + Vite + Chart.js, gọi dữ liệu FastAPI từ SQLite 3 và hiển thị kết quả Gemini API / Replay Log | 58 | MA, TT, TK | TT: A/R; MA, TK: R |
-| 1.4.1 | [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) | Dataset 25 phiên mẫu SQLite 3 + JSON và kịch bản kiểm thử Gemini API / Replay Log bằng Pytest + Vitest | 30 | TT, TK | TT: A/R; TK: R |
-| 1.4.2 | [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) | Kiểm thử tích hợp React/FastAPI/SQLite 3, Gemini API / Replay Log; đo lường và hiệu chỉnh bằng Pytest + Vitest | 27 | MA, TT, TK | TT: A/R; MA, TK: R |
+| 1.3.1 | [#16](https://github.com/Stung1406/project-qldacnttt/issues/16) | Thiết lập môi trường React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued (`Node.js 20.x LTS`), Python 3.11 + FastAPI + pydantic + pandas + difflib, SQLite 3 (`src/database/app.db`) và chỗ tích hợp Google Gemini API (gemini-2.5-flash, Free Tier) kèm Replay Log JSON (`AI_MODE=replay`); kiểm thử Pytest + Vitest + Postman | 20 | MA, TK | MA: A/R; TK: R |
+| 1.3.2 | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) | Logger React 18 + TypeScript + Vite + Tailwind CSS + react-diff-viewer-continued/FastAPI + pydantic lưu lịch sử chỉnh sửa, bản nháp và tương tác AI bằng SQLite 3 (`src/database/app.db`) + JSON, hỗ trợ Google Gemini API (gemini-2.5-flash, Free Tier) kèm Replay Log JSON (`AI_MODE=replay`) | 42 | MA, TT, TK | MA: A/R; TT, TK: R |
+| 1.3.3 | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) | Tính chỉ số quá trình bằng Python 3.11 + FastAPI + pydantic + pandas + difflib, lưu kết quả SQLite 3 (`src/database/app.db`) và dùng pipeline phân loại prompt 2 lớp cố định (`Rule-based Keyword & Regex Classifier` + `Gemini API`) với `Gemini API` là Google Gemini API (gemini-2.5-flash, Free Tier), có fallback Replay Log JSON (`AI_MODE=replay`) | 35 | MA, TK | MA: A/R; TK: R |
+| 1.3.4 | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) | Dashboard React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued (`Node.js 20.x LTS`), gọi dữ liệu FastAPI từ SQLite 3 (`src/database/app.db`) và hiển thị kết quả Google Gemini API (gemini-2.5-flash, Free Tier) kèm Replay Log JSON (`AI_MODE=replay`) | 58 | MA, TT, TK | TT: A/R; MA, TK: R |
+| 1.4.1 | [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) | Dataset 25 phiên mẫu SQLite 3 (`src/database/app.db`) + JSON và kịch bản kiểm thử Google Gemini API (gemini-2.5-flash, Free Tier) kèm Replay Log JSON (`AI_MODE=replay`) bằng Pytest + Vitest + Postman | 30 | TT, TK | TT: A/R; TK: R |
+| 1.4.2 | [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) | Kiểm thử tích hợp React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued/FastAPI + pydantic + pandas + difflib/SQLite 3 (`src/database/app.db`), Google Gemini API (gemini-2.5-flash, Free Tier) kèm Replay Log JSON (`AI_MODE=replay`); đo lường và hiệu chỉnh bằng Pytest + Vitest + Postman | 27 | MA, TT, TK | TT: A/R; MA, TK: R |
 | 1.4.3 | [#22](https://github.com/Stung1406/project-qldacnttt/issues/22) | Phân tích kết quả thực nghiệm | 18 | TT, ĐA | ST: A; TT, ĐA: R |
 | 1.5.1 | [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) | Báo cáo tổng kết đề tài NCKH | 28 | ĐA, TK | ST: A; ĐA, TK: R |
 | 1.5.2 | [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) | Slide thuyết trình và kịch bản demo | 18 | ST, MA, ĐA | ST: A/R; MA, ĐA: R |
@@ -59,23 +59,23 @@ Available Hours dưới đây là số liệu từ baseline kế hoạch đã ch
 
 | Thành viên | M1 khả dụng | M2 khả dụng | M3 khả dụng | M4 khả dụng | M5 khả dụng | Tổng khả dụng |
 |---|---:|---:|---:|---:|---:|---:|
-| ST | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | 147,00 |
-| MA | 33,75 | 33,75 | 45,00 | 12,00 | 12,00 | 136,50 |
-| TT | 33,75 | 33,75 | 45,00 | 12,00 | 12,00 | 136,50 |
-| ĐA | 31,50 | 31,50 | 42,00 | 10,50 | 10,50 | 126,00 |
-| TK | 36,00 | 36,00 | 48,00 | 13,50 | 13,50 | 147,00 |
-| **Toàn nhóm** | **171,00** | **171,00** | **228,00** | **61,50** | **61,50** | **693,00** |
+| ST | 27,00 | 27,00 | 36,00 | 10,50 | 10,50 | 111,00 |
+| MA | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | 118,50 |
+| TT | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | 118,50 |
+| ĐA | 27,00 | 27,00 | 36,00 | 10,50 | 10,50 | 111,00 |
+| TK | 29,25 | 29,25 | 39,00 | 10,50 | 10,50 | 118,50 |
+| **Toàn nhóm** | **141,75** | **141,75** | **189,00** | **52,50** | **52,50** | **577,50** |
 
 | Thành viên | Demand M1 | Demand M2 | Demand M3 | Demand M4 | Demand M5 | Tổng Demand | Utilization toàn kỳ |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| ST | 20 | 14 | 42 | 8 | 9 | 93 | 63,27% |
-| MA | 15 | 18 | 44 | 8 | 9 | 94 | 68,86% |
-| TT | 12 | 18 | 45 | 10 | 9 | 94 | 68,86% |
-| ĐA | 23 | 18 | 27 | 9 | 9 | 86 | 68,25% |
-| TK | 16 | 14 | 44 | 10 | 9 | 93 | 63,27% |
-| **Toàn nhóm** | **86** | **82** | **202** | **45** | **45** | **460** | **66,38%** |
+| ST | 18 | 20 | 35 | 8 | 9 | 90 | 81,08% |
+| MA | 16 | 22 | 38 | 9 | 9 | 94 | 79,32% |
+| TT | 14 | 20 | 38 | 10 | 9 | 91 | 76,79% |
+| ĐA | 22 | 20 | 33 | 8 | 9 | 92 | 82,88% |
+| TK | 16 | 20 | 38 | 10 | 9 | 93 | 78,48% |
+| **Toàn nhóm** | **86** | **102** | **182** | **45** | **45** | **460** | **79,65%** |
 
-Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, không có cá nhân nào vượt 100% trong một milestone; tải toàn kỳ từng người khoảng 63,27%–68,86%. Trên biểu đồ Roadmap của GitHub Project #13, 16 gói WBS được đồng bộ đúng Schedule Baseline PDM/CPM của Task 04 trong khung 3 tháng `2026-11-02` → `2027-01-31` (`#23`: `2026-12-21`→`2027-01-02`, `#21`: `2027-01-05`→`2027-01-16`, `#14`: `2027-01-09`→`2027-01-21`, 11 gói đường găng gắn nhãn `critical-path`); nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
+Công thức: **Utilization = Demand ÷ Available Hours × 100%**. Sau phương án cân bằng, tải toàn kỳ từng người nằm trong vùng tối ưu **76,79%–82,88%** (chênh lệch **6,09** điểm phần trăm `<= 20%`), không cá nhân nào vượt `100%` ở bất kỳ milestone nào (cao nhất `97,44%` tại M3). Trên biểu đồ Roadmap của GitHub Project #13, 16 gói WBS được đồng bộ đúng Schedule Baseline PDM/CPM của Task 04 trong khung 3 tháng `2026-11-02` → `2027-01-31` (`#23`: `2026-12-21`→`2027-01-02`, `#21`: `2027-01-05`→`2027-01-16`, `#14`: `2027-01-09`→`2027-01-21`, 11 gói đường găng gắn nhãn `critical-path`); nếu lịch cá nhân phát sinh thay đổi sẽ tính lại qua quy trình Change Request.
 
 ## 5. Phương án san tải (Leveling / Smoothing)
 
@@ -83,18 +83,18 @@ Tổng giờ của các gói không đổi; chỉ đưa phần chuẩn bị đ�
 
 | WBS / Issue | Estimate giữ nguyên | Điều chỉnh thời điểm | Phân công hỗ trợ / kiểm soát |
 |---|---:|---|---|
-| 1.4.1 / #23 | 30 giờ | Chuyển 25 giờ chuẩn bị cấu trúc dataset, generator, kịch bản và nhãn sơ bộ sang tuần 9–10 (M3); giữ 5 giờ rà soát và chốt ở tuần 11–12 (M4). | TT chịu trách nhiệm QA; TK kiểm tra dữ liệu; ST/ĐA góp kịch bản và tiêu chí; MA tham vấn. |
-| 1.4.2 / #21 | 27 giờ | Chuyển 5 giờ soạn test case, checklist và chuẩn bị môi trường sang tuần 10 (M3); giữ 22 giờ chạy test, sửa lỗi và xác nhận trong M4. | TT dẫn kiểm thử; TK chạy/đối chiếu; MA xử lý lỗi kỹ thuật. |
-| 1.5.1 / #14 | 28 giờ | Chuyển 17 giờ lập dàn ý, phương pháp và khung bảng biểu sang tuần 9–10 (M3); giữ 11 giờ hoàn thiện số liệu, biên tập và kết xuất trong M5. | ĐA biên tập; ST viết/rà phần quản lý; TK cung cấp minh chứng kỹ thuật; MA/TT review. |
+| 1.4.1 / #23 | 30 giờ | Chuyển 8 giờ thiết kế kịch bản sang cuối M2 (tuần 6) + 17 giờ sinh dữ liệu tổng hợp & nhãn sơ bộ sang M3 (tuần 9–10); giữ 5 giờ rà soát & chốt ở M4. | TT chịu trách nhiệm QA; TK kiểm tra dữ liệu; ST/ĐA góp kịch bản và tiêu chí; MA tham vấn. |
+| 1.4.2 / #21 | 27 giờ | Chuyển 5 giờ soạn test case & môi trường sang M3 (tuần 10); giữ 22 giờ chạy test, sửa lỗi ở M4. | TT dẫn kiểm thử; TK chạy/đối chiếu; MA xử lý lỗi kỹ thuật. |
+| 1.5.1 / #14 | 28 giờ | Chuyển 12 giờ dàn ý & viết Chương 1–2 sang cuối M2 (tuần 6) + 5 giờ viết Chương 3 sang M3 (tuần 9–10); giữ 11 giờ hoàn thiện số liệu & xuất PDF ở M5. | ĐA biên tập; ST viết/rà phần quản lý; TK cung cấp minh chứng kỹ thuật; MA/TT review. |
 
 | Milestone | Demand trước | Thay đổi | Demand sau | Khả dụng nhóm | Utilization sau |
 |---|---:|---:|---:|---:|---:|
-| M1 | 86 | 0 | 86 | 171 | 50,29% |
-| M2 | 82 | 0 | 82 | 171 | 47,95% |
-| M3 | 155 | +47 | 202 | 228 | 88,60% |
-| M4 | 75 | -30 | 45 | 61,50 | 73,17% |
-| M5 | 62 | -17 | 45 | 61,50 | 73,17% |
-| **Tổng** | **460** | **0** | **460** | **693** | **66,38%** |
+| M1 | 86 | 0 | 86 | 141,75 | 60,67% |
+| M2 | 82 | +20 | 102 | 141,75 | 71,96% |
+| M3 | 155 | +27 | 182 | 189,00 | 96,30% |
+| M4 | 75 | -30 | 45 | 52,50 | 85,71% |
+| M5 | 62 | -17 | 45 | 52,50 | 85,71% |
+| **Tổng** | **460** | **0** | **460** | **577,50** | **79,65%** |
 
 Phương án san tải thời điểm bắt đầu đã được chốt và đồng bộ trực tiếp lên `Start Date`/`Target Date` trên GitHub Project #13 theo Schedule Baseline PDM/CPM Task 04 (khung 3 tháng `2026-11-02` → `2027-01-31`, 91 ngày); phần điều chỉnh RACI/phân bổ giờ chi tiết theo người tiếp tục do PM và các thành viên R theo dõi khi triển khai từng Issue.
 
