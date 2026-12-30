@@ -100,7 +100,7 @@ Theo `02_tuyen_bo_pham_vi.md`, hệ thống **không tự huấn luyện LLM** v
 
 #### Giới hạn tốc độ gọi (RPM / TPM / RPD) của `Google Gemini API (gemini-2.5-flash, Free Tier)` & Đối chiếu nhu cầu
 
-- **Nguồn & thời điểm tham chiếu:** Tài liệu chính thức về giới hạn tốc độ của Google AI (`ai.google.dev/gemini-api/docs/rate-limits`) cùng bảng quota trực tiếp trên Google AI Studio (`aistudio.google.com/rate-limit`), tham chiếu tại thời điểm lập hồ sơ **12/2026**. Google áp dụng giới hạn **theo từng Project** (không tính riêng từng API key), reset RPD vào nửa đêm theo giờ Thái Bình Dương (PT), và trả về mã lỗi `429 RESOURCE_EXHAUSTED` ngay khi vượt bất kỳ ngưỡng nào trong 3 thông số dưới đây *(nhóm cần kiểm tra lại chỉ số hiển thị thực tế trên `aistudio.google.com/rate-limit` trước khi chạy test live)*:
+- **Nguồn & thời điểm tham chiếu:** Tài liệu chính thức về giới hạn tốc độ và bảng giá của Google AI (`ai.google.dev/gemini-api/docs/rate-limits`, `aistudio.google.com/docs/pricing`) cùng bảng quota trực tiếp trên Google AI Studio (`aistudio.google.com/rate-limit`), đối chiếu thêm bảng giá OpenAI (`openai.com/business/pricing/#api`: `gpt-4o-mini` `$0,15/1M` input, `$0,60/1M` output — mặt bằng chi phí đồ án sinh viên chạy `5–20` triệu tokens tốn thực tế `$5–$15` ≈ `130.000–380.000 VNĐ`, hoặc `0 VNĐ` khi tối ưu Free Tier kèm fallback cục bộ), tham chiếu tại thời điểm lập hồ sơ **12/2026**. Google áp dụng giới hạn **theo từng Project** (không tính riêng từng API key), reset RPD vào nửa đêm theo giờ Thái Bình Dương (PT), và trả về mã lỗi `429 RESOURCE_EXHAUSTED` ngay khi vượt bất kỳ ngưỡng nào trong 3 thông số dưới đây *(nhóm cần kiểm tra lại chỉ số hiển thị thực tế trên `aistudio.google.com/rate-limit` trước khi chạy test live)*:
 
 | Thông số giới hạn | Ngưỡng tham chiếu `gemini-2.5-flash` (Free Tier) | Nhu cầu thử nghiệm của dự án (`325` requests / `487.500` tokens) | Đánh giá khả năng đáp ứng & Biện pháp kiểm soát |
 | :--- | :--- | :--- | :--- |
@@ -133,7 +133,7 @@ Bảng dưới đây đối chiếu hai phương án để chứng minh dự án
 | 2 | **Internet & điện sinh hoạt** | Thực hiện tại nhà/ký túc xá/thư viện trường; không thuê văn phòng hay lắp đường truyền riêng cho đề tài *(chi phí sinh hoạt chung, không phát sinh tăng thêm cho dự án)*. | **0 VNĐ** | **0 VNĐ** |
 | 3 | **Phần mềm, IDE, GitHub & Thư viện** | 100% sử dụng công nghệ mã nguồn mở đã chốt (`Visual Studio Code`, `Git`, `Python 3.11`, `Node.js 20.x LTS`, `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued`, `FastAPI + pydantic + pandas + difflib`, `SQLite 3`, `Pytest`, `Vitest`) và gói miễn phí (`GitHub Free`, `GitHub Projects #13`, `Draw.io`, `Figma Free`, `Postman`, `OBS Studio`). | **0 VNĐ** | **0 VNĐ** |
 | 4 | **Cloud Hosting / Managed DB / VPS** | Chạy toàn bộ prototype và CSDL `SQLite 3` (`src/database/app.db`) trên `localhost` (`0` tháng thuê VPS/Cloud). | **0 VNĐ** | **0 VNĐ** |
-| 5 | **API AI tạo sinh (`Google Gemini API`)** | • *Tối ưu:* Dùng `Google Gemini API (gemini-2.5-flash, Free Tier)` trong hạn mức miễn phí kèm `Replay Log JSON` cục bộ (`AI_MODE=replay`, `0` token trả phí).<br>• *Dự phòng có phí nhẹ:* Nếu Free Tier gián đoạn và nhóm quyết định nạp gói credit tối thiểu `$5` (tỷ giá tham khảo `25.000 VNĐ/USD`) để test ~`487.500` tokens (~`325` requests). | **0 VNĐ** | **125.000 VNĐ** |
+| 5 | **API AI tạo sinh (`Google Gemini API`)** | • *Tối ưu:* Dùng `Google Gemini API (gemini-2.5-flash, Free Tier)` trong hạn mức miễn phí kèm `Replay Log JSON` cục bộ (`AI_MODE=replay`, `0` token trả phí).<br>• *Dự phòng có phí nhẹ:* Nếu Free Tier gián đoạn và nhóm duyệt qua Change Request việc nạp gói credit tối thiểu `$5` (đúng sàn mặt bằng `$5–$15` của đồ án sinh viên; tỷ giá tham khảo `25.000 VNĐ/USD`) để test ~`487.500` tokens (~`325` requests). | **0 VNĐ** | **125.000 VNĐ** |
 | 6 | **Khảo sát & Tài liệu tham khảo** | Khảo sát qua biểu mẫu trực tuyến miễn phí (`1.2.1`); tài liệu Open Access / thư viện trường (`1.1.2`). | **0 VNĐ** | **0 VNĐ** |
 | 7 | **In ấn báo cáo `baocao_doan.pdf`** | • *Tối ưu:* Nộp bản mềm PDF qua GitHub và hệ thống học phần (`1.5.3`).<br>• *Dự phòng có phí nhẹ:* Nếu bộ môn yêu cầu nộp 01–02 cuốn bản cứng (~50 trang/cuốn, in & đóng quyển). | **0 VNĐ** | **75.000 VNĐ** |
 | **Tổng A** | **Tổng chi phí trực tiếp trước dự phòng** | **Tổng chi phí tiền mặt thực chi** | **0 VNĐ** | **200.000 VNĐ** |
@@ -183,13 +183,42 @@ Kiểm tra chéo theo chiều dọc các Milestone từ bảng phân bổ 16 gó
 | `M5` | `1.5` Tổng kết & Bàn giao (T13–T14) | 16,00 | 10,50 | 7,00 | 16,50 | 12,00 | **62,00** | 3.190.000 | 478.500 | 3.668.500 |
 | **Tổng** | **Toàn dự án (`1.1`–`1.5`)** | **55,50** | **115,50** | **97,00** | **86,50** | **105,50** | **460,00** | **23.420.000** | **3.513.000** | **26.933.000** |
 
-#### 3.2.4. Đối chiếu dự toán với mặt bằng thực tế thị trường IT Việt Nam
+#### 3.2.4. Đối chiếu dự toán với mặt bằng thực tế thị trường IT Việt Nam, chuẩn ISBSG & khung pháp lý
 
-| Tiêu chí đối chiếu | Giá trị của nhóm `nhom09-66httt2` | Mặt bằng tham chiếu thị trường IT Việt Nam | Kết luận đánh giá |
-| :--- | :--- | :--- | :--- |
-| **Đơn giá giờ công quy đổi** | **`45.000–60.000 VNĐ/giờ`** *(TB ~`50.913 VNĐ/giờ`)* | Khung quy đổi lương Gross **Fresher IT Việt Nam**: `8–14 triệu VNĐ/tháng` $\div 176\text{ giờ} \approx \mathbf{45.000\text{–}80.000\text{ VNĐ/giờ}}$ *(theo ITviec / TopDev Vietnam IT Market Report)*. | **Khớp trực tiếp** khung quy đổi thực tế của nhân sự Fresher IT Việt Nam, không định giá quá cao hay quá thấp. |
-| **Quy mô tổng nỗ lực ($E$)** | **`460,00` giờ cơ sở** / **`529,00` giờ kế hoạch** *(gồm `15%` dự phòng)* | Vùng chấp nhận sát thực tế của Đồ án NCKH sinh viên **Loại B (Web + AI/Data Analytics): `280–550 giờ`** *(thu gọn hợp lý từ định mức Commercial MVP doanh nghiệp `600–1.000 giờ` theo Accelerance/ISBSG)*. | **Nằm gọn trong vùng chuẩn `280–550 giờ`**, bảo đảm độ tin cậy khi triển khai trên 05 sinh viên trong 14 tuần. |
-| **Chuyển đổi dự toán thương mại / nhà nước** | Giá trị nhân công thuần giả định: `23.420.000 VNĐ` (`460,00h`) | Theo **Nghị định 73/2019/NĐ-CP**, **Thông tư 04/2020/TT-BTTTT** và **Quyết định 671/QĐ-BTTTT (2024)** cho phần mềm nội bộ: ngoài lương giờ thuần phải nhân hệ số kiểm thử/sửa lỗi `1,4`, cộng chi phí chung `65%` và thu nhập chịu thuế tính trước `6%` ($G_{PM} = G + C + TL \approx 1{,}749 \times G$). | Làm rõ ranh giới giữa **ước lượng công sức học thuật quy đổi** của nhóm với **dự toán thương mại/ngân sách nhà nước** chính thức. |
+**(a) Đối chiếu đơn giá lương thuần từng vai trò (`176 giờ/tháng`, ITviec / TopDev / VietnamWorks):**
+
+| Vai trò trong `nhom09-66httt2` | Đơn giá Task 03 (`VNĐ/h`) | Mặt bằng lương thuần IT Việt Nam *(lương Gross tháng $\div 176\text{h}$)* | Đánh giá độ khớp |
+| :--- | ---: | :--- | :--- |
+| **Tech Lead / Dev (`MA`)** | **60.000** | **Fresher Developer (0–1 năm):** `8–14 triệu/tháng` $\approx$ `45.000–80.000 VNĐ/h` | **Khớp trực tiếp** vùng trung bình Fresher Dev. |
+| **Nhóm trưởng / PM (`ST`)** | **55.000** | **Khung chuẩn sinh viên năm 3–4 / Fresher:** `45.000–85.000 VNĐ/h` *(Junior BA/PM: `68k–142k/h`)* | **Khớp trực tiếp** khung quy đổi học thuật sinh viên. |
+| **Business Analyst (`ĐA`)** | **50.000** | **BA Intern / SV năm 3–4:** `40.000–65.000 VNĐ/h` *(sàn Fresher BA toàn thời gian: `10–15 triệu` $\approx$ `57.000–85.000 VNĐ/h`)* | **Hợp lý cho BA sinh viên bán thời gian** (thấp hơn sàn Fresher BA toàn thời gian `7k/h`; trung bình toàn nhóm `50.913 VNĐ/h` nằm gọn trong khung `45k–85k VNĐ/h`). |
+| **Dev / QA (`TT`, `TK`)** | **45.000** | **Fresher Dev:** `45.000–80.000 VNĐ/h` · **Fresher QA/Tester:** `7–11 triệu` $\approx$ `40.000–62.500 VNĐ/h` | **Khớp trực tiếp** cả 02 khung Fresher Dev và Fresher QA. |
+| **Tách biệt *Outsourcing Billing Rate*** | **45k–60k** *(lương thuần)* | **Outsourcing Billing Rate VN (*Accelerance / Clutch*):** Junior ODC `~450.000–700.000 VNĐ/h` (`$18–$28/h`), Mid `625k–1.000k VNĐ/h` | **Không nhầm lẫn** sang đơn giá dịch vụ gia công quốc tế; bảo đảm chuẩn quy đổi học thuật của học phần. |
+
+**(b) Đối chiếu quy mô nỗ lực & tỷ trọng phân bổ theo giai đoạn (Accelerance / ISBSG):**
+
+| Tiêu chí benchmark | Giá trị của `nhom09-66httt2` (`460,00` giờ) | Chuẩn tham chiếu thị trường (*Accelerance / ISBSG*) | Kết luận đánh giá |
+| :--- | :---: | :---: | :--- |
+| **Tổng quy mô nỗ lực ($E$)** | **`460,00`h cơ sở** / **`529,00`h kế hoạch** *(gồm `15%` dự phòng)* | Đồ án NCKH **Loại B (Web + AI/Data Analytics): `280–550 giờ`** *(thu gọn từ Commercial MVP `600–1.000 giờ`)* | **Nằm gọn trong vùng chuẩn `280–550 giờ`** cho 05 sinh viên. |
+| **Phân tích & Thiết kế (`M2`)** | `82,00h / 460,00h` = **`17,83%`** | **ISBSG:** `15% – 25%` | **Đạt chuẩn ISBSG.** |
+| **Xây dựng Prototype (`M3`)** | `155,00h / 460,00h` = **`33,70%`** | **ISBSG:** `30% – 50%` | **Đạt chuẩn ISBSG.** |
+| **Kiểm thử & Tích hợp (`M4` + tích hợp E2E)** | `(75,00 + 20,00) / 460,00h` = **`20,65%`** *(riêng `M4 = 16,30%`)* | **ISBSG:** `20% – 30%` | **Đạt chuẩn ISBSG** khi tính đủ `20h` tích hợp E2E (`1.3.2`–`1.3.4`). |
+| **Quản lý & Họp điều phối** | `70,00h / 460,00h` = **`15,22%`** | **ISBSG:** `10% – 15%` | **Sát chuẩn ISBSG** *(phần nghiên cứu lý thuyết `M1` và báo cáo/bảo vệ `M5` là đặc thù đề tài NCKH)*. |
+
+**(c) Chuyển đổi dự toán phần mềm nội bộ theo khung pháp lý Việt Nam & Cầu nối sang `BAC` Đồ án Cuối kỳ:**
+
+| Mô hình dự toán | Công thức / Đơn giá áp dụng | Giá trị quy đổi (`VNĐ`) | Ý nghĩa áp dụng |
+| :--- | :--- | ---: | :--- |
+| **1. Lương giờ thuần sinh viên (Task 03)** | `460,00h × 45k–60k VNĐ/h` *(TB `50.913 VNĐ/h`)* + `15%` dự phòng (`3.513.000`) | `23.420.000` *(cơ sở)* / **`26.933.000`** *(gồm dự phòng)* | Quy đổi công sức học thuật phi tiền mặt (chi phí tiền mặt thực chi = **`0 VNĐ`**). |
+| **2. Dự toán phần mềm nội bộ theo QĐ `671/QĐ-BTTTT` (từ nền lương thuần Task 03)** | Theo **Nghị định `73/2019/NĐ-CP`**, **Thông tư `04/2020/TT-BTTTT`** & **Quyết định `671/QĐ-BTTTT` (26/04/2024)**: $G = 1{,}4 \times 23.420.000 = 32.788.000$; chi phí chung $C = 65\% \times G = 21.312.200$; thu nhập chịu thuế tính trước $TL = 6\% \times (G + C) = 3.246.012 \implies G_{PM} = 1{,}749 \times G \approx 2{,}4486 \times \text{lương thuần}$ | **`57.346.212`** | Cho thấy tác động của hệ số kiểm thử/sửa lỗi (`1,4`), chi phí chung (`65%`) và `TL` (`6%`) khi chuyển sang dự toán nội bộ nhà nước. |
+| **3. Cầu nối `BAC` Đồ án Cuối kỳ (Task 05 — EVM & HSMT)** | Áp **đơn giá nhân công nội bộ đầy đủ (*Loaded Internal Cost*)** trên nền lương thuần Junior IT (`80k–125k VNĐ/h`, TB `~111.400 VNĐ/h`) nhân hệ số chi phí chung + lợi nhuận `1,749` (đã gồm BHXH DN ~21,5%, thưởng T13, chi phí chung `65%`, `TL 6%`) → khung **`160k–240k VNĐ/h`** (`MA 240k`, `ST 220k`, `ĐA 200k`, `TT/TK 160k`, đúng khung `150k–250k VNĐ/h` đề bài CSE392, tách biệt *Outsourcing Billing Rate* `450k–700k/h`) trên giờ PERT gốc `02` Phần 6.2 + `0 VNĐ` hạ tầng + `10%` dự phòng (`8.963.000`) | `89.630.000` *(cơ sở)* / **`98.593.000`** *(khóa cứng `BAC`)* | Đầu vào duy nhất cho bài toán EVM (`Tệp 02`) và HSMT gói thầu CNTT (`Tệp 04`) trong `05-do-an-cuoi-ky/`. |
+
+**Danh mục nguồn dữ liệu thị trường & pháp lý đối chiếu đã kiểm chứng:**
+1. **ITviec** (*Báo cáo Lương IT & Thị trường Tuyển dụng IT Việt Nam 2024–2025*, `https://itviec.com/`), **TopDev** (*Vietnam IT Market Report 2024–2025*) và **VietnamWorks** (`https://www.vietnamworks.com/`).
+2. **Accelerance** (*Global Software Outsourcing Rates & Trends Guide*, `https://www.accelerance.com/`) và **ISBSG** (*International Software Benchmarking Standards Group*, `https://www.isbsg.org/`).
+3. **Construx** (*The Cone of Uncertainty — Steve McConnell*, `https://www.construx.com/books/the-cone-of-uncertainty/`).
+4. **Cơ sở dữ liệu Quốc gia về Văn bản Pháp luật** (`https://vbpl.vn/`): Nghị định `73/2019/NĐ-CP`, Thông tư `04/2020/TT-BTTTT`, Quyết định `671/QĐ-BTTTT` (26/04/2024).
+5. **Bảng giá chính thức dịch vụ AI API:** Google Gemini API (`https://aistudio.google.com/docs/pricing`) và OpenAI API (`https://openai.com/business/pricing/#api`).
 
 ---
 

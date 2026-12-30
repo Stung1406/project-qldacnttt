@@ -17,7 +17,7 @@ Mỗi gói công việc WBS Cấp 3 (`1.1.1` đến `1.5.3`) được ước lư
 
 1. **Ràng buộc cận & tính lệch phải:**
    $$0 < O_i \le M_i \le P_i$$
-   Trong thực tế phát triển phần mềm NCKH, rủi ro kéo dài luôn lớn hơn khả năng rút ngắn nên $100\%$ các gói công việc của nhóm có phân phối lệch phải: $M_i - O_i < P_i - M_i \implies E_i > M_i$.
+   Trong thực tế phát triển phần mềm NCKH, rủi ro kéo dài luôn lớn hơn khả năng rút ngắn nên $100\%$ các gói công việc của nhóm có phân phối lệch phải: $M_i - O_i < P_i - M_i \implies E_i > M_i$. Tỷ số biên độ $P_i/O_i \in [1{,}67\text{ ; }2{,}55]$ trên toàn bộ 16 gói phản ánh đúng lý thuyết ***The Cone of Uncertainty*** (*Construx / Steve McConnell*, biên độ sai số giai đoạn đầu `0,25x–4,0x` trước khi đóng băng SRS, ERD và API Contract), làm căn cứ khoa học cho ước lượng lệch phải và quỹ dự phòng `15%`.
 2. **Giá trị kỳ vọng ($E_i$):**
    $$E_i = \frac{O_i + 4M_i + P_i}{6}$$
 3. **Độ lệch chuẩn gói ($\sigma_i$):**
