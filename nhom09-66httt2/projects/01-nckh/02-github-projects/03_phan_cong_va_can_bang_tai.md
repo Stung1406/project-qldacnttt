@@ -55,7 +55,7 @@ Mã Issue, người được gán, mốc ngày và trạng thái dưới đây l
 
 ## 4. Capacity và tải sau cân bằng
 
-Available Hours dưới đây là số liệu từ baseline kế hoạch đã chốt của nhóm trong hồ sơ nguồn lực với Focus Factor 0,75 (đồng bộ cùng lịch trình 3 tháng `2026-11-02` → `2027-01-31` trên GitHub Project #13).
+Available Hours dưới đây là số liệu từ baseline kế hoạch đã chốt của nhóm trong hồ sơ nguồn lực (`14` đơn vị tuần năng lực học kỳ với Focus Factor `0,75`, ánh xạ sang lịch biểu PDM/CPM có gối đầu `SS`/`FS-` kéo dài `91` ngày lịch / `13` tuần từ `2026-11-02` → `2027-01-31` trên GitHub Project `#13`).
 
 | Thành viên | M1 khả dụng | M2 khả dụng | M3 khả dụng | M4 khả dụng | M5 khả dụng | Tổng khả dụng |
 |---|---:|---:|---:|---:|---:|---:|
@@ -96,7 +96,7 @@ Tổng giờ của các gói không đổi; chỉ đưa phần chuẩn bị đ�
 | M5 | 62 | -17 | 45 | 52,50 | 85,71% |
 | **Tổng** | **460** | **0** | **460** | **577,50** | **79,65%** |
 
-Phương án san tải thời điểm bắt đầu đã được chốt và đồng bộ trực tiếp lên `Start Date`/`Target Date` trên GitHub Project #13 theo Schedule Baseline PDM/CPM Task 04 (khung 3 tháng `2026-11-02` → `2027-01-31`, 91 ngày); phần điều chỉnh RACI/phân bổ giờ chi tiết theo người tiếp tục do PM và các thành viên R theo dõi khi triển khai từng Issue.
+Phương án san tải công việc chuẩn bị (`1.4.1`, `1.4.2`, `1.5.1`) được triển khai theo quỹ giờ rải nền ở cuối `M2` và `M3` (không vượt năng lực từng tuần), còn `Start Date`/`Target Date` của các Issue trên GitHub Project `#13` thể hiện **khung thực thi chính thức theo Schedule Baseline PDM/CPM Task 04** (`2026-11-02` → `2027-01-31`, `91` ngày, `11` gói đường găng gắn nhãn `critical-path`); bảng quy đổi chi tiết phân bổ giờ phi-lập-trình cho từng thành viên sau Smoothing được khóa cứng tại `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` (Mục 5.2).
 
 ## 6. Kiểm soát kỹ năng và người dự phòng
 
