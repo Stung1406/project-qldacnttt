@@ -4,7 +4,7 @@
 > **Tên đề tài:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** [Nguyen Trung Kien  - MSV: 2451160800]
+> **Người phụ trách tệp:** Nguyễn Trung Kiên — MSV `2451160800` — Dev / QA (`TK`, GitHub: `kienbest`)
 
 ---
 
@@ -63,4 +63,4 @@ Tệp tài liệu này quy định chi tiết quy trình tiếp nhận, đánh g
 
 | Mã CR | Ngày đề xuất | Người đề xuất | Nội dung thay đổi tóm tắt | Mã WBS ảnh hưởng | Mức tác động | Trạng thái | Ngày cập nhật tài liệu |
 | :-: | :-: | :--- | :--- | :-: | :-: | :-: | :-: |
-| `CR-001` | [DD/MM/YYYY] | [Họ và tên] | [Ví dụ mẫu: Chuẩn hóa cấu trúc log tương tác AI theo 4 nhóm mục đích sử dụng] | `1.2.3`, `1.3.2` | Thấp | [Mẫu tham khảo] | [DD/MM/YYYY] |
+| `CR-01` ([Issue #25](https://github.com/Stung1406/project-qldacnttt/issues/25)) | `16/12/2026` | Nguyễn Trung Kiên (`kienbest`) | Đề xuất bổ sung module chấm điểm tự động thay thế giảng viên và tích hợp quản lý học phí LMS (mô phỏng kiểm soát Scope Creep) | Vi phạm trực tiếp 02 mục Out-of-Scope (`02_tuyen_bo_pham_vi.md` Mục 2.2 #1 & #2) | **Cao** | **Từ chối (`Not planned`)** — PM (`ST`) & nhóm khóa bác bỏ | `16/12/2026` *(Giữ nguyên Scope Baseline `16` gói, `460h`, `0 VNĐ`)* |

@@ -4,7 +4,7 @@
 > **Tên đề tài:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** [Nguyễn Thị Minh Anh - 2451160744]
+> **Người phụ trách tệp:** Nguyễn Thị Minh Anh — MSV `2451160744` — Tech Lead / Dev (`MA`, GitHub: `minhanh137`)
 
 ---
 
@@ -98,7 +98,8 @@ Nhằm giữ nguyên cấu trúc **16 gói WBS Cấp 3** khớp 1-1 với **16 G
 | **`1.3.4`** *(58h)* | `1.3.4.1` | Xây dựng view bảng tổng hợp & Learning Process Timeline bằng `React 18 + TypeScript + Tailwind CSS` | 16 | Giao diện bảng theo dõi sinh viên & dòng thời gian quá trình |
 | | `1.3.4.2` | Xây dựng view so sánh diff side-by-side (`react-diff-viewer-continued`) & biểu đồ tương tác AI (`Chart.js`) | 16 | Màn hình đối chiếu bản nháp & biểu đồ phân bổ prompt AI |
 | | `1.3.4.3` | Tích hợp E2E với `FastAPI` + `SQLite 3` | 6 | Dashboard giảng viên hiển thị dữ liệu thật từ Backend |
-| | `1.3.4.4` | Họp nhóm định kỳ tuần 7–10 (`4 tuần × 5h` — chia nhỏ `5h/tuần` × 4 tuần) | 20 | Biên bản họp sprint & kiểm soát tiến độ 4 tuần M3 |
+| | `1.3.4.4` | Họp nhóm định kỳ tuần 7–8 (`2 tuần × 5h`) | 10 | Biên bản họp sprint & kiểm soát tiến độ nửa đầu M3 |
+| | `1.3.4.5` | Họp nhóm định kỳ tuần 9–10 (`2 tuần × 5h`) | 10 | Biên bản họp sprint & nghiệm thu tích hợp nửa cuối M3 |
 | **`1.4.1`** *(30h)* | `1.4.1.1` | Sinh, chuẩn hóa & làm sạch 25 phiên mẫu ẩn danh (`SV_01`–`SV_05`) dạng seed `SQLite 3` & `Replay Log JSON` | 14 | Bộ dữ liệu mẫu 25 phiên ẩn danh sẵn sàng nạp vào `app.db` |
 | | `1.4.1.2` | Soạn Test Plan & 30 Test Cases cho `Pytest`, `Vitest`, `Postman` | 6 | Tài liệu Test Plan & 30 Test Cases chuẩn |
 | | `1.4.1.3` | Họp định kỳ tuần 11–12 (2 buổi × 1h × 5 TV) | 10 | Biên bản đồng bộ kiểm thử và chốt dữ liệu thực nghiệm |
@@ -106,4 +107,4 @@ Nhằm giữ nguyên cấu trúc **16 gói WBS Cấp 3** khớp 1-1 với **16 G
 | | `1.4.2.2` | Lập bug log, vá 10–15 lỗi & kiểm thử hồi quy `AI_MODE=replay` | 14 | Bug log đã đóng & Test Report đạt $\ge 85\%$ pass rate |
 | **`1.5.1`** *(28h)* | `1.5.1.1` | Viết Chương 1–3 & chuẩn hóa sơ đồ `Draw.io` | 14 | Bản thảo Chương 1–3 kèm toàn bộ sơ đồ kiến trúc/ERD |
 | | `1.5.1.2` | Viết Chương 4–5, phụ lục, trích dẫn & xuất `docs/baocao_doan.pdf` bằng `Markdown-to-PDF` | 14 | Tệp `docs/baocao_doan.pdf` hoàn chỉnh sẵn sàng nộp |
-| **Tổng** | **27 đầu việc** | **Tổng hợp 10 gói Cấp 3 có $E > 25$ giờ (cộng 6 gói $\le 25$ giờ = `119h` $\to$ `460h`)** | **341** | **Khớp 100% Baseline $E = 460{,}00$ giờ trong bảng PERT** |
+| **Tổng** | **28 đầu việc** | **Tổng hợp 10 gói Cấp 3 có $E > 25$ giờ (100% đầu việc con $\le 18$h; cộng 6 gói $\le 25$ giờ = `119h` $\to$ `460h`)** | **341** | **Khớp 100% Baseline $E = 460{,}00$ giờ trong bảng PERT** |

@@ -30,7 +30,8 @@
   - `02-github-projects/`: Cấu hình [GitHub Project #13](https://github.com/users/Stung1406/projects/13), bảng ánh xạ WBS ↔ GitHub Issues (`#9`–`#24`), phân công và cân bằng tải.
   - `03-uoc-luong-nguon-luc/`: Cơ cấu & năng lực nguồn lực, bảng ước lượng PERT theo WBS, đánh giá & cân bằng nguồn lực, checklist kiểm tra ước lượng và dự toán chi phí & hạ tầng (`0 VNĐ`).
   - `04-lich-bieu-va-duong-gang/`: Quan hệ phụ thuộc & thời lượng, mạng công việc PDM và đường găng CPM, biểu đồ Gantt & tối ưu tiến độ (Schedule Baseline) và checklist kiểm tra lịch biểu.
-- `docs/`: Hồ sơ quản lý dự án và báo cáo đồ án:
+  - `05-do-an-cuoi-ky/`: Hồ sơ Đồ án Cuối kỳ CSE392 (Milestone `#6 M_FINAL`, hạn khóa kho `2027-01-14`): Project Charter & khóa 3 Baseline, Chi phí EVM & Rủi ro, Chất lượng & Truyền thông, Hồ sơ gói thầu rút gọn, Đánh giá đóng dự án (`F01–F12`), Slide bảo vệ và ảnh Board/Roadmap cuối kỳ.
+- `docs/`: Khung thư mục báo cáo tổng kết theo chuẩn kho học phần *(toàn bộ tài liệu quản trị chi tiết đặt trong `projects/01-nckh/`; các thư mục con giữ `.gitkeep` đến khi xuất báo cáo tổng kết `baocao_doan.pdf` ở WBS `1.5.1`)*:
   - `01_project_charter/`: Tôn chỉ dự án (Project Charter), tuyên bố phạm vi dự án.
   - `02_ke_hoach/`: Cấu trúc phân rã công việc (WBS), kế hoạch tiến độ (Gantt `.mpp`/`.xlsx`), kế hoạch chi phí, nhân lực.
   - `03_giam_sat_rui_ro/`: Sổ đăng ký rủi ro (Risk Register), biên bản họp nhóm, báo cáo tiến độ định kỳ.
@@ -60,5 +61,5 @@ Toàn bộ dự án thống nhất sử dụng **01 bộ công nghệ chuẩn du
 ## 5. Hướng Dẫn Đọc Tài Liệu & Chạy Demo
 
 1. Xem thông tin thành viên và phân công công việc tại [danhsachnhom.md](./danhsachnhom.md).
-2. Tra cứu bộ hồ sơ quản lý dự án theo 4 nhiệm vụ trong thư mục `projects/01-nckh/` (cùng bảng tiến độ trực tuyến trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13)) và tài liệu tổng kết trong thư mục `docs/`.
+2. Tra cứu trọn bộ 5 khối hồ sơ quản lý dự án trong thư mục `projects/01-nckh/` (`01`–`04` cho Task 01–04 và `05-do-an-cuoi-ky/` cho Đồ án Cuối kỳ CSE392), cùng bảng tiến độ trực tuyến trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13).
 3. Tham khảo Mục 4 trong [danhsachnhom.md](./danhsachnhom.md) để cài đặt môi trường theo Tech Stack chuẩn đã chốt (`AI_MODE=replay` mặc định), khởi tạo CSDL `SQLite 3` (`src/database/app.db`) và chạy demo trên `localhost` từ thư mục `src/`.

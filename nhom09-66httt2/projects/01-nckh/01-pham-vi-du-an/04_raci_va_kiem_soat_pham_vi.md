@@ -4,7 +4,7 @@
 > **Tên đề tài:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** [Pham Duc Anh - Mã SV2451160746]
+> **Người phụ trách tệp:** Phạm Đức Anh — MSV `2451160746` — Business Analyst (`ĐA`, GitHub: `Wayto1303`)
 
 ---
 
@@ -45,7 +45,7 @@
 | `1.5.2` | Chuẩn bị slide & kịch bản demo | A/R | R | C | R | C |
 | `1.5.3` | Nghiệm thu nội bộ & nộp bài đúng quy chuẩn | A/R | C | C | C | C |
 
-*(Lưu ý: Kiểm tra lại sự khớp nối trách nhiệm giữa các thành viên để đảm bảo khối lượng phân bổ hợp lý theo vai trò PM, BA, Tech Lead/Dev, Dev/QA.)*
+*(Đã nghiệm thu và khóa cứng khớp 1-1 với phân bổ giờ PERT theo vai trò `A/R/C/I` tại `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` Phần 6.2 và trường `Assignees` của `16` Issues `#9`–`#24` trên GitHub Project `#13`.)*
 
 ---
 

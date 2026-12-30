@@ -4,7 +4,7 @@
 > **Tên đề tài:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** [Nguyễn Thanh Thúy -MSV: 2451160835]
+> **Người phụ trách tệp:** Nguyễn Thanh Thúy — MSV `2451160835` — Dev / QA (`TT`, GitHub: `thuyst45-pixel`)
 
 ---
 
@@ -15,7 +15,7 @@
 | `D1` | **Báo cáo tổng quan nghiên cứu & Mô hình chỉ số đánh giá** | Tổng hợp các nghiên cứu về Learning Analytics, đánh giá dựa trên quá trình (process-based assessment) và đề xuất bộ chỉ số định lượng (tần suất chỉnh sửa, mức độ tiến triển bản nháp, tỷ lệ/cách thức sử dụng prompt AI) | Có tối thiểu 10–15 tài liệu tham khảo chuẩn học thuật; bộ chỉ số có công thức/định nghĩa rõ ràng và được GVHD thông qua |
 | `D2` | **Hồ sơ phân tích & thiết kế hệ thống** | Tài liệu đặc tả yêu cầu (SRS), danh sách ca sử dụng (Use Cases), sơ đồ kiến trúc hệ thống (`Draw.io`), thiết kế CSDL `SQLite 3` (ERD) và wireframe giao diện Dashboard (`Figma Free`) | Đầy đủ đặc tả cho 2 vai trò chính (Sinh viên, Giảng viên), sơ đồ nhất quán, không xung đột luồng dữ liệu |
 | `D3` | **Hệ thống phần mềm prototype** | Ứng dụng web phát triển trên bộ công nghệ chuẩn duy nhất: Frontend `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued` (trên `Node.js 20.x LTS`); Backend `Python 3.11 + FastAPI + pydantic + pandas + difflib`; CSDL cục bộ `SQLite 3` (`src/database/app.db`); AI tạo sinh `Google Gemini API (gemini-2.5-flash, Free Tier)` kèm `Replay Log JSON` (`AI_MODE=replay` mặc định), gồm: (1) Module ghi nhận lịch sử chỉnh sửa/bản nháp bài làm; (2) Module ghi nhận nhật ký tương tác AI; (3) Module tính toán chỉ số quá trình & phân loại prompt 2 lớp; (4) Dashboard giảng viên | Chạy ổn định trên môi trường cục bộ (`localhost`), thực hiện trơn tru luồng ghi nhận dấu vết -> phân tích -> hiển thị báo cáo; >= 85% test case chức năng đạt trên `Pytest + Vitest + Postman` |
-| `D4` | **Bộ dữ liệu thử nghiệm & Báo cáo đánh giá thực nghiệm** | Tập dữ liệu dấu vết học tập mô phỏng/thực nghiệm theo nhiều kịch bản (tự làm hoàn toàn, dùng AI hỗ trợ phản biện, phụ thuộc AI) kèm kết quả phân tích đối chiếu | Tối thiểu 20–30 phiên bản/hồ sơ quá trình được phân tích; bảng so sánh chỉ số thể hiện rõ sự khác biệt giữa các mức độ năng lực |
+| `D4` | **Bộ dữ liệu thử nghiệm & Báo cáo đánh giá thực nghiệm** | Tập dữ liệu dấu vết học tập tổng hợp/ẩn danh theo `03` kịch bản hành vi (tự làm hoàn toàn, dùng AI hỗ trợ phản biện, phụ thuộc AI) kèm kết quả phân tích đối chiếu | Chốt **`25` phiên làm việc ẩn danh** (`SV_01`–`SV_05` × 5 phiên, đạt chuẩn ngưỡng tối thiểu `20–30` phiên) dạng seed `SQLite 3` & `Replay Log JSON`; bảng so sánh chỉ số thể hiện rõ sự khác biệt giữa 3 nhóm hành vi |
 | `D5` | **Hồ sơ quản lý dự án & Báo cáo tổng kết NCKH** | Toàn bộ tài liệu quản lý dự án (Phạm vi, WBS, RACI, Tiến độ, Rủi ro), báo cáo tổng kết đề tài (`baocao_doan.pdf`) và slide thuyết trình | Đúng cấu trúc thư mục quy chuẩn trên GitHub, đủ thông tin thành viên, không lỗi định dạng, sẵn sàng bảo vệ |
 
 ---

@@ -3,7 +3,7 @@
 > **Dự án:** Dự án 01 - Đề tài Nghiên cứu khoa học (NCKH)  
 > **Nhóm thực hiện:** `nhom09-66httt2`  
 > **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
-> **Người phụ trách tệp:** [Nguyễn Sơn Tùng- MSV : 2451160848]
+> **Người phụ trách tệp:** Nguyễn Sơn Tùng — MSV `2451160848` — Nhóm trưởng / PM (`ST`, GitHub: `Stung1406`)
 
 ---
 
@@ -12,7 +12,7 @@
 - **Tên đề tài NCKH:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh
 - **Lĩnh vực nghiên cứu:** Hệ thống thông tin, Phân tích dữ liệu học tập (Learning Analytics), Ứng dụng AI trong giáo dục (AI in Education)
 - **Thời gian thực hiện dự kiến:** Học kỳ I năm học 2026–2027 (theo tiến độ học phần QLDACNTT và đề tài NCKH)
-- **Tài liệu đầu vào tham chiếu:** Đề cương NCKH của nhóm `nhom09-66httt2` (lưu tại `tai_lieu_nckh_goc/` nếu có)
+- **Tài liệu đầu vào tham chiếu:** Bộ hồ sơ đề cương và phạm vi NCKH của nhóm `nhom09-66httt2` (lưu trữ trực tiếp tại `nhom09-66httt2/projects/01-nckh/01-pham-vi-du-an/`).
 
 ---
 
@@ -41,10 +41,10 @@ Nghiên cứu cơ sở lý thuyết về đánh giá năng lực định hướn
 
 | STT | Mục tiêu cụ thể | Specific (Cụ thể) | Measurable (Đo lường được) | Achievable (Khả thi) | Relevant (Phù hợp) | Time-bound (Thời hạn) |
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Khảo sát & tổng quan nghiên cứu về đánh giá quá trình học tập và dấu vết AI | Tổng hợp các nghiên cứu trong/ngoài nước về Learning Analytics, process mining và đánh giá trong bối cảnh AI tạo sinh | Tối thiểu 10–15 tài liệu khoa học uy tín; 01 báo cáo tổng quan & bộ tiêu chí chỉ số đánh giá | Nhóm 05 sinh viên HTTT có nền tảng tìm kiếm, tổng hợp tài liệu và hướng dẫn của GVHD | Tạo nền tảng lý thuyết và cơ sở khoa học cho bộ chỉ số của hệ thống | Hoàn thành trong Giai đoạn 1 (tuần 1–3) |
-| 2 | Xây dựng kiến trúc & cơ sở dữ liệu lưu trữ dấu vết học tập | Thiết kế đặc tả yêu cầu, lược đồ CSDL `SQLite 3 (src/database/app.db)` cho bản nháp, diff chỉnh sửa, log tương tác AI và phân tích đóng góp | 01 tài liệu đặc tả SRS, sơ đồ kiến trúc (`Draw.io`), lược đồ ERD `SQLite 3 (src/database/app.db)` và wireframe (`Figma Free`) với đầy đủ thực thể dấu vết | Phù hợp năng lực BA/Tech Lead của nhóm với stack chuẩn đã chốt: Frontend `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued` (`Node.js 20.x LTS`), Backend `Python 3.11 + FastAPI + pydantic + pandas + difflib`, CSDL `SQLite 3 (src/database/app.db)`, AI `Google Gemini API (gemini-2.5-flash, Free Tier)` kèm `Replay Log JSON (AI_MODE=replay)` | Là khung xương kỹ thuật để phát triển prototype chính xác | Hoàn thành trong Giai đoạn 2 (tuần 4–6) |
-| 3 | Phát triển hệ thống prototype thu thập, phân tích dấu vết & Dashboard giảng viên | Xây dựng module ghi nhận phiên bản bản nháp, log prompt AI, tính toán chỉ số quá trình và hiển thị biểu đồ cho giảng viên | Hệ thống chạy được ít nhất 3 luồng cốt lõi (nộp/chỉnh sửa nháp, ghi nhận tương tác AI, dashboard đánh giá) với >= 85% test case đạt | Sử dụng stack web phổ biến, chia module rõ ràng cho các Dev/QA trong nhóm | Hiện thực hóa trực tiếp mục tiêu của đề tài NCKH | Hoàn thành trong Giai đoạn 3–4 (tuần 7–11) |
-| 4 | Thử nghiệm, đánh giá hệ thống & hoàn thiện báo cáo NCKH | Chạy thử nghiệm trên dữ liệu mô phỏng/mẫu bài tập thực tế, đánh giá độ tin cậy và hoàn thiện báo cáo tổng kết | Đánh giá trên bộ dữ liệu mẫu (>= 20–30 phiên làm việc/bài tập), 01 báo cáo thực nghiệm + báo cáo tổng kết + slide | Có sẵn dữ liệu mẫu từ chính các bài tập học phần và kịch bản kiểm thử nội bộ | Đảm bảo minh chứng khoa học và đủ điều kiện nghiệm thu | Hoàn thành trong Giai đoạn 4–5 (tuần 12–14) |
+| 1 | Khảo sát & tổng quan nghiên cứu về đánh giá quá trình học tập và dấu vết AI | Tổng hợp các nghiên cứu trong/ngoài nước về Learning Analytics, process mining và đánh giá trong bối cảnh AI tạo sinh | Tối thiểu 10–15 tài liệu khoa học uy tín; 01 báo cáo tổng quan & bộ 6–8 chỉ số đánh giá quá trình | Nhóm 05 sinh viên HTTT có nền tảng tìm kiếm, tổng hợp tài liệu và hướng dẫn của GVHD | Tạo nền tảng lý thuyết và cơ sở khoa học cho bộ chỉ số của hệ thống | Hoàn thành Giai đoạn 1 (`M1: 2026-11-02 → 2026-11-20`) |
+| 2 | Xây dựng kiến trúc & cơ sở dữ liệu lưu trữ dấu vết học tập | Thiết kế đặc tả yêu cầu, lược đồ CSDL `SQLite 3 (src/database/app.db)` cho bản nháp, diff chỉnh sửa, log tương tác AI và phân tích đóng góp | 01 tài liệu đặc tả SRS (`10–12` Use Cases), sơ đồ kiến trúc (`Draw.io`), lược đồ ERD `06` bảng `SQLite 3 (src/database/app.db)` và `06` wireframe (`Figma Free`) với đầy đủ thực thể dấu vết | Phù hợp năng lực BA/Tech Lead của nhóm với stack chuẩn đã chốt: Frontend `React 18 + TypeScript + Vite + Tailwind CSS + Chart.js + react-diff-viewer-continued` (`Node.js 20.x LTS`), Backend `Python 3.11 + FastAPI + pydantic + pandas + difflib`, CSDL `SQLite 3 (src/database/app.db)`, AI `Google Gemini API (gemini-2.5-flash, Free Tier)` kèm `Replay Log JSON (AI_MODE=replay)` | Là khung xương kỹ thuật để phát triển prototype chính xác | Hoàn thành Giai đoạn 2 (`M2: 2026-11-19 → 2026-12-02`) |
+| 3 | Phát triển hệ thống prototype thu thập, phân tích dấu vết & Dashboard giảng viên | Xây dựng module ghi nhận phiên bản bản nháp, log prompt AI, phân loại 4 nhóm prompt theo pipeline 2 lớp cố định, tính toán chỉ số quá trình và hiển thị biểu đồ cho giảng viên | Hệ thống chạy ổn định đủ `03` luồng cốt lõi trên `localhost` (nộp/chỉnh sửa nháp lưu diff, ghi nhận & phân loại tương tác AI, Dashboard đánh giá giảng viên) trên đúng 01 Tech Stack chuẩn duy nhất | Sử dụng stack web đã chốt cứng, chia module rõ ràng cho Tech Lead/Dev/QA trong nhóm | Hiện thực hóa trực tiếp mục tiêu của đề tài NCKH | Hoàn thành Giai đoạn 3 (`M3: 2026-12-03 → 2027-01-04`) |
+| 4 | Thử nghiệm, đánh giá hệ thống & hoàn thiện báo cáo NCKH | Chạy thử nghiệm tích hợp trên bộ dữ liệu tổng hợp/ẩn danh, đo lường chỉ số và hoàn thiện báo cáo tổng kết | Đánh giá trên bộ dữ liệu chuẩn **`25` phiên làm việc ẩn danh** (`SV_01`–`SV_05` × 5 phiên), đạt tỷ lệ vượt qua **$\ge 85\%$ trên `30` Test Cases** (`Pytest + Vitest + Postman`), hoàn thiện báo cáo thực nghiệm, `docs/baocao_doan.pdf`, slide và video demo dự phòng (`OBS Studio`) | Sử dụng bộ dữ liệu seed `SQLite 3` & `Replay Log JSON` (`AI_MODE=replay`) và kịch bản kiểm thử nội bộ | Đảm bảo minh chứng khoa học và đủ điều kiện nghiệm thu | Hoàn thành Giai đoạn 4–5 (`M4–M5: 2026-12-21 → 2027-01-31`, tổng `91` ngày lịch) |
 
 ---
 

@@ -23,18 +23,24 @@
 
 ## 3. Cấu Trúc Thư Mục Và Danh Mục Bàn Giao (Deliverables)
 
-Toàn bộ hồ sơ quản lý dự án và mã nguồn (nếu có) được đặt trong thư mục nhóm `nhom09-66httt2/` theo cấu trúc quy định:
+Toàn bộ hồ sơ quản lý dự án và cấu trúc mã nguồn chuẩn được đặt trọn vẹn trong thư mục nhóm `nhom09-66httt2/` theo cấu trúc quy định của học phần và 5 khối hồ sơ thực hành (`projects/01-nckh/`):
 
 ```text
 nhom09-66httt2/
-├── danhsachnhom.md              # Tệp tin thông tin nhóm này
-├── README.md                    # Tổng quan dự án và hướng dẫn xem tài liệu/chạy demo
-├── docs/                        # Hồ sơ quản lý dự án và báo cáo đồ án
-│   ├── 01_project_charter/      # Tôn chỉ dự án, tuyên bố phạm vi
-│   ├── 02_ke_hoach/             # WBS, biểu đồ Gantt (.mpp/.xlsx), kế hoạch chi phí và nhân lực
-│   ├── 03_giam_sat_rui_ro/      # Sổ đăng ký rủi ro, biên bản họp, báo cáo tiến độ
-│   └── baocao_doan.pdf          # Báo cáo tổng kết đồ án
-└── src/                         # (Nếu có) Mã nguồn sản phẩm / prototype minh họa
+├── danhsachnhom.md                        # Tệp tin thông tin nhóm này
+├── README.md                              # Tổng quan dự án, Tech Stack chốt cứng và hướng dẫn tra cứu
+├── projects/01-nckh/                      # Hồ sơ quản trị dự án chính thức (TH1–TH4 & Đồ án Cuối kỳ)
+│   ├── 01-pham-vi-du-an/                  # TH1: Tổng quan, Scope Statement, WBS (3–4 cấp), RACI, CR
+│   ├── 02-github-projects/                # TH2: Cấu hình Project #13, ánh xạ WBS–Issues, cân bằng tải
+│   ├── 03-uoc-luong-nguon-luc/            # TH3: RBS, PERT, cân bằng nguồn lực, Checklist, dự toán 0 VNĐ
+│   ├── 04-lich-bieu-va-duong-gang/        # TH4: PDM, đường găng CPM, Gantt, nén tiến độ & Checklist
+│   └── 05-do-an-cuoi-ky/                  # Đồ án Cuối kỳ CSE392: Baseline, EVM/Risk, QA/Comm, HSMT, Đóng dự án & Slide
+├── docs/                                  # Khung thư mục báo cáo tổng kết theo chuẩn repo (giữ .gitkeep đến khi xuất baocao_doan.pdf)
+│   ├── 01_project_charter/
+│   ├── 02_ke_hoach/
+│   ├── 03_giam_sat_rui_ro/
+│   └── baocao_doan.pdf                    # Báo cáo tổng kết đề tài NCKH (hoàn thiện ở WBS 1.5.1)
+└── src/                                   # Khung mã nguồn prototype (giữ .gitkeep, triển khai từ WBS 1.3.1)
     ├── backend/
     ├── frontend/
     └── database/
@@ -42,7 +48,7 @@ nhom09-66httt2/
 
 ---
 
-## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn (Nếu Có)
+## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn Prototype
 
 ### 4.1. Công cụ và môi trường yêu cầu
 - Công cụ quản lý dự án & thiết kế: `Visual Studio Code`, `Draw.io` (sơ đồ kiến trúc/ERD), `Figma Free` (wireframe UI/UX), `Git + GitHub + GitHub Projects #13` ([QLDACNTT — nhom09-66httt2](https://github.com/users/Stung1406/projects/13)).
@@ -55,5 +61,5 @@ nhom09-66httt2/
 
 ### 4.2. Các bước mở tài liệu và chuẩn bị khởi chạy
 1. Bước 1: Clone kho lưu trữ `https://github.com/Stung1406/project-qldacnttt` và chuyển sang nhánh nhóm `nhom09-66httt2`.
-2. Bước 2: Mở bộ hồ sơ quản lý dự án tại `nhom09-66httt2/projects/01-nckh/` (`01-pham-vi-du-an/`, `02-github-projects/`, `03-uoc-luong-nguon-luc/`) bằng `Visual Studio Code` và theo dõi tiến độ trực tuyến tại GitHub Project #13.
+2. Bước 2: Mở trọn bộ 5 khối hồ sơ quản lý dự án tại `nhom09-66httt2/projects/01-nckh/` (`01-pham-vi-du-an/`, `02-github-projects/`, `03-uoc-luong-nguon-luc/`, `04-lich-bieu-va-duong-gang/`, `05-do-an-cuoi-ky/`) bằng `Visual Studio Code` và theo dõi tiến độ trực tuyến tại [GitHub Project #13](https://github.com/users/Stung1406/projects/13).
 3. Bước 3: Đối với giai đoạn triển khai prototype (từ `WBS 1.3.1` trong `nhom09-66httt2/src/`): sao chép `.env.example` thành `.env` (`AI_MODE=replay` mặc định không cần API trả phí), cài đặt gói phụ thuộc (`npm install` cho `src/frontend`, `pip install -r requirements.txt` cho `src/backend`), khởi tạo CSDL `SQLite 3` tại `src/database/app.db` và khởi chạy dịch vụ trên `localhost`.
