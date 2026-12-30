@@ -80,8 +80,8 @@ Từ tập $\Delta_{ij}$ trên mạng có hướng không chu trình (DAG), th�
 ### 2.3. Chuỗi Đường Găng (Critical Path)
 - **Số lượng công việc găng:** **11 gói** có $TF = 0$:
   $$\texttt{1.1.1} \xrightarrow{\text{SS+2}} \texttt{1.1.2} \xrightarrow{\text{FS-2}} \texttt{1.1.3} \xrightarrow{\text{FS-2}} \texttt{1.2.1} \xrightarrow{\text{FS}} \texttt{1.3.1} \xrightarrow{\text{FS}} \texttt{1.3.2} \xrightarrow{\text{FS}} \texttt{1.3.4} \xrightarrow{\text{FS}} \texttt{1.4.2} \xrightarrow{\text{FS-4}} \texttt{1.4.3} \xrightarrow{\text{FS-5}} \texttt{1.5.2} \xrightarrow{\text{FS}} \texttt{1.5.3}$$
-- **Tổng thời lượng dự án theo đường găng:**
-  $$T_{\text{dự án}} = D_{CP} = 2 + 11 + 4 + 14 + 8 + 11 + 14 + 12 + 4 + 3 + 8 = \mathbf{91\text{ ngày lịch}}$$
+- **Tổng thời lượng dự án theo đường găng (cộng chính xác theo từng bước chuyển cạnh $\Delta_{ij}$ và $D_{1.5.3}$):**
+  $$T_{\text{dự án}} = D_{CP} = \underbrace{2}_{\text{SS+2}} + \underbrace{11}_{13-2} + \underbrace{4}_{6-2} + \underbrace{14}_{1.2.1} + \underbrace{8}_{1.3.1} + \underbrace{11}_{1.3.2} + \underbrace{14}_{1.3.4} + \underbrace{8}_{12-4} + \underbrace{3}_{8-5} + \underbrace{8}_{1.5.2} + \underbrace{8}_{1.5.3} = \mathbf{91\text{ ngày lịch}}$$
   *(Khớp ngày kết thúc `2027-01-31` của khung 3 tháng `2026-11-02` $\to$ `2027-01-31`.)*
 - **Nhánh cận găng (*Near-Critical Paths*):**
   - Nhánh `1.2.2 -> 1.2.3 -> 1.3.1` có $TF = 1$ ngày.
@@ -163,40 +163,41 @@ flowchart LR
 ## 4. Phân Tích Xác Suất Hoàn Thành PERT–CPM ($Z$-Score) Trên Đường Găng
 
 ### 4.1. Quy đổi độ lệch chuẩn từ giờ công ($\sigma_{E,i}$) sang ngày lịch ($\sigma_{D,i}$)
-Từ độ lệch chuẩn nỗ lực $\sigma_{E,i}$ (đơn vị person-hours) tại `02_bang_uoc_luong_pert_wbs.md` (Mục 2.1) và công suất thực hiện của từng gói găng tại Mục 5.3 & `01_quan_he_phu_thuoc_va_thoi_luong.md`, độ lệch chuẩn thời lượng (đơn vị ngày lịch) được quy đổi theo công thức:
+Từ độ lệch chuẩn nỗ lực chính xác $\sigma_{E,i} = (P_i - O_i)/6$ (không làm tròn trung gian, đơn vị person-hours) tại `02_bang_uoc_luong_pert_wbs.md` (Bảng 2.1) và công suất thực hiện của từng gói găng tại **Phần 6.3** & `01_quan_he_phu_thuoc_va_thoi_luong.md`, độ lệch chuẩn thời lượng (đơn vị ngày lịch) được quy đổi theo công thức:
 $$\sigma_{D,i} = \sigma_{E,i} \times \frac{7}{\text{Công suất quy đổi (h/tuần)}}$$
-*(Riêng hai gói có hiệu chỉnh công việc lõi `1.2.1` và `1.5.3` quy đổi theo tỷ lệ thời lượng lịch thực tế $\sigma_{E,i} \times \frac{D_i}{E_i}$.)*
+*(Riêng hai gói có hiệu chỉnh công việc lõi `1.2.1` và `1.5.3` quy đổi theo tỷ lệ thời lượng lịch thực tế $\sigma_{E,i} \times \frac{D_i}{E_i}$. Các giá trị $\sigma_{D,i}$ và $\sigma_{D,i}^2$ trong bảng tính từ giá trị chính xác chưa làm tròn trung gian, hiển thị làm tròn lần lượt 2 và 4 chữ số thập phân.)*
 
 | STT | Mã WBS (Găng) | Tên gói công việc | $E_i$ (giờ) | $\sigma_{E,i}$ (giờ) | Công suất / Cơ sở quy đổi | $D_i$ (ngày) | $\sigma_{D,i}$ (ngày) | Phương sai $\sigma_{D,i}^2$ ($\text{ngày}^2$) |
 | :-: | :-: | :--- | ---: | ---: | :--- | ---: | ---: | ---: |
-| 1 | `1.1.1` | Xác định mục tiêu, phạm vi & lập kế hoạch dự án | 30,00 | 3,67 | $18{,}00$ h/tuần | 12 | **1,43** | 2,0449 |
-| 2 | `1.1.2` | Nghiên cứu tổng quan tài liệu | 33,00 | 3,67 | $18{,}75$ h/tuần | 13 | **1,37** | 1,8769 |
-| 3 | `1.1.3` | Xây dựng bộ tiêu chí & chỉ số đánh giá quá trình | 23,00 | 3,00 | $27{,}75$ h/tuần | 6 | **0,76** | 0,5776 |
-| 4 | `1.2.1` | Khảo sát nhu cầu & đặc tả yêu cầu (SRS) | 31,00 | 3,67 | Lõi ĐA ($D/E = 14/31$) | 14 | **1,66** | 2,7556 |
-| 5 | `1.3.1` | Thiết lập môi trường phát triển, khung BE/FE & CSDL | 20,00 | 2,67 | $19{,}50$ h/tuần | 8 | **0,96** | 0,9216 |
-| 6 | `1.3.2` | Phát triển module thu thập dấu vết bài làm & AI | 42,00 | **6,00** | $29{,}25$ h/tuần | 11 | **1,44** | 2,0736 |
-| 7 | `1.3.4` | Phát triển Dashboard cho giảng viên | 58,00 | 5,00 | $29{,}25$ h/tuần | 14 | **1,20** | 1,4400 |
-| 8 | `1.4.2` | Kiểm thử, đo lường & hiệu chỉnh hệ thống | 27,00 | 4,33 | $15{,}75$ h/tuần *(thi)* | 12 | **1,92** | 3,6864 |
-| 9 | `1.4.3` | Phân tích kết quả thực nghiệm | 18,00 | 2,67 | $15{,}75$ h/tuần *(thi)* | 8 | **1,19** | 1,4161 |
-| 10 | `1.5.2` | Chuẩn bị slide & kịch bản demo | 18,00 | 2,33 | $15{,}75$ h/tuần *(thi)* | 8 | **1,04** | 1,0816 |
-| 11 | `1.5.3` | Nghiệm thu nội bộ & nộp bài đúng quy chuẩn | 16,00 | 2,33 | Lõi PM ($D/E = 8/16$) | 8 | **1,17** | 1,3689 |
-| **Tổng** | **11 gói** | **Tổng hợp trên toàn Đường găng (Critical Path)** | — | — | — | **$D_{CP} = 91$** | $\sigma_{CP} = \mathbf{4{,}39}$ | $\sum \sigma_{D,i}^2 = \mathbf{19{,}243}$ |
+| 1 | `1.1.1` | Xác định mục tiêu, phạm vi & lập kế hoạch dự án | 30,00 | 3,67 | $18{,}00$ h/tuần | 12 | **1,43** | 2,0333 |
+| 2 | `1.1.2` | Nghiên cứu tổng quan tài liệu | 33,00 | 3,67 | $18{,}75$ h/tuần | 13 | **1,37** | 1,8739 |
+| 3 | `1.1.3` | Xây dựng bộ tiêu chí & chỉ số đánh giá quá trình | 23,00 | 3,00 | $27{,}75$ h/tuần | 6 | **0,76** | 0,5727 |
+| 4 | `1.2.1` | Khảo sát nhu cầu & đặc tả yêu cầu (SRS) | 31,00 | 3,67 | Lõi ĐA ($D/E = 14/31$) | 14 | **1,66** | 2,7421 |
+| 5 | `1.3.1` | Thiết lập môi trường phát triển, khung BE/FE & CSDL | 20,00 | 2,67 | $19{,}50$ h/tuần | 8 | **0,96** | 0,9164 |
+| 6 | `1.3.2` | Phát triển module thu thập dấu vết bài làm & AI | 42,00 | **6,00** | $29{,}25$ h/tuần | 11 | **1,44** | 2,0618 |
+| 7 | `1.3.4` | Phát triển Dashboard cho giảng viên | 58,00 | 5,00 | $29{,}25$ h/tuần | 14 | **1,20** | 1,4318 |
+| 8 | `1.4.2` | Kiểm thử, đo lường & hiệu chỉnh hệ thống | 27,00 | 4,33 | $15{,}75$ h/tuần *(thi)* | 12 | **1,93** | 3,7092 |
+| 9 | `1.4.3` | Phân tích kết quả thực nghiệm | 18,00 | 2,67 | $15{,}75$ h/tuần *(thi)* | 8 | **1,19** | 1,4047 |
+| 10 | `1.5.2` | Chuẩn bị slide & kịch bản demo | 18,00 | 2,33 | $15{,}75$ h/tuần *(thi)* | 8 | **1,04** | 1,0754 |
+| 11 | `1.5.3` | Nghiệm thu nội bộ & nộp bài đúng quy chuẩn | 16,00 | 2,33 | Lõi nghiệm thu ($D/E = 8/16$) | 8 | **1,17** | 1,3611 |
+| **Tổng** | **11 gói** | **Tổng hợp trên toàn Đường găng (Cận trên bảo thủ 11 nút $TF=0$)** | — | — | — | **$D_{CP} = 91$** | $\sigma_{CP} = \mathbf{4{,}38}$ | $\sum \sigma_{D,i}^2 = \mathbf{19{,}18}$ |
 
 ### 4.2. Tính $Z$-score và xác suất hoàn thành đúng hạn (`2027-01-31`)
-- **Tổng phương sai trên đường găng:**
-  $$\sum_{i \in CP} \sigma_{D,i}^2 = 2{,}0449 + 1{,}8769 + 0{,}5776 + 2{,}7556 + 0{,}9216 + 2{,}0736 + 1{,}4400 + 3{,}6864 + 1{,}4161 + 1{,}0816 + 1{,}3689 = \mathbf{19{,}2432 \approx 19{,}243\text{ ngày}^2}$$
-- **Độ lệch chuẩn tổng hợp của đường găng:**
-  $$\sigma_{CP} = \sqrt{19{,}243} = \mathbf{4{,}39\text{ ngày}}$$
+- **Tổng phương sai trên đường găng (cộng chính xác chưa làm tròn trung gian cho 11 nút $TF=0$):**
+  $$\sum_{i \in CP} \sigma_{D,i}^2 = 2{,}0333 + 1{,}8739 + 0{,}5727 + 2{,}7421 + 0{,}9164 + 2{,}0618 + 1{,}4318 + 3{,}7092 + 1{,}4047 + 1{,}0754 + 1{,}3611 = \mathbf{19{,}1822 \approx 19{,}18\text{ ngày}^2}$$
+- **Độ lệch chuẩn tổng hợp của đường găng (cận trên bảo thủ chuẩn PERT–CPM):**
+  $$\sigma_{CP} = \sqrt{19{,}1822} = \mathbf{4{,}38\text{ ngày}}$$
+  *(Ghi chú chuẩn PDM về gói `1.1.1`: Trên đường găng, cạnh `1.1.1 -> 1.1.2` là `SS+2` nên `1.1.1` thuộc loại **Start-Critical** và $D_{1.1.1}$ không xuất hiện trực tiếp trong công thức $D_{CP}$. Nhóm chốt giữ đủ 11 nút $TF=0$ làm **cận trên bảo thủ** ($\sigma_{CP} = 4{,}38\text{ ngày}$) theo công thức chuẩn giáo trình PERT–CPM; giá trị đối chiếu trên 10 nút Duration-Critical loại trừ `1.1.1` là $\sum \sigma_{D,i}^2 = 17{,}15\text{ ngày}^2 \implies \sigma_{CP} = 4{,}14\text{ ngày}$, cho cùng $Z = 0{,}00$ và $P(X \le 91) = 50{,}00\%$.)*
 - **Chỉ số chuẩn hóa $Z$-score tại hạn chót mục tiêu $T_{\text{mục tiêu}} = 91$ ngày (`2027-01-31`):**
-  $$Z = \frac{T_{\text{mục tiêu}} - D_{CP}}{\sigma_{CP}} = \frac{91 - 91}{4{,}39} = \mathbf{0{,}00}$$
+  $$Z = \frac{T_{\text{mục tiêu}} - D_{CP}}{\sigma_{CP}} = \frac{91 - 91}{4{,}38} = \mathbf{0{,}00}$$
 - **Xác suất hoàn thành đúng hạn theo phân phối chuẩn chuẩn hóa $\Phi(Z)$:**
   $$P(X \le 91) = \Phi(0{,}00) = \mathbf{50{,}00\%}$$
 
 ### 4.3. Nhận xét & Đánh giá rủi ro tiến độ (theo Mục 9.3)
-- Vì **$P(X \le 91) = 50{,}00\% < 85\%$**, kế hoạch cơ sở hiện tại **không có vùng đệm thời gian an toàn** trên đường găng: chỉ cần chậm trễ nhẹ ở bất kỳ gói găng nào, ngày kết thúc thực tế sẽ vượt quá mốc `2027-01-31` (với mức tin cậy 85% cần $Z \approx 1{,}04$, tương ứng $T_{85\%} \approx 91 + 1{,}04 \times 4{,}39 \approx 95{,}6$ ngày nếu không tối ưu).
+- Vì **$P(X \le 91) = 50{,}00\% < 85\%$**, kế hoạch cơ sở hiện tại **không có vùng đệm thời gian an toàn** trên đường găng: chỉ cần chậm trễ nhẹ ở bất kỳ gói găng nào, ngày kết thúc thực tế sẽ vượt quá mốc `2027-01-31` (với mức tin cậy 85% cần $Z \approx 1{,}04$, tương ứng $T_{85\%} \approx 91 + 1{,}04 \times 4{,}38 \approx 95{,}5$ ngày nếu không tối ưu).
 - **Đối chiếu với Phần 4 báo cáo PERT (`02_bang_uoc_luong_pert_wbs.md`):** Mặc dù theo tổng quỹ giờ công thì xác suất hoàn thành trong `577,50h` đạt **$> 99{,}99\%$** ($Z_{\text{avail}} = 7{,}70$), nhưng theo ràng buộc tuần tự đường găng lịch trình thì $P(X \le 91) = \mathbf{50{,}00\%}$ ($Z_{CP} = 0{,}00$). Điều này khẳng định rủi ro thực sự của dự án nằm ở **tính tuần tự các gói găng rủi ro cao**, không phải thiếu tổng quỹ giờ.
 - **Điểm nóng 4 gói rủi ro Cao ($\sigma_E \ge 4{,}00$h, chiếm `48,00%` tổng phương sai toàn dự án theo Phần 5 báo cáo PERT):**
-  - **3/4 gói rủi ro Cao nằm trực tiếp trên Đường găng ($TF = 0$):** `1.3.2` ($\sigma_E = 6{,}00$h, $\sigma_D = 1{,}44$d — lớn nhất theo giờ công), `1.3.4` ($\sigma_E = 5{,}00$h, $\sigma_D = 1{,}20$d) và `1.4.2` ($\sigma_E = 4{,}33$h, $\sigma_D = 1{,}92$d — lớn nhất theo ngày lịch do rơi vào tuần thi `M4`). Nếu thuật toán *diff* (`difflib`), cơ chế *autosave* trên `SQLite 3 (src/database/app.db)` hay kết nối `Google Gemini API (gemini-2.5-flash, Free Tier)` phát sinh lỗi kéo dài ở `1.3.2`, toàn bộ chuỗi `1.3.4 -> 1.4.2 -> 1.4.3 -> 1.5.2 -> 1.5.3` sẽ bị đẩy lùi tương ứng.
+  - **3/4 gói rủi ro Cao nằm trực tiếp trên Đường găng ($TF = 0$):** `1.3.2` ($\sigma_E = 6{,}00$h, $\sigma_D = 1{,}44$d — lớn nhất theo giờ công), `1.3.4` ($\sigma_E = 5{,}00$h, $\sigma_D = 1{,}20$d) và `1.4.2` ($\sigma_E = 4{,}33$h, $\sigma_D = 1{,}93$d — lớn nhất theo ngày lịch do rơi vào tuần thi `M4`). Nếu thuật toán *diff* (`difflib`), cơ chế *autosave* trên `SQLite 3 (src/database/app.db)` hay kết nối `Google Gemini API (gemini-2.5-flash, Free Tier)` phát sinh lỗi kéo dài ở `1.3.2`, toàn bộ chuỗi `1.3.4 -> 1.4.2 -> 1.4.3 -> 1.5.2 -> 1.5.3` sẽ bị đẩy lùi tương ứng.
   - **1/4 gói rủi ro Cao nằm trên nhánh Cận găng ($TF = 1$):** `1.3.3` ($\sigma_E = 5{,}67$h), chỉ có 1 ngày đệm trước khi hội tụ vào `1.3.4` qua `FS-5d`.
 - **Đầu vào chuyển tiếp cho Bước 3 (`03` — Tối ưu & Nén tiến độ):** Cần xây dựng kịch bản nén tiến độ (*Crashing* / *Fast-Tracking* có kiểm soát) để rút $D_{CP}$ xuống khoảng **85–86 ngày** (tạo đệm $5\text{–}6$ ngày trước hạn `Day 91`, nâng $Z \ge 1{,}04$ và $P(X \le 91) \ge 85\%$).
 
