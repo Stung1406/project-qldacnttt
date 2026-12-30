@@ -17,7 +17,7 @@
 Phân tích này đối chiếu danh sách nhóm, tổng quan, phạm vi, WBS, RACI, bảng năng lực/khả dụng, bảng PERT, dự toán hạ tầng/chi phí và hồ sơ `02-github-projects/` ([GitHub Project #13](https://github.com/users/Stung1406/projects/13)):
 
 - Mã Issue `#9`–`#24` là số Issue thật trên kho `Stung1406/project-qldacnttt` khớp 1-1 với 16 gói WBS trong `02-github-projects/02_bang_anh_xa_wbs_issues.md`.
-- Lịch 3 tháng (13 tuần / 91 ngày) đã được đồng bộ nối tiếp bậc thang (Finish-to-Start) trên Project #13 từ `2026-11-02` đến `2027-01-31` (`M1` đến `2026-11-20`; `M2` đến `2026-12-02`; `M3` đến `2027-01-04`; `M4` đến `2027-01-20`; `M5` đến `2027-01-31`).
+- Lịch 3 tháng (`13` tuần lịch / `91` ngày, ánh xạ từ `14` đơn vị tuần năng lực học kỳ nhờ các gói gối đầu `SS`/`FS-`) đã được đồng bộ 1-1 theo **Schedule Baseline PDM/CPM Task 04** trên Project `#13` từ `2026-11-02` đến `2027-01-31` (`M1` đến `2026-11-20`; `M2` đến `2026-12-02`; `M3` đến `2027-01-04`; `M4` đến `2027-01-20`; `M5` đến `2027-01-31`, gồm `11` gói đường găng gắn nhãn `critical-path`).
 - Số giờ lịch `C/E/P` (`577,50` giờ khả dụng, bám chuẩn `6–10 h/tuần/người` ở tuần thường và `4,50–6,00 h/tuần` ở tuần thi) và Skill Matrix trong tệp `01` đã được PM và 5 thành viên rà soát chốt làm baseline lập kế hoạch chính thức; mọi điều chỉnh thực tế phát sinh sau này áp dụng qua quy trình Change Request.
 - Danh sách thành viên: ST = Nguyễn Sơn Tùng; MA = Nguyễn Thị Minh Anh; TT = Nguyễn Thanh Thúy; ĐA = Phạm Đức Anh; TK = Nguyễn Trung Kiên.
 
@@ -29,7 +29,7 @@ Available Hours theo Milestone = tổng Available Hours của các tuần thuộ
 Utilization (%) = (Demand giờ E được giao / Available Hours) × 100%
 ```
 
-Focus Factor của cả 5 thành viên là `0,75`, đúng tệp `01`; giờ khả dụng bên dưới dùng trực tiếp tổng theo M1–M5 ở bảng 3.3 của tệp đó. `Demand` trước điều chỉnh lấy trực tiếp từ bảng 4.2 của tệp `02`.
+Focus Factor của cả 5 thành viên là `0,75`, đúng tệp `01`; giờ khả dụng bên dưới dùng trực tiếp tổng theo M1–M5 ở bảng 3.3 của tệp đó. `Demand` trước điều chỉnh lấy trực tiếp từ **Phần 6.2** của tệp `02`.
 
 | Utilization | Phân loại |
 |---:|---|
@@ -148,7 +148,7 @@ Không đổi tổng E của bất kỳ gói WBS nào. Đưa phần việc chu�
 2. `1.4.2` — đưa **5/27 giờ** thiết kế test case, chuẩn bị môi trường và checklist hồi quy sang tuần 10 (M3); giữ 22 giờ chạy test, sửa lỗi và xác nhận kết quả ở tuần 11–12 (M4).
 3. `1.5.1` — đưa **12/28 giờ** lập dàn ý, khung báo cáo và viết trước Chương 1–2 (sau khi xong `1.1.2`, `1.2.1`) sang cuối M2 (tuần 6), **5/28 giờ** viết Chương 3 sang tuần 9–10 (M3); giữ 11 giờ hoàn tất số liệu thực nghiệm, biên tập và xuất PDF ở tuần 13–14 (M5).
 
-Đây là Resource Leveling cho phần chuẩn bị không cần chờ nghiệm thu cuối; không chuyển kết quả thực nghiệm chưa có sang báo cáo cuối.
+Đây là Resource Leveling cho phần công việc chuẩn bị rải nền không cần chờ nghiệm thu cuối (không đưa kết quả thực nghiệm chưa có vào báo cáo); trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) và Schedule Baseline Task 04, các thanh Issue `1.4.1` (`2026-12-21 → 2027-01-02`), `1.4.2` (`2027-01-05 → 2027-01-16`), `1.5.1` (`2027-01-09 → 2027-01-21`) biểu diễn **khung thực thi chính thức theo mạng phụ thuộc PDM**, còn các giờ chuẩn bị dàn ý/kịch bản/template chạy nền sớm hơn trong quỹ năng lực cuối `M2` và `M3` để không làm quá tải tuần thi `M4`–`M5`.
 
 | Milestone | Demand trước | Điều chuyển | Demand sau | Available toàn nhóm | Utilization nhóm sau |
 |---|---:|---:|---:|---:|---:|
@@ -178,6 +178,15 @@ Không đổi tổng E của bất kỳ gói WBS nào. Đưa phần việc chu�
 - Utilization toàn dự án của cả 5 người nằm trong **76,79%–82,88%**, đều thuộc vùng tối ưu `60%–85%`.
 - Chênh lệch toàn dự án: **6,09 điểm phần trăm** (max `82,88%`, min `76,79%`), nhỏ hơn nhiều so với giới hạn **20 điểm phần trăm**.
 
+**Giải trình chi tiết điều chuyển công việc theo đúng Skill Matrix (khớp từng giờ giữa Bảng 2.2 và Bảng 5.2 — 0 giờ lập trình giao ngoài kỹ năng cho `ST`/`ĐA`):**
+
+| Giai đoạn | Biến động giờ (Trước → Sau) | Nội dung điều chuyển chi tiết khớp Skill Matrix |
+| :-: | :--- | :--- |
+| **`M1`** | `ĐA`: `30 → 22` (`−8,0h`), `TT`: `6 → 14` (`+8,0h`), `MA`: `14,5 → 16` (`+1,5h`), `ST`: `18,5 → 18` (`−0,5h`), `TK`: `17 → 16` (`−1,0h`) | `ĐA` chuyển `8,0h` trích xuất phiếu bài báo (`1.1.2`) & chuẩn hóa biểu mẫu chỉ số (`1.1.3`) sang `TT` (`+8,0h`, mức `3` Learning Analytics & tài liệu); `MA` nhận thêm `+1,5h` tinh chỉnh công thức định lượng (`1.1.3`) giải phóng `ST` (`−0,5h`) và `TK` (`−1,0h`). Giải quyết dứt điểm chênh lệch giữa tổng M1 của `ĐA` sau cân bằng (`22,0h`) với bảng PERT gốc (`30,0h`). |
+| **`M2`** | `ST`: `6 → 20` (`+14,0h`), `TK`: `9 → 20` (`+11,0h`), `TT`: `17,5 → 20` (`+2,5h`), `MA`: `27,5 → 22` (`−5,5h`), `ĐA`: `22 → 20` (`−2,0h`) | Tiếp nhận `+20,0h` san tải từ M4–M5: `ST` (`+14,0h`) soạn dàn ý & Chương 1–2 (`1.5.1`, `+8,0h`) cùng thiết kế kịch bản hành vi (`1.4.1`, `+6,0h`); `TK` (`+11,0h`) pair kiến trúc/API docs (`1.2.2`, `+5,5h` giảm tải `MA −5,5h`), hỗ trợ DDL `SQLite 3` (`1.2.3`, `+3,5h`) và khung schema dữ liệu (`1.4.1`, `+2,0h`); `TT` (`+2,5h`) đồng bộ wireframe & rubric (`1.2.3`/`1.4.1`); `ĐA` (`−2,0h`) tập trung toàn lực lõi SRS (`1.2.1`). |
+| **`M3`** | `ST`: `7 → 35` (`+28,0h`), `ĐA`: `7 → 33` (`+26,0h`), `MA`: `50 → 38` (`−12,0h`), `TT`: `43 → 38` (`−5,0h`), `TK`: `48 → 38` (`−10,0h`) | Tổng `+54,0h` giao thêm cho `ST`/`ĐA` là **100% công việc phi-lập-trình** đúng thế mạnh (`Learning Analytics = 4`, `SRS/Phạm vi = 3–5`, `PM/Tài liệu = 4`): **(a) `27,0h` san tải từ M4–M5:** tạo & gán nhãn bộ `25` phiên tổng hợp (`1.4.1`: `ST +8,0h`, `ĐA +9,0h`), soạn 30 Test Cases & checklist (`1.4.2`: `ST +3,0h`, `ĐA +2,0h`), viết Chương 3 đặc tả (`1.5.1`: `ST +2,0h`, `ĐA +3,0h`); **(b) `27,0h` công việc phi-lập-trình nội bộ M3 giải phóng trực tiếp cho `MA (−12h)`, `TT (−5h)`, `TK (−10h)`:** điều phối sprint, biên bản họp `1.3.4.4`–`1.3.4.5` & quản trị Issue (`12,0h`: `ST +8,0h`, `ĐA +4,0h`), duyệt bộ test vàng chỉ số & từ điển luật 4 nhóm prompt `1.3.3` (`8,0h`: `ST +4,0h`, `ĐA +4,0h`), biên tập copywriting tiếng Việt, bộ prompt mẫu & UAT `1.3.2`/`1.3.4` (`7,0h`: `ST +3,0h`, `ĐA +4,0h`). |
+| **`M4`–`M5`** | `M4`: `75 → 45` (`−30,0h`); `M5`: `62 → 45` (`−17,0h`) | Đưa toàn bộ 5 thành viên về đúng trần tuần thi (`8–10h/người/milestone <= 10,50h`): `TT`/`TK` chạy hồi quy `Pytest`/`Vitest`/`Postman` (`1.4.2`), `MA` vá lỗi kỹ thuật & demo, `ĐA`/`ST` hoàn thiện thực nghiệm (`1.4.3`), báo cáo `baocao_doan.pdf` (`1.5.1`), slide (`1.5.2`) và nghiệm thu (`1.5.3`). |
+
 ### 5.3. Bảng cập nhật đồng bộ GitHub Projects
 
 Các mã `#9`–`#24` khớp 1-1 với Issue thật trên [GitHub Project #13](https://github.com/users/Stung1406/projects/13) và `02-github-projects/02_bang_anh_xa_wbs_issues.md`. **Estimate E của mọi WBS được giữ nguyên** (`460,00` giờ); điều chỉnh lịch trên Project #13 (khung 3 tháng `2026-11-02` → `2027-01-31`, 13 tuần / 91 ngày) tách thời điểm khởi động phần chuẩn bị lên sớm hơn mà không giảm tổng effort.
@@ -189,9 +198,9 @@ Các mã `#9`–`#24` khớp 1-1 với Issue thật trên [GitHub Project #13](h
 | [#17](https://github.com/Stung1406/project-qldacnttt/issues/17) / `1.3.2` | 42 giờ (không đổi) | MA (A/R); TK (R) pair logger/diff; TT (R) UI/QA/autosave | `2026-12-11` *(11d, M3, critical-path)* | `2026-12-21` *(M3, critical-path)* | Estimate, Start/Target Date, Assignees |
 | [#18](https://github.com/Stung1406/project-qldacnttt/issues/18) / `1.3.3` | 35 giờ (không đổi) | MA (A/R); TK (R) service; ST + ĐA đồng rà chỉ số; TT backup hồi quy | `2026-12-13` *(13d, M3)* | `2026-12-25` *(M3)* | Estimate, Start/Target Date, Backup RACI |
 | [#20](https://github.com/Stung1406/project-qldacnttt/issues/20) / `1.3.4` | 58 giờ (không đổi) | TT (A/R); MA (R) backup FE; TK (R) tích hợp/test; ST/ĐA review biểu đồ | `2026-12-22` *(14d, M3, critical-path)* | `2027-01-04` *(M3, critical-path)* | Estimate, Start/Target Date, Assignees |
-| [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) / `1.4.1` | 30 giờ (không đổi) | TT (A/R); TK (R) kiểm tra dữ liệu; ST/ĐA góp kịch bản/nhãn; MA (C) | `2026-12-21` *(13d, M4 — san tải sớm sang cuối M3)* | `2027-01-02` *(M4 — san tải sớm sang cuối M3)* | Estimate, Start/Target Date (FS Roadmap) |
-| [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) / `1.4.2` | 27 giờ (không đổi) | TT (A/R); TK (R) chạy test; MA (R) sửa lỗi kỹ thuật; ST review test report | `2027-01-05` *(12d, M4, critical-path)* | `2027-01-16` *(M4, critical-path)* | Estimate, Start/Target Date (FS Roadmap) |
-| [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) / `1.5.1` | 28 giờ (không đổi) | ĐA (R) lead biên tập; ST (A) viết/rà quản lý & kết quả; TK (R) minh chứng | `2027-01-09` *(13d, M5 — san tải sớm song song M4)* | `2027-01-21` *(M5 — san tải sớm song song M4)* | Estimate, Start/Target Date (FS Roadmap) |
+| [#23](https://github.com/Stung1406/project-qldacnttt/issues/23) / `1.4.1` | 30 giờ (không đổi) | TT (A/R); TK (R) kiểm tra dữ liệu; ST/ĐA góp kịch bản/nhãn; MA (C) | `2026-12-21` *(13d, M4 — san tải sớm sang cuối M3)* | `2027-01-02` *(M4 — san tải sớm sang cuối M3)* | Estimate, Start/Target Date (PDM/CPM Baseline) |
+| [#21](https://github.com/Stung1406/project-qldacnttt/issues/21) / `1.4.2` | 27 giờ (không đổi) | TT (A/R); TK (R) chạy test; MA (R) sửa lỗi kỹ thuật; ST review test report | `2027-01-05` *(12d, M4, critical-path)* | `2027-01-16` *(M4, critical-path)* | Estimate, Start/Target Date (PDM/CPM Baseline) |
+| [#14](https://github.com/Stung1406/project-qldacnttt/issues/14) / `1.5.1` | 28 giờ (không đổi) | ĐA (R) lead biên tập; ST (A) viết/rà quản lý & kết quả; TK (R) minh chứng | `2027-01-09` *(13d, M5 — san tải sớm song song M4)* | `2027-01-21` *(M5 — san tải sớm song song M4)* | Estimate, Start/Target Date (PDM/CPM Baseline) |
 | [#9](https://github.com/Stung1406/project-qldacnttt/issues/9) / `1.5.2` | 18 giờ (không đổi) | ST (A/R); ĐA (R) hỗ trợ nội dung; MA (R) demo kỹ thuật; TT/TK (C) review | `2027-01-16` *(8d, M5, critical-path)* | `2027-01-23` *(M5, critical-path)* | Estimate, Start/Target Date, Assignees |
 
 Các Issue còn lại (`#11`, `#12`, `#13`, `#19`, `#16`, `#22`, `#10`) giữ nguyên `Estimate (E)` và đồng bộ lịch tương ứng trên GitHub Project #13 (`2026-11-02` → `2027-01-31`).
@@ -214,4 +223,4 @@ Các Issue còn lại (`#11`, `#12`, `#13`, `#19`, `#16`, `#22`, `#10`) giữ ng
 | Khoảng tin cậy `99,73%` vs `Available Hours` | $[414{,}20\text{ ; }505{,}80]$ giờ; cận trên `505,80h < 529,00h` (gồm dự phòng 15%) `< 577,50h` khả dụng toàn dự án. |
 | Cảnh báo liên kết rủi ro tải tại `M3` & `M4` | `M3` sau cân bằng đạt `96,30%` (`182/189h`) lại đồng thời là nơi tập trung 3/4 gói rủi ro Cao ($\sigma \ge 4{,}00$h: `1.3.2`, `1.3.3`, `1.3.4`), còn `M4` (`85,71%`, tuần thi) chứa gói rủi ro Cao thứ 4 (`1.4.2`, $\sigma = 4{,}33$h). Bốn gói này chiếm **`48,00%` tổng phương sai toàn dự án** nên bắt buộc duy trì Pair Work `MA–TK`, `AI_MODE=replay` và theo dõi hằng tuần để không phát sinh vượt tải `> 100%`. |
 
-**Kết luận:** Phương án đề xuất xử lý dứt điểm các điểm quá tải M1 & M3–M5 bằng điều chuyển thời điểm chuẩn bị và Resource Smoothing có kiểm soát. Tổng effort sản phẩm vẫn là `460` giờ; dự phòng `69` giờ trong tệp PERT được theo dõi riêng. Baseline khả dụng (`577,50` giờ) và bảng quy đổi Effort → Duration (`02` Mục 5.3) đã sẵn sàng làm đầu vào trực tiếp cho lập lịch CPM/PDM của Task 04.
+**Kết luận:** Phương án đề xuất xử lý dứt điểm các điểm quá tải M1 & M3–M5 bằng điều chuyển thời điểm chuẩn bị và Resource Smoothing có kiểm soát (0 giờ lập trình giao ngoài kỹ năng). Tổng effort sản phẩm vẫn là `460` giờ; dự phòng `69` giờ trong tệp PERT được theo dõi riêng. Baseline khả dụng (`577,50` giờ) và bảng quy đổi Effort → Duration (`02` Phần 6.3) đã đồng bộ trực tiếp sang lịch biểu PDM/CPM của Task 04.
